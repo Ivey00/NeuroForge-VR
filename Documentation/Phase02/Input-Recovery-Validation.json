@@ -1,35 +1,42 @@
-{
-    "mode": "Editor input recovery and ordinary Play Mode native Windows SendInput integration; no physical headset test and no user confirmation",
-    "results": [
-        {
-            "check": "Interrupted Phase02 test restores real input",
-            "passed": true,
-            "evidence": "Native devices were disabled during test; after stopping, both enabled and owned test devices absent"
-        },
-        {
-            "check": "Legacy orphans recovered before ordinary Play",
-            "passed": true,
-            "evidence": "Recreated disabled native input plus Phase02Keyboard/Mouse; ordinary Play transition restored native input"
-        },
-        {
-            "check": "Native Windows forward input moves body without test runner",
-            "passed": true,
-            "evidence": "Windows scan code 0x11; displacement=0.996038m; native Keyboard enabled"
-        },
-        {
-            "check": "Native Windows right mouse rotates view without test runner",
-            "passed": true,
-            "evidence": "Pointer inside Game view; right button and mouse motion; head rotation=16.17782deg"
-        },
-        {
-            "check": "Completed Main test restores real input",
-            "passed": true,
-            "evidence": "29/29 Main checks complete, real native keyboard/mouse enabled, no validation devices"
-        },
-        {
-            "check": "Interrupted Phase01 test restores real input",
-            "passed": true,
-            "evidence": "Real input disabled by test, then restored after early Play stop; no validation devices"
-        }
-    ]
+﻿{
+    "mode":  "Editor input recovery and ordinary Play Mode native Windows SendInput integration; no physical headset test and no user confirmation",
+    "results":  [
+                    {
+                        "check":  "Interrupted Phase02 test restores real input",
+                        "passed":  true,
+                        "evidence":  "Native devices were disabled during test; after stopping, both enabled and owned test devices absent"
+                    },
+                    {
+                        "check":  "Legacy orphans recovered before ordinary Play",
+                        "passed":  true,
+                        "evidence":  "Recreated disabled native input plus Phase02Keyboard/Mouse; ordinary Play transition restored native input"
+                    },
+                    {
+                        "check":  "Native Windows forward input moves body without test runner",
+                        "passed":  true,
+                        "evidence":  "Windows scan code 0x11; displacement=0.996038m; native Keyboard enabled"
+                    },
+                    {
+                        "check":  "Native Windows right mouse rotates view without test runner",
+                        "passed":  true,
+                        "evidence":  "Pointer inside Game view; right button and mouse motion; head rotation=16.17782deg"
+                    },
+                    {
+                        "check":  "Completed Main test restores real input",
+                        "passed":  true,
+                        "evidence":  "29/29 Main checks complete, real native keyboard/mouse enabled, no validation devices"
+                    },
+                    {
+                        "check":  "Interrupted Phase01 test restores real input",
+                        "passed":  true,
+                        "evidence":  "Real input disabled by test, then restored after early Play stop; no validation devices"
+                    }
+                ],
+    "manualUserConfirmation":  {
+                                   "status":  "PASS",
+                                   "scope":  "Desktop keyboard walking and mouse look only",
+                                   "statement":  "Walking and looking work",
+                                   "date":  "2026-12-08",
+                                   "physicalQuestTest":  false
+                               }
 }

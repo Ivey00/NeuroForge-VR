@@ -2,6 +2,8 @@
 
 Use [Controls and preview](Controls-and-Preview.md). Automated results are separate evidence; the boxes below remain **pending user review**, not assumed passes.
 
+**Confirmed after the input recovery correction:** the user explicitly reported **“Walking and looking work.”** This confirms desktop keyboard movement and mouse look. The broader room, collision, interaction, visual and accessibility checklist below remains pending individual confirmation.
+
 - [ ] Welcome is inviting; NOVA's face is visible; bold text is readable from the natural standing position.
 - [ ] Walk through **Welcome → Import → Cleaning → EDA → Split → Training → Evaluation** without squeezing past furniture. Check seated reach as well as standing reach.
 - [ ] **F8** closes all six doors; walking from either side stops at each closed door. **F8** reopens them.
