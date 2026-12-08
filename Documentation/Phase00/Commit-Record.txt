@@ -1,2 +1,3 @@
 Phase 00 work commit: a8937caf5fbcd46a2ccb80509677c893ab8c8536
 Continuation XR validation commit: 4badd4c8bee0d67b31360a3d1636d0b389a664af
+APK and Quest 2 validation commit: faa745f09e55767e519302befd91c270ab8e98a6
