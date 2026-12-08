@@ -1,0 +1,37 @@
+{
+    "scene": "Assets/_NeuroForge/Scenes/NeuroForge_Main.unity",
+    "measurement": "Editor static inventory, not measured draw calls, headset performance or GPU memory",
+    "objects": 558,
+    "renderers": 420,
+    "highestLODRenderers": 413,
+    "highestLODTriangles": 271760,
+    "allLoadedLODMeshTriangles": 326112,
+    "uniqueMaterials": 41,
+    "uniqueTextures": 7,
+    "colliders": 123,
+    "meshColliders": 0,
+    "rigidbodies": 6,
+    "lights": 1,
+    "realtimeShadowLights": 0,
+    "worldSpaceCanvases": 1,
+    "grabObjects": 6,
+    "sockets": 1,
+    "teleportPads": 7,
+    "textLabels": 96,
+    "missingScripts": 0,
+    "textures": [
+        "Assets/_NeuroForge/Materials/Laboratory/EDATable_0_Base.png | 1024x1024 | Texture2D",
+        "Assets/_NeuroForge/Materials/Laboratory/DataCartridge_0_Base.png | 1024x1024 | Texture2D",
+        "Assets/_NeuroForge/Materials/Laboratory/SortingMachine_0_Base.png | 1024x1024 | Texture2D",
+        "Assets/_NeuroForge/Materials/Laboratory/DataReader_0_Base.png | 1024x1024 | Texture2D",
+        "Assets/_NeuroForge/Materials/Laboratory/DataScanner_0_Base.png | 1024x1024 | Texture2D",
+        "Assets/_NeuroForge/Materials/Laboratory/NOVA_0_Base.png | 1024x1024 | Texture2D",
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset | 1024x1024 | Texture2D"
+    ],
+    "shaders": [
+        "Universal Render Pipeline/Lit",
+        "Legacy Shaders/Particles/Alpha Blended Premultiply",
+        "VR/TunnelingVignette",
+        "TextMeshPro/Mobile/Distance Field"
+    ]
+}

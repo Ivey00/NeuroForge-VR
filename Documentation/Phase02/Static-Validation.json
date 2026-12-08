@@ -1,0 +1,75 @@
+{
+    "mode": "Saved Main static references, materials, text and production configuration",
+    "results": [
+        {
+            "check": "No missing scripts",
+            "passed": true,
+            "evidence": "count=0"
+        },
+        {
+            "check": "No missing or error renderer materials",
+            "passed": true,
+            "evidence": "Universal Render Pipeline/Lit, Legacy Shaders/Particles/Alpha Blended Premultiply, VR/TunnelingVignette, TextMeshPro/Mobile/Distance Field"
+        },
+        {
+            "check": "All TMP labels bold",
+            "passed": true,
+            "evidence": "labels=96"
+        },
+        {
+            "check": "No TMP clipping or unexpected line wrapping",
+            "passed": true,
+            "evidence": "Explicit line breaks permitted"
+        },
+        {
+            "check": "Room headings clear station captions",
+            "passed": true,
+            "evidence": "Single-line headings above 2.35m; side headings use a separate column"
+        },
+        {
+            "check": "Simple colliders only",
+            "passed": true,
+            "evidence": "mesh colliders=0"
+        },
+        {
+            "check": "Singleton camera, audio listener, event system and interaction manager",
+            "passed": true,
+            "evidence": "No capture cameras retained"
+        },
+        {
+            "check": "Main is sole enabled build scene",
+            "passed": true,
+            "evidence": "Assets/_NeuroForge/Scenes/NeuroForge_Main.unity"
+        },
+        {
+            "check": "Seven safe anchors reference existing rig",
+            "passed": true,
+            "evidence": "Main anchors"
+        },
+        {
+            "check": "All interaction obstruction filters reference rig",
+            "passed": true,
+            "evidence": "Includes grabbables and teleport pads"
+        },
+        {
+            "check": "All room future anchors assigned",
+            "passed": true,
+            "evidence": "Seven future mission locations"
+        },
+        {
+            "check": "Door slabs and labels assigned",
+            "passed": true,
+            "evidence": "Six reusable doors"
+        },
+        {
+            "check": "Production preview exclusion configured",
+            "passed": true,
+            "evidence": "EditorOnly preview root and UI; serialized production doors locked"
+        },
+        {
+            "check": "Physics layers permit environment collision",
+            "passed": true,
+            "evidence": "Environment/Player and Environment/Grabbable enabled"
+        }
+    ]
+}

@@ -1,0 +1,120 @@
+{
+    "mode": "Laboratory actual CharacterController.Move checks in Editor",
+    "results": [
+        {
+            "check": "Seven numbered rooms",
+            "passed": true,
+            "evidence": "Room markers"
+        },
+        {
+            "check": "Six progression doors",
+            "passed": true,
+            "evidence": "Door components"
+        },
+        {
+            "check": "Door 1 blocks artificial movement",
+            "passed": true,
+            "evidence": "progress=2.915"
+        },
+        {
+            "check": "Room 1 to 2 open circulation",
+            "passed": true,
+            "evidence": "arrived=(6.60, 0.03, 0.00)"
+        },
+        {
+            "check": "Door 2 blocks artificial movement",
+            "passed": true,
+            "evidence": "progress=2.915001"
+        },
+        {
+            "check": "Room 2 to 3 open circulation",
+            "passed": true,
+            "evidence": "arrived=(13.20, 0.03, 0.00)"
+        },
+        {
+            "check": "Door 3 blocks artificial movement",
+            "passed": true,
+            "evidence": "progress=2.915"
+        },
+        {
+            "check": "Room 3 to 4 open circulation",
+            "passed": true,
+            "evidence": "arrived=(19.80, 0.03, 0.00)"
+        },
+        {
+            "check": "Door 4 blocks artificial movement",
+            "passed": true,
+            "evidence": "progress=2.915"
+        },
+        {
+            "check": "Room 4 to 5 open circulation",
+            "passed": true,
+            "evidence": "arrived=(19.80, 0.03, 6.60)"
+        },
+        {
+            "check": "Door 5 blocks artificial movement",
+            "passed": true,
+            "evidence": "progress=2.914999"
+        },
+        {
+            "check": "Room 5 to 6 open circulation",
+            "passed": true,
+            "evidence": "arrived=(13.20, 0.03, 6.60)"
+        },
+        {
+            "check": "Door 6 blocks artificial movement",
+            "passed": true,
+            "evidence": "progress=2.915"
+        },
+        {
+            "check": "Room 6 to 7 open circulation",
+            "passed": true,
+            "evidence": "arrived=(6.60, 0.03, 6.60)"
+        },
+        {
+            "check": "Continuous route reaches room 2",
+            "passed": true,
+            "evidence": "(6.60, 0.03, 0.00)"
+        },
+        {
+            "check": "Continuous route reaches room 3",
+            "passed": true,
+            "evidence": "(13.20, 0.03, 0.00)"
+        },
+        {
+            "check": "Continuous route reaches room 4",
+            "passed": true,
+            "evidence": "(19.80, 0.03, 0.00)"
+        },
+        {
+            "check": "Continuous route reaches room 5",
+            "passed": true,
+            "evidence": "(19.80, 0.03, 6.60)"
+        },
+        {
+            "check": "Continuous route reaches room 6",
+            "passed": true,
+            "evidence": "(13.20, 0.03, 6.60)"
+        },
+        {
+            "check": "Continuous route reaches room 7",
+            "passed": true,
+            "evidence": "(6.60, 0.03, 6.60)"
+        },
+        {
+            "check": "Exterior west boundary blocks exit",
+            "passed": true,
+            "evidence": "(-2.91, 0.03, 0.00)"
+        },
+        {
+            "check": "Exterior south boundary blocks exit",
+            "passed": true,
+            "evidence": "(0.00, 0.03, -2.91)"
+        },
+        {
+            "check": "No missing scripts",
+            "passed": true,
+            "evidence": "Includes inactive objects"
+        }
+    ]
+}

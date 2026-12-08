@@ -1,0 +1,150 @@
+{
+    "mode": "Main scene Play Mode, synthetic keyboard/mouse, XRI input and explicit pose fixtures; no physical headset validation",
+    "results": [
+        {
+            "check": "Main spawn above floor",
+            "passed": true,
+            "evidence": "feet=(0.00, 0.03, -1.50) head=(0.00, 1.39, -1.50)"
+        },
+        {
+            "check": "Editor preview automatically opens all six doors",
+            "passed": true,
+            "evidence": "doors=6 open=True"
+        },
+        {
+            "check": "Preview objects tagged EditorOnly; serialized doors start locked",
+            "passed": true,
+            "evidence": "Production strips tagged objects; runtime preview method bodies are UNITY_EDITOR guarded"
+        },
+        {
+            "check": "F8 closes all six doors",
+            "passed": true,
+            "evidence": "locked=6"
+        },
+        {
+            "check": "Real strafe input stops at closed progression door",
+            "passed": true,
+            "evidence": "(2.92, 0.03, 0.00)"
+        },
+        {
+            "check": "Teleport cannot cross locked room boundary",
+            "passed": true,
+            "evidence": "CanReach=False"
+        },
+        {
+            "check": "F8 reopens all rooms",
+            "passed": true,
+            "evidence": "open=True"
+        },
+        {
+            "check": "Keyboard continuous route reaches room 2",
+            "passed": true,
+            "evidence": "distance=0.3495951 position=(6.25, 0.03, 0.00)"
+        },
+        {
+            "check": "Keyboard continuous route reaches room 3",
+            "passed": true,
+            "evidence": "distance=0.3437395 position=(12.86, 0.03, 0.00)"
+        },
+        {
+            "check": "Keyboard continuous route reaches room 4",
+            "passed": true,
+            "evidence": "distance=0.34519 position=(19.45, 0.03, 0.00)"
+        },
+        {
+            "check": "Keyboard continuous route reaches room 5",
+            "passed": true,
+            "evidence": "distance=0.3442395 position=(19.90, 0.03, 6.27)"
+        },
+        {
+            "check": "Keyboard continuous route reaches room 6",
+            "passed": true,
+            "evidence": "distance=0.3452203 position=(13.54, 0.03, 6.58)"
+        },
+        {
+            "check": "Keyboard continuous route reaches room 7",
+            "passed": true,
+            "evidence": "distance=0.3480302 position=(6.95, 0.03, 6.60)"
+        },
+        {
+            "check": "Walking leaves tracked camera local position unchanged",
+            "passed": true,
+            "evidence": "local delta=(0.00, 0.00, 0.00)"
+        },
+        {
+            "check": "Held keyboard cannot exit outer wall",
+            "passed": true,
+            "evidence": "(-2.91, 0.03, -1.50)"
+        },
+        {
+            "check": "Held keyboard stops at solid reception desk",
+            "passed": true,
+            "evidence": "(0.20, 0.03, 0.78)"
+        },
+        {
+            "check": "Cartridge direct grab Left Controller",
+            "passed": true,
+            "evidence": "selected=True"
+        },
+        {
+            "check": "Cartridge direct grab Right Controller",
+            "passed": true,
+            "evidence": "selected=True"
+        },
+        {
+            "check": "Imported cartridge ray grab",
+            "passed": true,
+            "evidence": "selected=True"
+        },
+        {
+            "check": "Cartridge inserts into physical reader socket",
+            "passed": true,
+            "evidence": "selected=True"
+        },
+        {
+            "check": "Socket updates ready display",
+            "passed": true,
+            "evidence": "CARTRIDGE READY"
+        },
+        {
+            "check": "Grip extracts imported cartridge from socket",
+            "passed": true,
+            "evidence": "hand=True socket=False"
+        },
+        {
+            "check": "Reader rejects data blocks via interaction layers",
+            "passed": true,
+            "evidence": "socket mask=4 block mask=1"
+        },
+        {
+            "check": "Main preview UI reachable through XR ray",
+            "passed": true,
+            "evidence": "hit=Toggle preview"
+        },
+        {
+            "check": "Simulator trigger clicks preview button",
+            "passed": true,
+            "evidence": "open=False"
+        },
+        {
+            "check": "Main optional teleport destination is safe",
+            "passed": true,
+            "evidence": "destination=(1.90, 0.04, -1.70)"
+        },
+        {
+            "check": "T and trigger teleport to Main pad",
+            "passed": true,
+            "evidence": "head=(1.90, 1.64, -1.70) target=(1.90, 0.04, -1.70)"
+        },
+        {
+            "check": "Main wall head clipping fades without overriding tracking",
+            "passed": true,
+            "evidence": "blocked=True alpha=1 local=(-0.55, 1.60, 0.00)"
+        },
+        {
+            "check": "Head fade recovers after retreat",
+            "passed": true,
+            "evidence": "blocked=False alpha=0"
+        }
+    ]
+}

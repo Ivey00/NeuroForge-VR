@@ -1,0 +1,48 @@
+{
+    "modelsCompared":  564,
+    "modelsChanged":  [
+
+                      ],
+    "preserved":  [
+                      {
+                          "path":  "Assets\\_NeuroForge\\Scenes\\NeuroForge_XRTest.unity",
+                          "unchanged":  true,
+                          "sha256":  "66644B0DE0D9042018D8AF955464BAF5107C226E78849CAC33DC9AEB24324968"
+                      },
+                      {
+                          "path":  "Assets\\_NeuroForge\\Prefabs\\NeuroForge_XROrigin.prefab",
+                          "unchanged":  true,
+                          "sha256":  "D9A7AF01DDFAD582C7BA49380EEC77B86CA13ACA0CB2A005D2C80280EFFF073D"
+                      },
+                      {
+                          "path":  "Assets\\_NeuroForge\\Scripts\\XR\\PlayerSafety.cs",
+                          "unchanged":  true,
+                          "sha256":  "6753B6BB0E4734A1A8D8ABFFD969CCD72CCFBCC83B852B7B65F780001D3023E4"
+                      },
+                      {
+                          "path":  "Assets\\_NeuroForge\\Scripts\\XR\\TeleportMode.cs",
+                          "unchanged":  true,
+                          "sha256":  "F136707DFE3F1560D2F81EE69C5F7C3F1E0E684C04EEC662191D4D12D9A87C8E"
+                      },
+                      {
+                          "path":  "Assets\\_NeuroForge\\Scripts\\XR\\ObstructionFilter.cs",
+                          "unchanged":  true,
+                          "sha256":  "AA5FFD2CF9F5D2F97E438C279C520E0CB5AA08FE0C2E02DF6574A46D06FBCD0A"
+                      },
+                      {
+                          "path":  "Assets\\_NeuroForge\\Scripts\\XR\\SafeTeleportAnchor.cs",
+                          "unchanged":  true,
+                          "sha256":  "0263275C71D7BC0E77E8B5075BB707A8ECE8F444CDC67193D0A2BBEF15FE54F8"
+                      },
+                      {
+                          "path":  "Packages\\manifest.json",
+                          "unchanged":  true,
+                          "sha256":  "D2354018CB477E490E93D151FD72CAEFC95E283EDB455C0C92EE335F6A9C591E"
+                      },
+                      {
+                          "path":  "Packages\\packages-lock.json",
+                          "unchanged":  true,
+                          "sha256":  "26009F706308FBC412D3F0D7727497289ACB445B7DC979AAA513AC33E0DBA777"
+                      }
+                  ]
+}
