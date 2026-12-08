@@ -1,0 +1,61 @@
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Bb]uilds/
+[Bb]uild/
+.vs/
+*.csproj
+*.sln
+*.suo
+*.user
+*.pidb
+*.booproj
+*.unityproj
+*.opendb
+*.VC.db
+*.apk
+*.aab
+*.unitypackage
+
+# IDEs and editors
+.idea/
+.vscode/
+*.iml
+*.sln.iml
+
+# Operating system files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+Desktop.ini
+
+# Unity-generated files and caches
+[Mm]emory[Cc]aptures/
+[Rr]ecordings/
+[Cc]rash[Rr]eports/
+[Aa]sset[Ss]tore[Tt]ools/
+[Bb]urst[Ba]debug[Ii]nformation[Do]o/
+[Tt]ext[Mm]esh*[Pp]ro/
+SysInfo.txt
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+
+# Build and package artifacts
+*.apk
+*.aab
+*.aar
+*.gradle/
+.gradle/
+*.unitypackage
+
+# Version-control metadata
+[Pp]lastic[Ss]erverData/
+[Pp]lastic[Ss]cm/
