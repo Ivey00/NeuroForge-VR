@@ -6,7 +6,7 @@ using UnityEngine.XR.Interaction.Toolkit;
 
 namespace NeuroForge.XR
 {
-    [DefaultExecutionOrder(-100)]
+    [DefaultExecutionOrder(-230)]
     [RequireComponent(typeof(CharacterController), typeof(XROrigin))]
     public class PlayerSafety : MonoBehaviour
     {
@@ -39,7 +39,15 @@ namespace NeuroForge.XR
                     && !Physics.CheckSphere(ray.transform.position, .03f, solidMask, QueryTriggerInteraction.Ignore);
         }
         public bool ClearPath(Vector3 a, Vector3 b) => !Physics.Linecast(a, b, solidMask, QueryTriggerInteraction.Ignore);
-        public bool DestinationClear(Vector3 feet) => !Physics.CheckCapsule(feet + Vector3.up * .35f, feet + Vector3.up * Mathf.Max(.35f, body.height - .3f), .28f, solidMask, QueryTriggerInteraction.Ignore);
+        public bool DestinationClear(Vector3 feet)
+        {
+            var capsule = body != null ? body : GetComponent<CharacterController>();
+            // Anchors must remain supported by environment geometry and clear of movable props too.
+            return Physics.Raycast(feet + Vector3.up * .1f, Vector3.down, .3f, solidMask, QueryTriggerInteraction.Ignore)
+                && !Physics.CheckCapsule(feet + Vector3.up * .35f,
+                    feet + Vector3.up * Mathf.Max(.35f, capsule.height - .3f), .28f,
+                    solidMask | (1 << 10), QueryTriggerInteraction.Ignore);
+        }
         void Update()
         {
             var head = origin.Camera.transform.position;
@@ -48,12 +56,15 @@ namespace NeuroForge.XR
             if (!HeadBlocked) safeHead = head;
             if (fade != null) fade.alpha = Mathf.MoveTowards(fade.alpha, HeadBlocked ? 1 : 0, Time.unscaledDeltaTime * 8);
             // Tracking stays untouched. The collision capsule follows the physical head horizontally.
-            var local = origin.CameraInOriginSpacePos;
-            body.height = Mathf.Clamp(local.y, .9f, 2.2f);
-            body.center = new Vector3(local.x, body.height * .5f + body.skinWidth, local.z);
+            if (!HeadBlocked)
+            {
+                var local = origin.CameraInOriginSpacePos;
+                body.height = Mathf.Clamp(local.y, .9f, 2.2f);
+                body.center = new Vector3(local.x, body.height * .5f + body.skinWidth, local.z);
+            }
 #if UNITY_EDITOR || UNITY_STANDALONE
             var k = Keyboard.current;
-            if (k == null || HeadBlocked || TeleportAiming) return;
+            if (k == null || HeadBlocked || TeleportAiming || k.tKey.isPressed) return;
             var direction = new Vector2((k.dKey.isPressed ? 1 : 0) - (k.aKey.isPressed ? 1 : 0), (k.wKey.isPressed ? 1 : 0) - (k.sKey.isPressed ? 1 : 0));
             var forward = Vector3.ProjectOnPlane(origin.Camera.transform.forward, Vector3.up).normalized;
             body.Move((forward * direction.y + Vector3.Cross(Vector3.up, forward) * direction.x).normalized * desktopSpeed * Time.deltaTime);

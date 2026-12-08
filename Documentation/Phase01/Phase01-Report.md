@@ -1,43 +1,73 @@
-﻿# Phase 01 report
+﻿# Phase 01 validation report
 
-Status: PARTIAL PASS — implementation saved; runtime validation and APK BLOCKED by unresponsive Unity MCP after entering Play Mode. No Phase 02 work performed.
+Status: PARTIAL PASS. Automated validation passed; final APK/deployment results are recorded below. Physical controller, rendering and comfort checks require user confirmation. Phase 02 has not started.
 
-## Context and changes
+## Scope and preserved foundation
 
-Read AGENTS.md, ROADMAP.md and Phase 00 reports before modifications. Updated approval scope to Phase 01. Recorded the user's confirmation that the Phase 00 application launched and displayed its scene in the physical Quest 2; no additional performance/interaction claim is made.
+Resumed the existing implementation from commit 899cc55; did not regenerate the scene or rebuild the foundation from scratch. Unity MCP verified C:/Users/pc dell/Documents/MTI/Base TI/NeuroForge-VR on Unity 2022.3.62f2. Editor confirmed outside Play Mode before changes. Phase 00 URP 14.0.12, XR Management 4.4.0, OpenXR 1.14.3, XRI 2.6.4, Input System 1.11.2 and Android IL2CPP/ARM64/Linear/Vulkan settings retained. No Unity/package upgrade or new dependency.
 
-Kept Unity 2022.3.62f2 and Phase 00 URP/OpenXR/Input System/XRI package versions. Imported installed XRI 2.6.4 Starter Assets and XR Device Simulator samples into Assets/ThirdParty/XRI. Imported installed TMP Essential Resources for readable SDF text. No package upgrade, new framework or external dependency.
+NeuroForge_Main and SampleScene remain preserved. Main is the only enabled production build scene. Test builds supply NeuroForge_XRTest explicitly, so production settings are unchanged. Reopened Main and XRTest after validation. No missing scene scripts or compilation failure detected. No final rooms, educational missions, NOVA dialogue, ML or audio implemented.
 
-Created reusable Assets/_NeuroForge/Prefabs/NeuroForge_XROrigin.prefab and rebuilt only NeuroForge_XRTest.unity. Main and SampleScene preserved. Production build settings remain Main-only; test build menu uses an explicit XRTest scene list and restores build settings in finally.
+## Corrections
 
-Rig uses sample XROrigin, tracked camera/controllers, direct/ray interactors, InputActionManager, CharacterController/driver, continuous movement, snap turn, TeleportationProvider, EventSystem/XR UI and Interaction Manager. Disabled sample modality switching, continuous turning, gaze/poke interaction, flying, climbing and grab locomotion. Added explicit right-B/T teleport aiming to avoid locomotion conflicts.
+- Disabled only the optional simulator help-overlay prefab: its UI indexed controls from deliberately removed XYZ bindings, causing ArgumentOutOfRangeException. Simulator operation remains enabled; controls are documented separately. Removed unused gaze sample initialization from the scene.
+- Replaced empty right-move/left-turn channels with named Vector2 actions using scaleVector2(x=0,y=0). This preserves left-only continuous movement/right-only snap turning and avoids observed Input System ReadInput/ApplyProcessors exceptions for empty channels. Other standard sample actions remain unchanged.
+- Safety now runs at -230, navigation gating at -220, before XRI locomotion at -210. Previously the controller driver could reposition the capsule before head clipping was detected. When head-blocked, capsule dimensions/centre stay at their last safe values; tracking is untouched, image fades and artificial locomotion pauses. Returning clears the fade. A segment from the last safe head position also detects a head that moves completely beyond a wall.
+- Teleport landing requires supporting environment geometry and a capsule clear of both static environment and Grabbable-layer props. Unsupported outside-floor targets are rejected. Visibility and locked-door checks remain enforced.
+- Door closing checks the actual Character Controller bounds, including horizontal room-scale offset, rather than only XR Origin position.
+- Preserved/saved reusable NeuroForge_XROrigin.prefab and existing XRTest scene. No scene regeneration was used for these corrections.
 
-Custom scripts: PlayerSafety (body WASD, Q/E turn, capsule size/head safety fade and UI ray obstruction gate), ObstructionFilter (head/hand/target line-of-sight), SafeTeleportAnchor (visibility and empty capsule), TeleportMode and TestDoor. Tracked poses are never forcibly moved backward. Safety fades on head overlap OR crossing geometry from the last safe head position; artificial locomotion stops during fade. Capsule radius 0.28 m, skin 0.025 m, step 0.2 m, height 0.9–2.2 m. Move speed 1.5 m/s; snap 30 degrees / 0.3 s.
+## Automated evidence
 
-Environment: cream floor, mint outer walls, purple room partition, orange lockable doorway, corridor/corner obstacles, collidable turquoise table, 3 colored rigidbody grabbables (velocity tracking), socket, 3 turquoise anchors and readable TMP world-space door button/instructions. Environment layer 8, Player 9, Grabbable 10. Environment collides with player and props; player/props collision disabled to prevent held objects pushing the body. World-space graphic raycaster checks 3D environment occlusion.
+Automated-Geometry.json: 17/17 PASS. Tests call CharacterController.Move on the actual scene capsule, not merely inspect colliders. Covered closed door stopping at z=1.57, open doorway passage, east/west/north/south walls, diagonal outer corner, narrow corridor, table, supporting floor, obstruction/head queries, singleton counts, three grabbables, physics collision matrix and unsupported teleport destination rejection.
 
-Simulator: root tagged EditorOnly, removed XYZ keyboard tracked-device translation, changed controller WASD axis to arrow keys, removed Q/E resting-hand axis and T toggle-left. WASD now drives the capsule, never the tracked camera. Controls documented in Controls.md and imported-sample README.
+Automated-PlayMode.json: 30/30 PASS after corrections. Covered WASD in four directions; desktop snap; standard move/snap provider paths; teleport aim pausing/resuming locomotion; simulated left stick through the saved action binding; simulated right-stick snap; programmatic left/right direct select/release and ray select; automatic socket insertion and removal by a hand interactor; grab filter and UI ray obstruction across locked door; programmatic UI button event opening/locking with text feedback; blocked doorway teleport; successful visible-anchor teleport; prop-occupied capsule rejection; head overlap fade, complete wall crossing remaining blocked, recovery; room-scale capsule preventing door closure.
 
-## Verification actually performed
+The test harness is Editor-only. It temporarily uses synthetic input, isolates physical pointer/keyboard input, restores input settings/devices, and stops Play Mode automatically. Tracking is suspended only within the manual-pose test fixture to simulate penetration; production tracking is never overridden. Tests are repeatable through Phase01Validation.RunGeometry() outside Play Mode and Phase01PlayValidation.Begin() via MCP. No artificial .NET test project or new package was created.
 
-Unity MCP read-only audit confirmed correct project, outside Play Mode and no build/compilation underway before edits. Initial runtime scripts and scene builder compiled; builder executed successfully and saved the scene/prefab. Editor readback confirmed exactly 1 camera, AudioListener, EventSystem and XR Interaction Manager. Teleport mode normal/teleport ray references were non-null. Both TMP labels use LiberationSans SDF.
+Earlier diagnostic runs exposed a nondeterministic forced socket-release test (socket could recapture before extraction); final check removes via a holding hand interactor. Earlier input/head checks exposed real empty-channel and update-order issues; these were corrected before the final 30/30 result. Programmatic selection/UI events do not certify physical grip/trigger mapping or real ray-pointer clicks.
 
-MCP entered Play Mode, then stopped answering pings/commands. Subsequent stop requests timed out. Requested the user to inspect/stop Play Mode or report a dialog/freeze. No evidence yet identifies the cause. Do not attribute it to a proven simulator defect or report runtime checks as passed. Application.runInBackground was added for Editor execution, but its effect remains unverified.
+## Configuration checks
 
-Later source edits (ray safety gate, binding corrections, geometry validator and build menu) need compilation after the Editor recovers. The geometry validator is provided at NeuroForge > Phase 01 > Validate Geometry; it actually calls CharacterController.Move repeatedly against door/walls/corners/corridor/table/floor and writes Automated-Geometry.json. It has NOT been executed yet. No fabricated test result file was created.
+One active camera, AudioListener, EventSystem and XR Interaction Manager. Character Controller radius 0.28 m, skin 0.025 m, step 0.2 m, height clamp 0.9–2.2 m. Simulated initial head height was about 1.36 m; real tracking height remains a headset check. Continuous movement 1.5 m/s; snap 30 degrees / 0.3-second debounce. No flying/climbing/grab locomotion or continuous turn enabled.
 
-PENDING: actual WASD and snap inputs, capsule collision tests, continuous Quest locomotion, direct/ray grab/release, socket, UI, teleport safety, fade/recovery, Rigidbody stability, final Console inspection and scene reopen after latest edits. Physical tests require user confirmation. 72 FPS is an unmeasured target.
+Layers: Environment 8, Player 9, Grabbable 10. Environment-player and environment-prop collisions enabled; player-prop collisions disabled to stop held props pushing the capsule. World-space UI has environment occlusion. Direct/ray filters check head/hand/target visibility; controller rays starting beyond walls are disabled. Teleport is optional and limited to explicit visible anchors with clear supported landing capsules.
 
-## Build and deployment
+WASD drives CharacterController.Move, not the tracked camera. Q/E snaps around the head through XROrigin. Simulator translation bindings were removed, stick simulation uses arrow keys and T aims teleport. When simulating a stick, release arrow keys while still holding Shift/Space so the selected simulated controller recentres. See Controls.md. Simulator root is EditorOnly and excluded from Android.
 
-Phase 01 APK has NOT been built. Intended output Builds/Android/NeuroForge-Phase01-XRTest.apk. No duplicate build was launched. The build menu checks Play Mode/build state and uses only XRTest in BuildPlayerOptions; production scene settings are restored afterward. ADB/install/launch were not attempted for Phase 01 because no Phase 01 artifact exists. The previous Phase 00 APK is not a substitute.
+## Console and XR validation
 
-Known Phase 00 warnings: optional PoseControl/StickControl migration remains deferred for the validated sample defaults; native OpenXR library is 4 KB aligned, compatible with the previously queried Quest 2 Android 14/4096-byte page configuration. Changes here do not claim 16 KB device support.
+No compilation failure or missing scripts in final Editor audit. XR Project Validation: zero errors; two optional PoseControl/StickControl migration warnings retained for validated sample compatibility. They do not block building. OpenXR ARM64 library remains 4 KB aligned; the earlier Quest 2 query verified Android 14/API 34/PAGE_SIZE=4096. No support for 16 KB devices or newer firmware is claimed without validation.
 
-## Remaining actions
+Editor Play Mode exit still emits 'Call to StopSubsystems without an initialized manager'. It did not prevent simulator tests or the build; retain as an Editor lifecycle warning to monitor, not a passed headset result. Reloads can transiently disconnect MCP. Latest test run had no simulator UI or input processor exceptions.
 
-Recover Unity response and stop Play Mode. Refresh/compile, inspect Console, run geometry validator and Play Mode input/interaction tests, fix any failures, save/reopen scene, build explicit XRTest APK, verify signature/ABI, check ADB authorization and deploy if available. Follow Manual-Validation.md for headset checks. Confirm actual behavior before PASS. Do not start Phase 02.
+## Imported model preservation
 
-The last confirmed Editor state was entering Play Mode. Stop commands did not return success, so final Play Mode exit cannot yet be certified. Saved source and scene assets are preserved independently of that state. Git commits and verified external backup are recorded below.
+User-added third-party/Meshy content under Assets/_NeuroForge/Models was not deleted, replaced, converted or modified. No model C# import blocker was found. ImportedModels-Integrity.json records a baseline SHA256 for 262 original files (118,229,980 bytes). Recheck before final preservation confirms unchanged content. These pre-existing untracked model additions are included in the external source backup without staging them into the validation code commit.
 
-Preservation checkpoint: source and saved assets committed as implementation awaiting runtime validation; see Commit-Record.txt. External source backup: C:\Users\pc dell\Documents\MTI\Base TI\NeuroForge-VR-Backups\Phase01-20261208-164126. Repository.bundle preserves Git history; Backup-Verification.json records SHA256 source checks. No Phase 01 APK exists in this backup.
+## Manual gate
+
+Physical left/right controller grips and triggers, tracked head/controller poses, readable stereo UI, actual ray-pointer clicks, real walking comfort, headset collision approaches, socket handling and fade comfort remain unconfirmed until the user reports results. A successful build/install/launch does not pass these checks. 72 FPS remains an unmeasured target. See Manual-Validation.md and Controls.md. Stop after Phase 01; explicit approval is required for Phase 02.
+
+## Build, deployment and preservation
+
+Initial build job build-3d9ec3df39 succeeded in 408.517 seconds, 0 errors, 3 warnings. It was superseded by a sequential rebuild after the final door, input and head-safety corrections; no concurrent duplicate build was launched. Final build job: build-b8872e4b27. Output: Builds/Android/NeuroForge-Phase01-XRTest.apk.
+
+Final job result, APK signature/ABI/hash, ADB deployment outcome, final Editor state, Git validation commit and exact verified backup location are recorded below once available.
+
+Final build/deployment evidence (2026-12-08):
+
+- build-b8872e4b27 SUCCEEDED in 43.352 seconds, 0 errors / 3 known warnings. The completed initial build was superseded sequentially, not duplicated concurrently.
+- BuildReport scene steps name only Assets/_NeuroForge/Scenes/NeuroForge_XRTest.unity; options include IL2CPP, Development and DetailedBuildReport.
+- Final APK size: 44,237,541 bytes. SHA256: 7397048A1D206E731E39903C6722D7A7BC2CDEDCA3C6893E31DE0D378ABFA2DD. MCP summary total 535.43 MB includes build data and is not the APK file size.
+- apksigner verification succeeded (v2 signature, one signer). aapt verified com.neuroforge.vr 0.1.0/code 1, UnityPlayerActivity, arm64-v8a, minimum API 29 and target API 34.
+- ADB was initially unauthorized, then authorized; briefly disconnected after build. User reconnected it. Final adb install -r returned Success on authorized Quest 2.
+- am start -W returned Status: ok / COLD launch of com.neuroforge.vr/com.unity3d.player.UnityPlayerActivity. App PID 19704 was present and the activity was focused. A later PID query confirmed the process remained running.
+- Quest-Startup.log captures this process's startup: OpenXR reports Vulkan, Oculus Touch Controller Profile (17 actions), two swapchain views and XR session reaching FOCUSED. No Exception/FATAL/Error lines were found in the captured filtered startup sample. This is a startup check, not a complete runtime soak or performance profile.
+- Quest queried again: Android 14, PAGE_SIZE=4096. The 16 KB library alignment warning does not block this measured 4 KB configuration.
+- Final Editor audit: correct root, not playing, not building, scriptCompilationFailed=false, XRTest active, NeuroForge_Quest pipeline, production scene list Main-only. Imported model baseline hashes: all 262 files unchanged. Code/document diff whitespace check passed; generated Unity YAML formatting was left intact.
+- Physical gameplay, readability, tracking comfort and 72 FPS remain unconfirmed. The user was given the headset checklist and asked to report individual results; deployment success alone is not sufficient for PASS.
+
+Detailed machine-readable results: Build-Deployment.json, Automated-Geometry.json, Automated-PlayMode.json. Manual checks: Manual-Validation.md. Local Git validation commit and verified external backup follow below.
+
+Verified external backup location: C:\Users\pc dell\Documents\MTI\Base TI\NeuroForge-VR-Backups\Phase01-Validated-20261208-181002. Contains complete source (including untouched imported models), final APK under Artifacts, Git Repository.bundle and Backup-Verification.json with SHA256 checks. Same-disk backup; off-device disaster recovery is not established. Validation commit is recorded in Commit-Record.txt by a following record commit.

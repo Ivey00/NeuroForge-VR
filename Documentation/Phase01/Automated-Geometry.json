@@ -1,0 +1,90 @@
+{
+    "mode": "Editor CharacterController.Move and physics queries; not physical headset tests",
+    "results": [
+        {
+            "check": "Locked door blocks actual capsule movement",
+            "passed": true,
+            "evidence": "Stopped z=1.57"
+        },
+        {
+            "check": "Open door allows passage into corridor",
+            "passed": true,
+            "evidence": "Reached z=4"
+        },
+        {
+            "check": "Outer wall prevents artificial exit",
+            "passed": true,
+            "evidence": "Stopped x=5.545"
+        },
+        {
+            "check": "West wall prevents artificial exit",
+            "passed": true,
+            "evidence": "Stopped x=-5.545"
+        },
+        {
+            "check": "South wall prevents artificial exit",
+            "passed": true,
+            "evidence": "Stopped z=-5.545"
+        },
+        {
+            "check": "North wall prevents artificial exit",
+            "passed": true,
+            "evidence": "Stopped z=9.545001"
+        },
+        {
+            "check": "Diagonal corner prevents exit",
+            "passed": true,
+            "evidence": "(5.55, 0.05, 9.55)"
+        },
+        {
+            "check": "Narrow corridor side wall collision",
+            "passed": true,
+            "evidence": "(0.77, 0.05, 4.00)"
+        },
+        {
+            "check": "Table blocks body movement",
+            "passed": true,
+            "evidence": "Stopped z=-1.905"
+        },
+        {
+            "check": "Floor supports capsule",
+            "passed": true,
+            "evidence": "Feet y=-1.117587E-08"
+        },
+        {
+            "check": "Closed doorway blocks line of sight",
+            "passed": true,
+            "evidence": "Environment-layer raycast"
+        },
+        {
+            "check": "Head penetration geometry detected",
+            "passed": true,
+            "evidence": "Sphere inside closed door"
+        },
+        {
+            "check": "Clear head recovery position",
+            "passed": true,
+            "evidence": "Sphere outside door"
+        },
+        {
+            "check": "One camera / listener / event system / manager",
+            "passed": true,
+            "evidence": "Active scene component counts"
+        },
+        {
+            "check": "Three physics grabbables",
+            "passed": true,
+            "evidence": "XRGrabInteractable count"
+        },
+        {
+            "check": "Environment-player collision enabled",
+            "passed": true,
+            "evidence": "Physics layer matrix 8/9"
+        },
+        {
+            "check": "Teleport outside supported environment rejected",
+            "passed": true,
+            "evidence": "No supporting floor outside environment"
+        }
+    ]
+}

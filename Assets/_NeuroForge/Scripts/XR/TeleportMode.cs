@@ -3,7 +3,7 @@ using UnityEngine.InputSystem;
 using UnityEngine.XR.Interaction.Toolkit;
 namespace NeuroForge.XR
 {
-    [DefaultExecutionOrder(-90)]
+    [DefaultExecutionOrder(-220)]
     public class TeleportMode : MonoBehaviour
     {
         public GameObject normalRay, teleportRay;

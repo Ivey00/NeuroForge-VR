@@ -1,0 +1,19 @@
+﻿{
+    "job":  "build-b8872e4b27",
+    "result":  "Succeeded",
+    "errors":  0,
+    "warnings":  3,
+    "durationSeconds":  43.3520226,
+    "apk":  "C:\\Users\\pc dell\\Documents\\MTI\\Base TI\\NeuroForge-VR\\Builds\\Android\\NeuroForge-Phase01-XRTest.apk",
+    "apkBytes":  44237541,
+    "sha256":  "7397048A1D206E731E39903C6722D7A7BC2CDEDCA3C6893E31DE0D378ABFA2DD",
+    "signature":  "apksigner verified APK v2",
+    "abi":  "arm64-v8a",
+    "minSdk":  29,
+    "targetSdk":  34,
+    "scene":  "Assets/_NeuroForge/Scenes/NeuroForge_XRTest.unity",
+    "adbInstall":  "Success",
+    "adbLaunch":  "Status ok; UnityPlayerActivity COLD launch",
+    "runningPid":  "19704",
+    "physicalChecks":  "Pending user confirmation"
+}

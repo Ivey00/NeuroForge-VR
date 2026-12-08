@@ -97,10 +97,12 @@ public static class Phase01Builder
         foreach(var t in setup.GetComponentsInChildren<Transform>(true)) if(t.name=="Gaze Interactor" || t.name=="Climb Teleport" || t.name=="Poke Interactor")t.gameObject.SetActive(false);
         var asset=AssetDatabase.LoadAssetAtPath<InputActionAsset>(Vendor+"XRI Default Input Actions.inputactions");
         var move=setup.GetComponentInChildren<DynamicMoveProvider>(true); move.enabled=true; move.moveSpeed=1.5f; move.enableFly=false; move.enableStrafe=true; move.forwardSource=camera.transform;
-        move.leftHandMoveAction=Action(asset,"XRI LeftHand Locomotion/Move"); move.rightHandMoveAction=new InputActionProperty();
+        move.leftHandMoveAction=Action(asset,"XRI LeftHand Locomotion/Move");
+        move.rightHandMoveAction=new InputActionProperty(new InputAction("Unused Right Move",InputActionType.Value,"<XRController>{RightHand}/{Primary2DAxis}",processors:"scaleVector2(x=0,y=0)",expectedControlType:"Vector2"));
         move.leftHandMovementDirection=DynamicMoveProvider.MovementDirection.HeadRelative;
         var turn=setup.GetComponentInChildren<ActionBasedSnapTurnProvider>(true); turn.enabled=true; turn.turnAmount=30; turn.debounceTime=.3f; turn.enableTurnAround=false;
-        turn.leftHandSnapTurnAction=new InputActionProperty(); turn.rightHandSnapTurnAction=Action(asset,"XRI RightHand Locomotion/Snap Turn");
+        turn.leftHandSnapTurnAction=new InputActionProperty(new InputAction("Unused Left Turn",InputActionType.Value,"<XRController>{LeftHand}/{Primary2DAxis}",processors:"scaleVector2(x=0,y=0)",expectedControlType:"Vector2"));
+        turn.rightHandSnapTurnAction=Action(asset,"XRI RightHand Locomotion/Snap Turn");
         var driver=origin.GetComponent<CharacterControllerDriver>(); driver.locomotionProvider=move; driver.minHeight=.9f; driver.maxHeight=2.2f;
         GameObject normal=null, tele=null;
         foreach(var ray in setup.GetComponentsInChildren<XRRayInteractor>(true))
@@ -149,6 +151,7 @@ public static class Phase01Builder
         // Simulator exists only in Editor; build callback removes it from Android scene data.
         var sim=(GameObject)PrefabUtility.InstantiatePrefab(AssetDatabase.LoadAssetAtPath<GameObject>("Assets/ThirdParty/XRI/XR Device Simulator/XR Device Simulator.prefab"));
         sim.name="Desktop XR Device Simulator"; sim.tag="EditorOnly";
+        sim.GetComponent<UnityEngine.XR.Interaction.Toolkit.Inputs.Simulation.XRDeviceSimulator>().deviceSimulatorUI=null;
         PrefabUtility.SaveAsPrefabAsset(setup,"Assets/_NeuroForge/Prefabs/NeuroForge_XROrigin.prefab");
         EditorSceneManager.SaveScene(scene,"Assets/_NeuroForge/Scenes/NeuroForge_XRTest.unity");
         // Production scene configuration stays unchanged; test build supplies an explicit scene list.

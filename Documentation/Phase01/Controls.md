@@ -1,9 +1,22 @@
-﻿# Phase 01 controls
+﻿# Phase 01 validation controls
 
-Quest 2: left stick moves at 1.5 m/s relative to head direction; right stick snaps 30 degrees with 0.3 s debounce; grip grabs/releases; trigger activates/UI-selects. Hold right B to aim teleport; press trigger while holding B to request an anchor. Release B to return to normal ray. Movement and turning pause during teleport aim. Teleport requires clear sight and an empty landing capsule. Walls and the locked door block both rays and access.
+Quest 2:
+- Left stick: head-relative continuous movement, 1.5 m/s.
+- Right stick: 30-degree snap turn, 0.3-second debounce.
+- Grip: grab / hold; release grip to drop. Test both hands.
+- Trigger: UI press and object activation.
+- Hold right B: aim optional teleport; press trigger at a visible turquoise anchor, then release B. Movement pauses while aiming and resumes afterward.
 
-Desktop Editor: open NeuroForge_XRTest and enter Play Mode. WASD moves the Character Controller body; Q/E snaps 30 degrees. Right mouse + mouse movement rotates the simulated head. Hold left Shift to manipulate left controller or Space for right; G is grip; left mouse is trigger/UI select. R toggles simulator rotate/translate mouse mode; Tab cycles simulated devices; Escape stops manipulation. Hold T to aim teleport and click left mouse to confirm. Arrow keys simulate the selected controller stick; use WASD for ordinary body movement. Backslash toggles cursor lock. Simulator UI explains remaining standard sample controls.
+Desktop simulator (open NeuroForge_XRTest and enter Play Mode):
+- WASD moves the collision-aware body; Q/E snaps it. These keys do not translate tracked devices.
+- Right mouse + mouse movement: simulated head look.
+- Hold Shift for left controller or Space for right controller; move the mouse to manipulate the chosen controller. R switches mouse rotation/translation.
+- G simulates grip; left mouse simulates trigger/UI press.
+- T + left click: optional teleport.
+- Arrow keys simulate the selected controller stick. Tab cycles devices; Escape stops manipulation; backslash changes cursor lock.
 
-WASD and Q/E were removed from simulator device-translation and stick bindings to avoid duplicate movement/turning. The simulator root is tagged EditorOnly and is stripped from Android builds. Physical tracking is never forced backward; geometry penetration fades to black until the user physically retreats. Never use a real wall as a test obstacle.
+The optional stock simulator help overlay is disabled because it indexes controls from the removed XYZ keyboard bindings. This document and the in-scene instruction panel replace it. The simulator itself remains enabled in Editor and is stripped from the Android build.
 
-Comfort: prefab moveSpeed 1.5 m/s, snap turn 30 degrees, 0.3 s debounce; tune down if needed. No continuous turn, flying, grab locomotion or climbing is enabled. Optional sample tunneling vignette remains available. These settings are not evidence of comfortable use until tested by the user.
+The rig never forces the tracked head backward. Virtual wall penetration fades to black and blocks artificial movement; physically retreat to recover. Use an open real play area. Move/snap settings remain configurable on the prefab. 72 FPS and comfort require physical validation.
+
+When testing simulated controller sticks, release the arrow keys while still holding Shift/Space, then release the modifier. This recentres the selected simulated stick before switching devices.

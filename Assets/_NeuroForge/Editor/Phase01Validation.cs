@@ -29,6 +29,12 @@ public static class Phase01Validation
             record("Open door allows passage into corridor",p.transform.position.z>3,"Reached z="+p.transform.position.z); door.SetActive(true);
             place(new Vector3(0,.05f,-3)); walk(new Vector3(.05f,0,0),200);
             record("Outer wall prevents artificial exit",p.transform.position.x<5.65f,"Stopped x="+p.transform.position.x);
+            place(new Vector3(0,.05f,-3)); walk(new Vector3(-.05f,0,0),200);
+            record("West wall prevents artificial exit",p.transform.position.x> -5.65f,"Stopped x="+p.transform.position.x);
+            place(new Vector3(0,.05f,-3)); walk(new Vector3(0,0,-.05f),200);
+            record("South wall prevents artificial exit",p.transform.position.z> -5.65f,"Stopped z="+p.transform.position.z);
+            place(new Vector3(3,.05f,7)); walk(new Vector3(0,0,.05f),200);
+            record("North wall prevents artificial exit",p.transform.position.z<9.65f,"Stopped z="+p.transform.position.z);
             place(new Vector3(4,.05f,8)); walk(new Vector3(.04f,0,.04f),200);
             record("Diagonal corner prevents exit",p.transform.position.x<5.65f && p.transform.position.z<9.65f,p.transform.position.ToString());
             place(new Vector3(0,.05f,3)); walk(new Vector3(.04f,0,.01f),100);
@@ -43,6 +49,7 @@ public static class Phase01Validation
             record("One camera / listener / event system / manager",UnityEngine.Object.FindObjectsOfType<Camera>().Length==1 && UnityEngine.Object.FindObjectsOfType<AudioListener>().Length==1 && UnityEngine.Object.FindObjectsOfType<UnityEngine.EventSystems.EventSystem>().Length==1 && UnityEngine.Object.FindObjectsOfType<XRInteractionManager>().Length==1,"Active scene component counts");
             record("Three physics grabbables",UnityEngine.Object.FindObjectsOfType<XRGrabInteractable>().Length==3,"XRGrabInteractable count");
             record("Environment-player collision enabled",!Physics.GetIgnoreLayerCollision(8,9),"Physics layer matrix 8/9");
+            record("Teleport outside supported environment rejected",!p.DestinationClear(new Vector3(20,0,20)),"No supporting floor outside environment");
         }
         finally {door.SetActive(true); cc.enabled=false; p.transform.position=initial; cc.center=center;cc.height=height;cc.enabled=true;Physics.SyncTransforms();}
         Directory.CreateDirectory("Documentation/Phase01"); File.WriteAllText("Documentation/Phase01/Automated-Geometry.json",JsonUtility.ToJson(report,true));

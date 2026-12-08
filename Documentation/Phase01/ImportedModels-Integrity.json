@@ -1,0 +1,1050 @@
+﻿[
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\brain\\source\\BRAIN.fbx",
+        "sha256":  "AEF15562CA45332BC5D4B3FC944FBD6CB5E7DDE4914E54B8069464A238280203"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\brain-in-a-jar\\source\\brain.fbx",
+        "sha256":  "D15FFF594423051E85C776AFF6CB81C20B8CB73C42D33E38B71BFDABCA37D8AA"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\data-cartridge\\Meshy_AI_Neon_Data_Bites_20261208_texture_fbx\\Meshy_AI_Neon_Data_Bites_20261208_texture.fbx",
+        "sha256":  "EC27A824AC1455D6CDBCAC06408C265BFDFA1E0BB1D2715A654DA667FE281B1B"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\data-cartridge\\Meshy_AI_Neon_Data_Bites_20261208_texture_fbx\\Meshy_AI_Neon_Data_Bites_20261208_texture.png",
+        "sha256":  "58BF03EEBC1C2B0D29461E7F4C5B99470AE3717AE38ECB90C1AA1764384F482C"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\data-cartridge\\Meshy_AI_Neon_Data_Bites_20261208_texture_fbx\\Meshy_AI_Neon_Data_Bites_20261208_texture_metallic.png",
+        "sha256":  "CF8E1433689B10AAD650CAE03B86EBBE5E35458E996D7728DDC3E4ACFFF157F8"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\data-cartridge\\Meshy_AI_Neon_Data_Bites_20261208_texture_fbx\\Meshy_AI_Neon_Data_Bites_20261208_texture_normal.png",
+        "sha256":  "CB26BB81B2D91E87C8AAA34F5149833D1DB3202E48B528A1811FA188A9E4142C"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\data-cartridge\\Meshy_AI_Neon_Data_Bites_20261208_texture_fbx\\Meshy_AI_Neon_Data_Bites_20261208_texture_roughness.png",
+        "sha256":  "DD0D193610055628A68A25F7F7881A06A3D59F8251F2A456AF0D0CA9DB80C047"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\Data-Reader\\Meshy_AI_Retro_Toaster_20261208_texture_fbx\\Meshy_AI_Retro_Toaster_20261208_texture.fbx",
+        "sha256":  "4AEA5A02C3F9F0110D0FA5667C604196B79FB2C953D04BA0E1D532ABC7DF2AF5"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\Data-Reader\\Meshy_AI_Retro_Toaster_20261208_texture_fbx\\Meshy_AI_Retro_Toaster_20261208_texture.png",
+        "sha256":  "E903C16EDC44CB0490B188F4D442B0C33823652771B36D5D9D0A89CCF20FE3DF"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\Data-Reader\\Meshy_AI_Retro_Toaster_20261208_texture_fbx\\Meshy_AI_Retro_Toaster_20261208_texture_metallic.png",
+        "sha256":  "3E8D2B8234B7175E41EFD231A82BE17D0070E69AFF09CB539216762C75192E2A"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\Data-Reader\\Meshy_AI_Retro_Toaster_20261208_texture_fbx\\Meshy_AI_Retro_Toaster_20261208_texture_normal.png",
+        "sha256":  "1378D325C62D5F505928DDA2691B982A6C1AE5DB8C2D98629485C05C38B32B0F"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\Data-Reader\\Meshy_AI_Retro_Toaster_20261208_texture_fbx\\Meshy_AI_Retro_Toaster_20261208_texture_roughness.png",
+        "sha256":  "37A4F8C6811DF2E9F2A83E7283AE0880CBFB67C72DCDFD6045FDF28E75002654"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\data-scanner\\Meshy_AI_3D_Printer_Bed_20261208_texture_fbx\\Meshy_AI_3D_Printer_Bed_20261208_texture.fbx",
+        "sha256":  "89DB6CA3B3C72138EABD0B9097835DEACDFC0EA1EDF074BAC8641BED273826ED"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\data-scanner\\Meshy_AI_3D_Printer_Bed_20261208_texture_fbx\\Meshy_AI_3D_Printer_Bed_20261208_texture.png",
+        "sha256":  "FFD7B49D25A6006041C865C4F13ED664019E017835688AAEE8A80F8BA66B1A06"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\data-scanner\\Meshy_AI_3D_Printer_Bed_20261208_texture_fbx\\Meshy_AI_3D_Printer_Bed_20261208_texture_metallic.png",
+        "sha256":  "5F272C58F206BE101F451EE78C95B4E097007DF98D838B7962E864D4656C62B7"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\data-scanner\\Meshy_AI_3D_Printer_Bed_20261208_texture_fbx\\Meshy_AI_3D_Printer_Bed_20261208_texture_normal.png",
+        "sha256":  "581EA1DEBBE87D354355A85E4B87BF976E3A5DADD201378D976ABCA38F30B464"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\data-scanner\\Meshy_AI_3D_Printer_Bed_20261208_texture_fbx\\Meshy_AI_3D_Printer_Bed_20261208_texture_roughness.png",
+        "sha256":  "9AD61E2066A6A509445EBC11A21D551E88B90214CD42E579DF34AF97F641B0BC"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\Data-Sorting-Machine\\Meshy_AI_Neon_Play_Station_20261208_texture_fbx\\Meshy_AI_Neon_Play_Station_20261208_texture.fbx",
+        "sha256":  "EE0453C2DD4E01F95A620291126D718346646F42CE10E2480CC90F0C1F862C4D"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\Data-Sorting-Machine\\Meshy_AI_Neon_Play_Station_20261208_texture_fbx\\Meshy_AI_Neon_Play_Station_20261208_texture.png",
+        "sha256":  "69EA420FC4AEFA1D81336E4949385A9B943E503225BC61B604DEEF29A6D75945"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\Data-Sorting-Machine\\Meshy_AI_Neon_Play_Station_20261208_texture_fbx\\Meshy_AI_Neon_Play_Station_20261208_texture_metallic.png",
+        "sha256":  "2D67157A7C8270BF324951044BAE55995F4763D7149A25E3BCAC3BDEDDC32A8A"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\Data-Sorting-Machine\\Meshy_AI_Neon_Play_Station_20261208_texture_fbx\\Meshy_AI_Neon_Play_Station_20261208_texture_normal.png",
+        "sha256":  "85C1D1A7F8823C1D5B081043516864A41D3F229D4FB95ED7392C65AF35D6C799"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\Data-Sorting-Machine\\Meshy_AI_Neon_Play_Station_20261208_texture_fbx\\Meshy_AI_Neon_Play_Station_20261208_texture_roughness.png",
+        "sha256":  "35DCF65159E5FBCC7FA334EB7BC19CC5FB829091E3635680CB3C56FDA0A6AA2A"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\eda-table\\Meshy_AI_Neon_Play_Table_20261208_texture_fbx\\Meshy_AI_Neon_Play_Table_20261208_texture.fbx",
+        "sha256":  "9584996C4D07F1E89CA186696A3476D79D2F68EF4DC7688D1C53F0C474B4C062"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\eda-table\\Meshy_AI_Neon_Play_Table_20261208_texture_fbx\\Meshy_AI_Neon_Play_Table_20261208_texture.png",
+        "sha256":  "73F5E90AA51AA38C18036266ACD6C566EF644059861C501E2FF33189AF936363"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\eda-table\\Meshy_AI_Neon_Play_Table_20261208_texture_fbx\\Meshy_AI_Neon_Play_Table_20261208_texture_metallic.png",
+        "sha256":  "399F028B75D4A1D65CA7552BA0B65E74BB64EACE76DAA97C6CBE82E83C67ECFA"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\eda-table\\Meshy_AI_Neon_Play_Table_20261208_texture_fbx\\Meshy_AI_Neon_Play_Table_20261208_texture_normal.png",
+        "sha256":  "26470D111D4A4DE69AC14702C6C8D312B5419FA49878E38133ED53C872E8CEA3"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\eda-table\\Meshy_AI_Neon_Play_Table_20261208_texture_fbx\\Meshy_AI_Neon_Play_Table_20261208_texture_roughness.png",
+        "sha256":  "500B4C3BC2C2D5A86C1EF65A7C8F51A993DD97692323A71C656E45A83EEA21D1"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\jar-brain\\source\\JARBRAIN.fbx",
+        "sha256":  "E4138CC2D4AD71F0B987AC15330D12AB25F9E382B9376B7AFFB8357EF34FF5D5"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\jar-brain\\textures\\brainlowestDiffuseMap.jpg",
+        "sha256":  "A8966F8DAC07690BC2C612AE11674DC36FA146D40998C54ED481DE69A78D887C"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\jar-brain\\textures\\brainlowestNormalsMap.jpg",
+        "sha256":  "3A3DF9BBC42D362BCD99EB9446E845C5FBC52D9807D855D7F6012BD45ADD45CF"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\jar-brain\\textures\\eyedone.jpg",
+        "sha256":  "378820C296B87084E7E66A805115A7B58F44EE01BC744D44E14E549A7C8D645A"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\jar-brain\\textures\\Fart.jpg",
+        "sha256":  "1BF4186940AC816B7983E971CD868FE0C28CE8F205BBC6340E4C315B4A29E03D"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\jar-brain\\textures\\jarbrain.jpg",
+        "sha256":  "E713448DBBC6F51C6D708FB26DECA9942BDEF3991E7712AAE3E3C3834C6E539D"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\jar-brain\\textures\\JarBrainAlphaMap.jpg",
+        "sha256":  "A2D163FC16DEB2456B87A3D887788273F60ED12A4F0DD72752622790C2E6F86F"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\jar-brain\\textures\\jarbrainMUSLCUAR.jpg",
+        "sha256":  "5DDB5013CD48C1FCCCDF5AB4ACD3B8818DF4E1D36551F1487DDB7C2621F69028"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\jar-brain\\textures\\jarbrainNRM.jpg",
+        "sha256":  "FEE704FF705DBA44DA4DA7AE54748D0E420521CBDB6F55152273586E61916A28"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\jar-brain\\textures\\jarbrainwalpha4.tga.png",
+        "sha256":  "11499B40BD2B3D546F25E200E4D1E4AD7322A9C50A5BF2290D60BB8E313F3A49"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\Lab Equipment\\materials.mtl",
+        "sha256":  "0FD7C2057C0D87417DA36D2E5015FD6FD35F5542F989D86DE33FB49E202828B0"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\Lab Equipment\\materials.mtl.bak",
+        "sha256":  "78685020E0CE99098305A818ADDBF73411DEC8A04FC4E1264BC94971FE527027"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\Lab Equipment\\model.obj",
+        "sha256":  "8D71A1DA638B26E9A0535606CB63EF94C9A9EC73966188580F6C0FFC8E4D3CD3"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\Lab-Desk\\materials.mtl",
+        "sha256":  "0FD7C2057C0D87417DA36D2E5015FD6FD35F5542F989D86DE33FB49E202828B0"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\Lab-Desk\\materials.mtl.bak",
+        "sha256":  "78685020E0CE99098305A818ADDBF73411DEC8A04FC4E1264BC94971FE527027"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\Lab-Desk\\model.obj",
+        "sha256":  "AA6F3875CBBAD737F681EE12AF14DF95467D5774D52E37BBE59847E3565FFF02"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\LICENSE.txt",
+        "sha256":  "07824B2657A674107B84590A6F16636CAAE60C822C8A8D3812C2448E3739C823"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\README.md",
+        "sha256":  "CC60DB621EE1A2CCEF0304AA06BE0FF83046C77CD007E35B303453CE1E19879C"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\SciFiLab_AllAssets.blend",
+        "sha256":  "A35EE6B3CA117C645A57FE9C82E6787A6208B054D42B4FA06CF729F4DAE8136B"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\FBX\\battery_cell.fbx",
+        "sha256":  "C7F70A57CDD26CC3FF5E6B43A2FA703AD63FC76C1FACAE9EEA0FA842EB1790C5"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\FBX\\cargo_crate.fbx",
+        "sha256":  "A5F045D050AB49A69D324CC6567C7842DAF74478B619025420A9C05768BE96EE"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\FBX\\computer_console.fbx",
+        "sha256":  "0C03B9170C250CDE33401955B8A7573D984073ABF108B609BAB3F49C1A07EC64"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\FBX\\cryo_pod.fbx",
+        "sha256":  "A3DD28FC0CB1BDCD57EA194A2E19D7CCFF6782992931AD4C3431631DAC65C8FC"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\FBX\\energy_core.fbx",
+        "sha256":  "08208A64F8477931815991517038E36B6C9FE6F62A2C4691E920FE9CF3B96246"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\FBX\\guard_bot.fbx",
+        "sha256":  "2A0B7B107E8A5A90189650A872F555755E7BE0018CD1963513864AC61F2D0A7B"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\FBX\\hologram_projector.fbx",
+        "sha256":  "7B8F479223C36116DB7AF444F7468483A46A810F30E019FDF01D85CF004EDAE3"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\FBX\\hover_bot.fbx",
+        "sha256":  "2A1D95BAECCE886D9C1650BBF4A4D1FFA43E05BE41C4487B1F6CD5332A4C1C62"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\FBX\\keycard_terminal.fbx",
+        "sha256":  "007FA1146B285C20071D22C4FEA20EA416F78D446A0E4E7FD564E79EB5D536E0"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\FBX\\lab_door.fbx",
+        "sha256":  "DB6B64FA31350B052CAC25D94BFBD208A9C46AFD8A95D16673651B32B6158E56"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\FBX\\lab_table.fbx",
+        "sha256":  "B63E252855E96D341461DF1B29472A1A9C29747B1D0DCB0A8C384774D9A43237"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\FBX\\light_pillar.fbx",
+        "sha256":  "85B17E64F61124B1EE3F1089B3970EC45FC515745E7B522047A99879204E5168"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\FBX\\microscope.fbx",
+        "sha256":  "1F9F739736199A1A3981207A38C1D3424A47BACEE0956961E1FB04EB059AA0D6"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\FBX\\mini_drone.fbx",
+        "sha256":  "01EF4F2BE0485D16643EAE22E011B4B74A75DE36666B80F5A5FBB1D610347EA0"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\FBX\\office_chair_lab.fbx",
+        "sha256":  "817054D9354CCBA4BE9679B8B53D379B3FB83C7912F0F49841287663C73EFAFB"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\FBX\\pipe_corner.fbx",
+        "sha256":  "214FA0E458903A667C5D5D8CA3D8C238BE17ACD5913F5FA15585E1006A0BAA31"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\FBX\\radar_dish.fbx",
+        "sha256":  "0EB052D5567A76C5B2BAA901532244C50DAB6824F8755FF5C0912E5C258E60EC"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\FBX\\robot_arm.fbx",
+        "sha256":  "81A6C92A9137590872369D5D8A9F2E163EA8CD25C1333DF74223F119967C3A9F"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\FBX\\server_rack.fbx",
+        "sha256":  "38CD29CF48B26AA2239CF8FE62D7591B2F1209205C5BA9A5D1D000931F2172BA"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\FBX\\specimen_tank.fbx",
+        "sha256":  "C30467FF3CB6632A4F26D2264DFD707AC611D64B0F92D19A55949E8216934D19"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\FBX\\teleporter_pad.fbx",
+        "sha256":  "A47C727DF81E129700EE44742EAEDAAC7917EDD582C37626B03A5365157F0CCA"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\FBX\\test_tube_rack.fbx",
+        "sha256":  "DB9195A0277D1516FCBF7E979E0A7F4C2927BC3F39CC4DE1298A457F209202CF"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\FBX\\wall_panel.fbx",
+        "sha256":  "9C4B7D43D67FC2B84F2667CBCFE61CE33BA0C8F9D59B946A45B297269A8B9539"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\FBX\\wheel_bot.fbx",
+        "sha256":  "98764A9884ECDA86CCD1A0883E151EADE4435126C31545EA54DDCF0967B11B66"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\FBX\\worker_bot.fbx",
+        "sha256":  "F6B5209CC1B3A62AC648B898F23057171E28CAB4C98DF51B52C6AAA2C836B14B"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\GLB\\battery_cell.glb",
+        "sha256":  "5C414C40D253334830CCF00746A9D80F5D13B3A400D41E29E9A1622615738DA7"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\GLB\\cargo_crate.glb",
+        "sha256":  "48426FA2E5C18BFF296348E2A87D07001E56B472A59D6F3252A0F3245D1C5AD9"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\GLB\\computer_console.glb",
+        "sha256":  "946D4F480C96C879A52FADED9DFB128E2E02B154F244701C51E4DF38E3DD7086"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\GLB\\cryo_pod.glb",
+        "sha256":  "B59DC25D6D853F15E6FB4963CBD5C64F3CB5FE50E0EF045F0B256E2C0D50D703"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\GLB\\energy_core.glb",
+        "sha256":  "95F339BCEC06F82AD12BFB47DCB0A52B29352A8701675014175DC897342DEFCC"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\GLB\\guard_bot.glb",
+        "sha256":  "1004922F27C179DB590760582C9EE9361C4C8E5B045FF171A603C68CDA4106A3"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\GLB\\hologram_projector.glb",
+        "sha256":  "9027137AEB0C0E0C088A8200D755F5E712AC872A86259B2F0DEF7E88E64407BA"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\GLB\\hover_bot.glb",
+        "sha256":  "984523889A9F8372FFEB273E5B6C0DA510F6C12EEB6926CAC9ABA31ADF466A2F"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\GLB\\keycard_terminal.glb",
+        "sha256":  "AEEB3E6F000BC79DA00EDAD273B2014B55392DA5C2F787369371EDA663B89430"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\GLB\\lab_door.glb",
+        "sha256":  "290A988486F47F69D030DF66AFB3E8B1FB63F7E70555953EB4E3310DD1177231"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\GLB\\lab_table.glb",
+        "sha256":  "C38BAC7CEA0EEB40E675DF39BB11E49C7E6E4489DF9DACD1F6E9FE1E5D1AE3B3"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\GLB\\light_pillar.glb",
+        "sha256":  "B8F615B55CEE340F1E1F370A005302130D242A4022D2251EB161C3D7891F8834"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\GLB\\microscope.glb",
+        "sha256":  "1371A02BD4650B5CA7CC97FEDF4A1F611F7188FA3C73870BB0B23215EDAC29AD"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\GLB\\mini_drone.glb",
+        "sha256":  "036E2D01E8EF2E833E649831D25EED1A2FB533A0BAA3535E1D99FB20D6148260"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\GLB\\office_chair_lab.glb",
+        "sha256":  "4733FCCB4CB8838B12491EF05B560CAD3D508A20D0E96F139F124E6163D3398A"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\GLB\\pipe_corner.glb",
+        "sha256":  "15F81F93723C58E6788A7043AF932A99ADA9FABBF45D48F9C9C6E73400CA35DD"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\GLB\\radar_dish.glb",
+        "sha256":  "38127EAA47AFF6E337581C5F708183C048B84E1CB49C0EA2A47975C1D6A20742"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\GLB\\robot_arm.glb",
+        "sha256":  "5250E7A420378349EA21736D7692935F2604723B7ADFB383D2A7722370F32435"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\GLB\\server_rack.glb",
+        "sha256":  "F91C24C2A6CB5BE941D7DAD160F8A531681E0B5CB1D8AB71C13C8EEBCB4A87AD"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\GLB\\specimen_tank.glb",
+        "sha256":  "F3BA50C9E9AD4E63BF141FB4E4EA82CC4F0D87E56BBD5CD303D8F744F28621AA"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\GLB\\teleporter_pad.glb",
+        "sha256":  "F428913629705213DC6DA16567A737401D2243D9CB7FEEAD72CB413C5543B85F"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\GLB\\test_tube_rack.glb",
+        "sha256":  "C7DDC8BD691C6BB305D4F5BE3E6ABADF06C6E8DB2CC52096D807344D09D7BCD7"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\GLB\\wall_panel.glb",
+        "sha256":  "E2944FAFF84F153E2DF909EE6CDCCBD96F5FD27A8944A4E29517721AC3D07A06"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\GLB\\wheel_bot.glb",
+        "sha256":  "5AF567820A72095C1F0FC5FB34B1D39DD4C458E5B349A7059B47512409B526ED"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\GLB\\worker_bot.glb",
+        "sha256":  "393B07FCDD3E429F6C31717C0824D720A2CCBE7850B8B403C5F9D3AB5E53DBC6"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\OBJ\\battery_cell.mtl",
+        "sha256":  "87A4EF5C79BAF2B917ABD1935663F94743F0BE399236CACEF7F94189C4A9775A"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\OBJ\\battery_cell.obj",
+        "sha256":  "37FEB4803CB087A5AC0E5A2C26938F630409FD4083D44327989E7F42D8A99B4B"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\OBJ\\cargo_crate.mtl",
+        "sha256":  "E79360973B486662C01C0B18E4CF9FCEE093CE598A8D771C4024FD2B9F7AADAB"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\OBJ\\cargo_crate.obj",
+        "sha256":  "BBDAAC4C969FB87E8771EE3DAEC01D86D9E2485E4167F5FA51A270B1AED10CFF"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\OBJ\\computer_console.mtl",
+        "sha256":  "6398A33B17B0FFB84692ADAC7609C173337617970B6684B7E56461B96BA83B7D"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\OBJ\\computer_console.obj",
+        "sha256":  "C2FA43D813D7D0267463582E526E0F84D45CD41D58C1462537C094E929C9FA99"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\OBJ\\cryo_pod.mtl",
+        "sha256":  "08DDE48E3404BAC27B17BA1E80655975CFECB350A41069D7DC04AB4D1E8519D3"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\OBJ\\cryo_pod.obj",
+        "sha256":  "07EA2C13AE57003DDAA4B740FD38FE5DDB0D0C38F25A81B21C26E3F0B5745250"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\OBJ\\energy_core.mtl",
+        "sha256":  "F065A9A94B0916F36BBBD76DEE9A18F85590C366261A6F79C9B5CE6957C9D3D4"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\OBJ\\energy_core.obj",
+        "sha256":  "7AAA2E12222B8FD19DCB18D3166646020965AAC22309B550C2B5C38193F4E0EA"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\OBJ\\guard_bot.mtl",
+        "sha256":  "641B0375C44042E1CF2ED58F998D0B2315528427279FCB80CBCBBCAB5D43FA19"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\OBJ\\guard_bot.obj",
+        "sha256":  "F40D5145862FDB06806E13611FCA4AEDF81EC80C6F69F07FBE0E60C747F72CBE"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\OBJ\\hologram_projector.mtl",
+        "sha256":  "F17D45BB4CD493FC0A352CE7E177863D5C8C85E7F8A9225A9650817AD2D7E462"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\OBJ\\hologram_projector.obj",
+        "sha256":  "9C93122E463D73286C809BA39F5FFF6217ACA632CCC6CF20C0C75BD078AF0F49"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\OBJ\\hover_bot.mtl",
+        "sha256":  "6079F9D36F5271CF1DD6177B052D1969395E16E39DA5842E76ABB045987BF733"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\OBJ\\hover_bot.obj",
+        "sha256":  "5A3805907C3C2017BE7C2A11548ED0F0AFEF61DE719FD9FD7B76883528278587"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\OBJ\\keycard_terminal.mtl",
+        "sha256":  "AD88B7010CBFE9B793B75147CBB15399B905618AAA7F217FE3CD2718E7D2B373"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\OBJ\\keycard_terminal.obj",
+        "sha256":  "460CA664E6CF31DE2950E53C86D8D0919B0966A51472591BBE1CC88C4EF198E0"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\OBJ\\lab_door.mtl",
+        "sha256":  "BEC14FD479C3D765423D437B234236C60D694F82CE2D0C4DC1A53BF87179B886"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\OBJ\\lab_door.obj",
+        "sha256":  "090BB6033762666606CC69D87F5E87B352DC65B665D6160E88908A87BC172355"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\OBJ\\lab_table.mtl",
+        "sha256":  "20FC2AE6BBD8E5724E9996C1C9533CD033ADFFB28CE75BA5F856AFDFC8178AE8"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\OBJ\\lab_table.obj",
+        "sha256":  "1702FF823D7552F9CFF8970FA8D45A04CC6CEF6D95B5BCA84902658CCF3CE656"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\OBJ\\light_pillar.mtl",
+        "sha256":  "E20320CBF4F262AF0AC7AB5FC7B1526BC5B4EF84617B00BB57F7068BD2FEBD69"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\OBJ\\light_pillar.obj",
+        "sha256":  "9DF3B7FF0F07BA0D149AE77181B4766D6FE4C0442EF81210E68670B01F4FD2FA"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\OBJ\\microscope.mtl",
+        "sha256":  "187C65888EFCC182893179CB6D0030F8153C3DC8423D9AD49A70F458E023197B"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\OBJ\\microscope.obj",
+        "sha256":  "7C2C2080D9B52B70A7D12C7ADF09A2040814EDDF921F94F6FD0B3E3DE751D3DB"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\OBJ\\mini_drone.mtl",
+        "sha256":  "BEC14FD479C3D765423D437B234236C60D694F82CE2D0C4DC1A53BF87179B886"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\OBJ\\mini_drone.obj",
+        "sha256":  "9097D3E6E0C7ED987BFE5F0086BC88A56F4CFDA4DED46115D8954F6AE68D6BB7"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\OBJ\\office_chair_lab.mtl",
+        "sha256":  "258CAFE2A0B270008A093281C5312C84BFD34233944108235BE13EC53D9BD136"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\OBJ\\office_chair_lab.obj",
+        "sha256":  "33E7582740CC29ED073710077602746FC4EA153FF6319F5C633192045BE619D4"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\OBJ\\pipe_corner.mtl",
+        "sha256":  "5781C3BB5A94B453EB46D18E4D266F17E4E6F6256C9A2A01DDB41B843E3087A3"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\OBJ\\pipe_corner.obj",
+        "sha256":  "8627A2B074BA39F2350C93734242A657F2A792A1A403DEE05BC0F528FB86339D"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\OBJ\\radar_dish.mtl",
+        "sha256":  "20FC2AE6BBD8E5724E9996C1C9533CD033ADFFB28CE75BA5F856AFDFC8178AE8"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\OBJ\\radar_dish.obj",
+        "sha256":  "AAB322D11C44A2289BE88648CB5CE27ACC3861FCCFADBDD2D911734347CBCB3B"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\OBJ\\robot_arm.mtl",
+        "sha256":  "FBDC327EE59787AE76C81F4DD9894B26C5C97093F6BA04B138D0460EA31EE59B"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\OBJ\\robot_arm.obj",
+        "sha256":  "08D2417001FEBEF0323F76E4D98AF425BB61534466DB1685ED35B44C49186ACA"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\OBJ\\server_rack.mtl",
+        "sha256":  "F83D7D570C3378156910789FBFF55FCD80EF6804CA61488A3B7DF0CF98EEE312"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\OBJ\\server_rack.obj",
+        "sha256":  "3DF44A6553269E90FE1E2A2708C8C5326218B7DED68BA709EB8C659F23D1D2D3"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\OBJ\\specimen_tank.mtl",
+        "sha256":  "E43C9A7E8AAD606749DCF48DCD436069A9A8AB6D65911905EC839A581BAE8341"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\OBJ\\specimen_tank.obj",
+        "sha256":  "E7192E2920D2727EEF692BB7F7B8E8AB792B98F443BA4000EFB5C54610C8C453"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\OBJ\\teleporter_pad.mtl",
+        "sha256":  "E20320CBF4F262AF0AC7AB5FC7B1526BC5B4EF84617B00BB57F7068BD2FEBD69"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\OBJ\\teleporter_pad.obj",
+        "sha256":  "B626B2C385DACD67DBC69A4DFE533723D1894283A92BBE03592F5F6D4DB5E799"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\OBJ\\test_tube_rack.mtl",
+        "sha256":  "53AD4BA27B68664EA4E1C4B677ECBF194609C9F0DB95EA2C47E98FA10B913BA2"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\OBJ\\test_tube_rack.obj",
+        "sha256":  "CC784E6C1569F15358E7993979AD014315ED53DA81766817B6454A52A2B7F559"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\OBJ\\wall_panel.mtl",
+        "sha256":  "E20320CBF4F262AF0AC7AB5FC7B1526BC5B4EF84617B00BB57F7068BD2FEBD69"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\OBJ\\wall_panel.obj",
+        "sha256":  "D611EAA24F4EBBEB4DBA2545D66B1B9BD97853716D3339D3616EF400738E2B56"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\OBJ\\wheel_bot.mtl",
+        "sha256":  "9F5BADC6ADB0F6954B9F9F271CE3F891F72F13A2858EBD0F857418BF595AD2C4"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\OBJ\\wheel_bot.obj",
+        "sha256":  "E159E318FA2B70404D1A385D5CDF1B906A8791CF48FC9E09B46D0F79FB32EFF8"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\OBJ\\worker_bot.mtl",
+        "sha256":  "B03E81CEB375E7E5DA346853C37A2958610CF6B8148128730DE563DEE8CE8189"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\LowPolySciFiLabPack\\LowPolySciFiLabPack_v1.0\\OBJ\\worker_bot.obj",
+        "sha256":  "1894CC86D9655A5A8A9157EEBF00DC116954B05953FF3C3161E28EA512E727DF"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\NOVA\\Meshy_AI_Friendly_Teal_Robot_20261208_texture_fbx\\Meshy_AI_Friendly_Teal_Robot_20261208_texture.fbx",
+        "sha256":  "B03AD79FE53688DFD48BD2992D0BF06DD426ADA6EDDDAFF64551A5CCC4DFCBC1"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\NOVA\\Meshy_AI_Friendly_Teal_Robot_20261208_texture_fbx\\Meshy_AI_Friendly_Teal_Robot_20261208_texture.png",
+        "sha256":  "490F69B8A6599FE974CD154B44A17CB9269FF498736C9DF4276A6A82703A08F6"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\NOVA\\Meshy_AI_Friendly_Teal_Robot_20261208_texture_fbx\\Meshy_AI_Friendly_Teal_Robot_20261208_texture_metallic.png",
+        "sha256":  "0B8F7923DF796FB0592A1D383C6EC9A2F1CB19425B7D634D869D0AEA2B78AC62"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\NOVA\\Meshy_AI_Friendly_Teal_Robot_20261208_texture_fbx\\Meshy_AI_Friendly_Teal_Robot_20261208_texture_normal.png",
+        "sha256":  "C4CF4F446B3E3C162103AD363056DB695F591F5CF095570EE27343BEF065607E"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\NOVA\\Meshy_AI_Friendly_Teal_Robot_20261208_texture_fbx\\Meshy_AI_Friendly_Teal_Robot_20261208_texture_roughness.png",
+        "sha256":  "8A3081F063A7B0BA18532806199E4BDA3E958B34E670C26014AC921DD4C5D170"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-laboratory\\source\\GameRadyLab.fbx",
+        "sha256":  "81843F56F36F9557D785A52CC7621CF40DF9C0FCB01CDB8354F3BBA041893B91"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-laboratory\\textures\\Ma1nColor.jpeg",
+        "sha256":  "25A79DDF982DF31BA8F530B493626E52437B99EFA2A015321B41C2779D21AAD7"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\LICENSE.txt",
+        "sha256":  "07824B2657A674107B84590A6F16636CAAE60C822C8A8D3812C2448E3739C823"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\README.md",
+        "sha256":  "CC60DB621EE1A2CCEF0304AA06BE0FF83046C77CD007E35B303453CE1E19879C"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\SciFiLab_AllAssets.blend",
+        "sha256":  "A35EE6B3CA117C645A57FE9C82E6787A6208B054D42B4FA06CF729F4DAE8136B"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\FBX\\battery_cell.fbx",
+        "sha256":  "C7F70A57CDD26CC3FF5E6B43A2FA703AD63FC76C1FACAE9EEA0FA842EB1790C5"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\FBX\\cargo_crate.fbx",
+        "sha256":  "A5F045D050AB49A69D324CC6567C7842DAF74478B619025420A9C05768BE96EE"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\FBX\\computer_console.fbx",
+        "sha256":  "0C03B9170C250CDE33401955B8A7573D984073ABF108B609BAB3F49C1A07EC64"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\FBX\\cryo_pod.fbx",
+        "sha256":  "A3DD28FC0CB1BDCD57EA194A2E19D7CCFF6782992931AD4C3431631DAC65C8FC"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\FBX\\energy_core.fbx",
+        "sha256":  "08208A64F8477931815991517038E36B6C9FE6F62A2C4691E920FE9CF3B96246"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\FBX\\guard_bot.fbx",
+        "sha256":  "2A0B7B107E8A5A90189650A872F555755E7BE0018CD1963513864AC61F2D0A7B"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\FBX\\hologram_projector.fbx",
+        "sha256":  "7B8F479223C36116DB7AF444F7468483A46A810F30E019FDF01D85CF004EDAE3"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\FBX\\hover_bot.fbx",
+        "sha256":  "2A1D95BAECCE886D9C1650BBF4A4D1FFA43E05BE41C4487B1F6CD5332A4C1C62"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\FBX\\keycard_terminal.fbx",
+        "sha256":  "007FA1146B285C20071D22C4FEA20EA416F78D446A0E4E7FD564E79EB5D536E0"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\FBX\\lab_door.fbx",
+        "sha256":  "DB6B64FA31350B052CAC25D94BFBD208A9C46AFD8A95D16673651B32B6158E56"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\FBX\\lab_table.fbx",
+        "sha256":  "B63E252855E96D341461DF1B29472A1A9C29747B1D0DCB0A8C384774D9A43237"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\FBX\\light_pillar.fbx",
+        "sha256":  "85B17E64F61124B1EE3F1089B3970EC45FC515745E7B522047A99879204E5168"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\FBX\\microscope.fbx",
+        "sha256":  "1F9F739736199A1A3981207A38C1D3424A47BACEE0956961E1FB04EB059AA0D6"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\FBX\\mini_drone.fbx",
+        "sha256":  "01EF4F2BE0485D16643EAE22E011B4B74A75DE36666B80F5A5FBB1D610347EA0"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\FBX\\office_chair_lab.fbx",
+        "sha256":  "817054D9354CCBA4BE9679B8B53D379B3FB83C7912F0F49841287663C73EFAFB"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\FBX\\pipe_corner.fbx",
+        "sha256":  "214FA0E458903A667C5D5D8CA3D8C238BE17ACD5913F5FA15585E1006A0BAA31"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\FBX\\radar_dish.fbx",
+        "sha256":  "0EB052D5567A76C5B2BAA901532244C50DAB6824F8755FF5C0912E5C258E60EC"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\FBX\\robot_arm.fbx",
+        "sha256":  "81A6C92A9137590872369D5D8A9F2E163EA8CD25C1333DF74223F119967C3A9F"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\FBX\\server_rack.fbx",
+        "sha256":  "38CD29CF48B26AA2239CF8FE62D7591B2F1209205C5BA9A5D1D000931F2172BA"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\FBX\\specimen_tank.fbx",
+        "sha256":  "C30467FF3CB6632A4F26D2264DFD707AC611D64B0F92D19A55949E8216934D19"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\FBX\\teleporter_pad.fbx",
+        "sha256":  "A47C727DF81E129700EE44742EAEDAAC7917EDD582C37626B03A5365157F0CCA"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\FBX\\test_tube_rack.fbx",
+        "sha256":  "DB9195A0277D1516FCBF7E979E0A7F4C2927BC3F39CC4DE1298A457F209202CF"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\FBX\\wall_panel.fbx",
+        "sha256":  "9C4B7D43D67FC2B84F2667CBCFE61CE33BA0C8F9D59B946A45B297269A8B9539"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\FBX\\wheel_bot.fbx",
+        "sha256":  "98764A9884ECDA86CCD1A0883E151EADE4435126C31545EA54DDCF0967B11B66"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\FBX\\worker_bot.fbx",
+        "sha256":  "F6B5209CC1B3A62AC648B898F23057171E28CAB4C98DF51B52C6AAA2C836B14B"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\GLB\\battery_cell.glb",
+        "sha256":  "5C414C40D253334830CCF00746A9D80F5D13B3A400D41E29E9A1622615738DA7"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\GLB\\cargo_crate.glb",
+        "sha256":  "48426FA2E5C18BFF296348E2A87D07001E56B472A59D6F3252A0F3245D1C5AD9"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\GLB\\computer_console.glb",
+        "sha256":  "946D4F480C96C879A52FADED9DFB128E2E02B154F244701C51E4DF38E3DD7086"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\GLB\\cryo_pod.glb",
+        "sha256":  "B59DC25D6D853F15E6FB4963CBD5C64F3CB5FE50E0EF045F0B256E2C0D50D703"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\GLB\\energy_core.glb",
+        "sha256":  "95F339BCEC06F82AD12BFB47DCB0A52B29352A8701675014175DC897342DEFCC"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\GLB\\guard_bot.glb",
+        "sha256":  "1004922F27C179DB590760582C9EE9361C4C8E5B045FF171A603C68CDA4106A3"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\GLB\\hologram_projector.glb",
+        "sha256":  "9027137AEB0C0E0C088A8200D755F5E712AC872A86259B2F0DEF7E88E64407BA"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\GLB\\hover_bot.glb",
+        "sha256":  "984523889A9F8372FFEB273E5B6C0DA510F6C12EEB6926CAC9ABA31ADF466A2F"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\GLB\\keycard_terminal.glb",
+        "sha256":  "AEEB3E6F000BC79DA00EDAD273B2014B55392DA5C2F787369371EDA663B89430"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\GLB\\lab_door.glb",
+        "sha256":  "290A988486F47F69D030DF66AFB3E8B1FB63F7E70555953EB4E3310DD1177231"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\GLB\\lab_table.glb",
+        "sha256":  "C38BAC7CEA0EEB40E675DF39BB11E49C7E6E4489DF9DACD1F6E9FE1E5D1AE3B3"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\GLB\\light_pillar.glb",
+        "sha256":  "B8F615B55CEE340F1E1F370A005302130D242A4022D2251EB161C3D7891F8834"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\GLB\\microscope.glb",
+        "sha256":  "1371A02BD4650B5CA7CC97FEDF4A1F611F7188FA3C73870BB0B23215EDAC29AD"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\GLB\\mini_drone.glb",
+        "sha256":  "036E2D01E8EF2E833E649831D25EED1A2FB533A0BAA3535E1D99FB20D6148260"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\GLB\\office_chair_lab.glb",
+        "sha256":  "4733FCCB4CB8838B12491EF05B560CAD3D508A20D0E96F139F124E6163D3398A"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\GLB\\pipe_corner.glb",
+        "sha256":  "15F81F93723C58E6788A7043AF932A99ADA9FABBF45D48F9C9C6E73400CA35DD"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\GLB\\radar_dish.glb",
+        "sha256":  "38127EAA47AFF6E337581C5F708183C048B84E1CB49C0EA2A47975C1D6A20742"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\GLB\\robot_arm.glb",
+        "sha256":  "5250E7A420378349EA21736D7692935F2604723B7ADFB383D2A7722370F32435"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\GLB\\server_rack.glb",
+        "sha256":  "F91C24C2A6CB5BE941D7DAD160F8A531681E0B5CB1D8AB71C13C8EEBCB4A87AD"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\GLB\\specimen_tank.glb",
+        "sha256":  "F3BA50C9E9AD4E63BF141FB4E4EA82CC4F0D87E56BBD5CD303D8F744F28621AA"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\GLB\\teleporter_pad.glb",
+        "sha256":  "F428913629705213DC6DA16567A737401D2243D9CB7FEEAD72CB413C5543B85F"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\GLB\\test_tube_rack.glb",
+        "sha256":  "C7DDC8BD691C6BB305D4F5BE3E6ABADF06C6E8DB2CC52096D807344D09D7BCD7"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\GLB\\wall_panel.glb",
+        "sha256":  "E2944FAFF84F153E2DF909EE6CDCCBD96F5FD27A8944A4E29517721AC3D07A06"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\GLB\\wheel_bot.glb",
+        "sha256":  "5AF567820A72095C1F0FC5FB34B1D39DD4C458E5B349A7059B47512409B526ED"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\GLB\\worker_bot.glb",
+        "sha256":  "393B07FCDD3E429F6C31717C0824D720A2CCBE7850B8B403C5F9D3AB5E53DBC6"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\OBJ\\battery_cell.mtl",
+        "sha256":  "87A4EF5C79BAF2B917ABD1935663F94743F0BE399236CACEF7F94189C4A9775A"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\OBJ\\battery_cell.obj",
+        "sha256":  "37FEB4803CB087A5AC0E5A2C26938F630409FD4083D44327989E7F42D8A99B4B"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\OBJ\\cargo_crate.mtl",
+        "sha256":  "E79360973B486662C01C0B18E4CF9FCEE093CE598A8D771C4024FD2B9F7AADAB"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\OBJ\\cargo_crate.obj",
+        "sha256":  "BBDAAC4C969FB87E8771EE3DAEC01D86D9E2485E4167F5FA51A270B1AED10CFF"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\OBJ\\computer_console.mtl",
+        "sha256":  "6398A33B17B0FFB84692ADAC7609C173337617970B6684B7E56461B96BA83B7D"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\OBJ\\computer_console.obj",
+        "sha256":  "C2FA43D813D7D0267463582E526E0F84D45CD41D58C1462537C094E929C9FA99"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\OBJ\\cryo_pod.mtl",
+        "sha256":  "08DDE48E3404BAC27B17BA1E80655975CFECB350A41069D7DC04AB4D1E8519D3"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\OBJ\\cryo_pod.obj",
+        "sha256":  "07EA2C13AE57003DDAA4B740FD38FE5DDB0D0C38F25A81B21C26E3F0B5745250"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\OBJ\\energy_core.mtl",
+        "sha256":  "F065A9A94B0916F36BBBD76DEE9A18F85590C366261A6F79C9B5CE6957C9D3D4"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\OBJ\\energy_core.obj",
+        "sha256":  "7AAA2E12222B8FD19DCB18D3166646020965AAC22309B550C2B5C38193F4E0EA"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\OBJ\\guard_bot.mtl",
+        "sha256":  "641B0375C44042E1CF2ED58F998D0B2315528427279FCB80CBCBBCAB5D43FA19"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\OBJ\\guard_bot.obj",
+        "sha256":  "F40D5145862FDB06806E13611FCA4AEDF81EC80C6F69F07FBE0E60C747F72CBE"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\OBJ\\hologram_projector.mtl",
+        "sha256":  "F17D45BB4CD493FC0A352CE7E177863D5C8C85E7F8A9225A9650817AD2D7E462"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\OBJ\\hologram_projector.obj",
+        "sha256":  "9C93122E463D73286C809BA39F5FFF6217ACA632CCC6CF20C0C75BD078AF0F49"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\OBJ\\hover_bot.mtl",
+        "sha256":  "6079F9D36F5271CF1DD6177B052D1969395E16E39DA5842E76ABB045987BF733"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\OBJ\\hover_bot.obj",
+        "sha256":  "5A3805907C3C2017BE7C2A11548ED0F0AFEF61DE719FD9FD7B76883528278587"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\OBJ\\keycard_terminal.mtl",
+        "sha256":  "AD88B7010CBFE9B793B75147CBB15399B905618AAA7F217FE3CD2718E7D2B373"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\OBJ\\keycard_terminal.obj",
+        "sha256":  "460CA664E6CF31DE2950E53C86D8D0919B0966A51472591BBE1CC88C4EF198E0"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\OBJ\\lab_door.mtl",
+        "sha256":  "BEC14FD479C3D765423D437B234236C60D694F82CE2D0C4DC1A53BF87179B886"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\OBJ\\lab_door.obj",
+        "sha256":  "090BB6033762666606CC69D87F5E87B352DC65B665D6160E88908A87BC172355"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\OBJ\\lab_table.mtl",
+        "sha256":  "20FC2AE6BBD8E5724E9996C1C9533CD033ADFFB28CE75BA5F856AFDFC8178AE8"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\OBJ\\lab_table.obj",
+        "sha256":  "1702FF823D7552F9CFF8970FA8D45A04CC6CEF6D95B5BCA84902658CCF3CE656"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\OBJ\\light_pillar.mtl",
+        "sha256":  "E20320CBF4F262AF0AC7AB5FC7B1526BC5B4EF84617B00BB57F7068BD2FEBD69"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\OBJ\\light_pillar.obj",
+        "sha256":  "9DF3B7FF0F07BA0D149AE77181B4766D6FE4C0442EF81210E68670B01F4FD2FA"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\OBJ\\microscope.mtl",
+        "sha256":  "187C65888EFCC182893179CB6D0030F8153C3DC8423D9AD49A70F458E023197B"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\OBJ\\microscope.obj",
+        "sha256":  "7C2C2080D9B52B70A7D12C7ADF09A2040814EDDF921F94F6FD0B3E3DE751D3DB"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\OBJ\\mini_drone.mtl",
+        "sha256":  "BEC14FD479C3D765423D437B234236C60D694F82CE2D0C4DC1A53BF87179B886"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\OBJ\\mini_drone.obj",
+        "sha256":  "9097D3E6E0C7ED987BFE5F0086BC88A56F4CFDA4DED46115D8954F6AE68D6BB7"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\OBJ\\office_chair_lab.mtl",
+        "sha256":  "258CAFE2A0B270008A093281C5312C84BFD34233944108235BE13EC53D9BD136"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\OBJ\\office_chair_lab.obj",
+        "sha256":  "33E7582740CC29ED073710077602746FC4EA153FF6319F5C633192045BE619D4"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\OBJ\\pipe_corner.mtl",
+        "sha256":  "5781C3BB5A94B453EB46D18E4D266F17E4E6F6256C9A2A01DDB41B843E3087A3"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\OBJ\\pipe_corner.obj",
+        "sha256":  "8627A2B074BA39F2350C93734242A657F2A792A1A403DEE05BC0F528FB86339D"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\OBJ\\radar_dish.mtl",
+        "sha256":  "20FC2AE6BBD8E5724E9996C1C9533CD033ADFFB28CE75BA5F856AFDFC8178AE8"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\OBJ\\radar_dish.obj",
+        "sha256":  "AAB322D11C44A2289BE88648CB5CE27ACC3861FCCFADBDD2D911734347CBCB3B"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\OBJ\\robot_arm.mtl",
+        "sha256":  "FBDC327EE59787AE76C81F4DD9894B26C5C97093F6BA04B138D0460EA31EE59B"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\OBJ\\robot_arm.obj",
+        "sha256":  "08D2417001FEBEF0323F76E4D98AF425BB61534466DB1685ED35B44C49186ACA"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\OBJ\\server_rack.mtl",
+        "sha256":  "F83D7D570C3378156910789FBFF55FCD80EF6804CA61488A3B7DF0CF98EEE312"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\OBJ\\server_rack.obj",
+        "sha256":  "3DF44A6553269E90FE1E2A2708C8C5326218B7DED68BA709EB8C659F23D1D2D3"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\OBJ\\specimen_tank.mtl",
+        "sha256":  "E43C9A7E8AAD606749DCF48DCD436069A9A8AB6D65911905EC839A581BAE8341"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\OBJ\\specimen_tank.obj",
+        "sha256":  "E7192E2920D2727EEF692BB7F7B8E8AB792B98F443BA4000EFB5C54610C8C453"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\OBJ\\teleporter_pad.mtl",
+        "sha256":  "E20320CBF4F262AF0AC7AB5FC7B1526BC5B4EF84617B00BB57F7068BD2FEBD69"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\OBJ\\teleporter_pad.obj",
+        "sha256":  "B626B2C385DACD67DBC69A4DFE533723D1894283A92BBE03592F5F6D4DB5E799"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\OBJ\\test_tube_rack.mtl",
+        "sha256":  "53AD4BA27B68664EA4E1C4B677ECBF194609C9F0DB95EA2C47E98FA10B913BA2"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\OBJ\\test_tube_rack.obj",
+        "sha256":  "CC784E6C1569F15358E7993979AD014315ED53DA81766817B6454A52A2B7F559"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\OBJ\\wall_panel.mtl",
+        "sha256":  "E20320CBF4F262AF0AC7AB5FC7B1526BC5B4EF84617B00BB57F7068BD2FEBD69"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\OBJ\\wall_panel.obj",
+        "sha256":  "D611EAA24F4EBBEB4DBA2545D66B1B9BD97853716D3339D3616EF400738E2B56"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\OBJ\\wheel_bot.mtl",
+        "sha256":  "9F5BADC6ADB0F6954B9F9F271CE3F891F72F13A2858EBD0F857418BF595AD2C4"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\OBJ\\wheel_bot.obj",
+        "sha256":  "E159E318FA2B70404D1A385D5CDF1B906A8791CF48FC9E09B46D0F79FB32EFF8"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\OBJ\\worker_bot.mtl",
+        "sha256":  "B03E81CEB375E7E5DA346853C37A2958610CF6B8148128730DE563DEE8CE8189"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\pack-robot\\LowPolySciFiLabPack_v1.0\\OBJ\\worker_bot.obj",
+        "sha256":  "1894CC86D9655A5A8A9157EEBF00DC116954B05953FF3C3161E28EA512E727DF"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\plant1\\house_plant_2.fbx",
+        "sha256":  "089DCD91BDA6ED4615071B62D7B7E80DBDC39E6FF23BEA88DE16075D098158A9"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\plant2\\FlowerPot4.fbx",
+        "sha256":  "F75B13C1F2C95C11E4FF86FCE5A569C25C72253648E02686CE1298F98700A138"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\plant3\\Houseplant_7.fbx",
+        "sha256":  "7211512AE209DCCA280C0F87A867B6E07870E23C7D3F8EB855CAFBFEAF488583"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\plant4\\Houseplant_2.fbx",
+        "sha256":  "A3F7E609FFD06FA8E251525FDE14B6EC42CB71B58C865E0955E59301B89055CB"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\trash\\trashcan.fbx",
+        "sha256":  "A16AA34659C34FAF7B5B20A4ACED8B03A8A2AD0C1A227C81AD16D7BC5D150000"
+    },
+    {
+        "path":  "Assets\\_NeuroForge\\Models\\trophy\\Trophy.fbx",
+        "sha256":  "ACD13DD741393AE607CF3B8D4B4E08015BFF81AEDB438A3D3F9991442341FEEF"
+    }
+]
