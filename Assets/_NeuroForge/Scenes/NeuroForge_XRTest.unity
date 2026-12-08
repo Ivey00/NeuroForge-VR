@@ -4248,10 +4248,27 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "NEUROFORGE | XR TEST\n\nLeft stick: move   Right stick: 30\xB0 turn\nGrip:
-    grab   Trigger: UI / activate\nHold B + trigger: teleport\n\nDesk: WASD move,
-    Q/E turn\nMouse + simulator: look / hands\n\nPlace a colored cube in the socket.\nUnlock
-    the orange door below."
+  m_text: 'NEUROFORGE | XR TEST
+
+    WASD / ZQSD: walk   Q/E (A/E): turn
+
+    Right
+    mouse: look   Shift/Space: hands
+
+    R: rotate/move hand   G: grip
+
+    Click:
+    trigger   T + click: teleport
+
+    Place a cube in the turquoise socket.
+
+    Select
+    the door button below.
+
+    Quest: sticks move/turn; grip grabs
+
+    Trigger
+    selects; B + trigger teleports'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -4278,8 +4295,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 42
-  m_fontSizeBase: 42
+  m_fontSize: 32
+  m_fontSizeBase: 32
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -4685,6 +4702,11 @@ PrefabInstance:
       propertyPath: m_MinMoveDistance
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3385890772825029785, guid: 895f6f3c2d334633b5800312285058d2,
+        type: 3}
+      propertyPath: m_PhysicsLayerMask.m_Bits
+      value: 1024
+      objectReference: {fileID: 0}
     - target: {fileID: 3415145736139425353, guid: 895f6f3c2d334633b5800312285058d2,
         type: 3}
       propertyPath: m_IsActive
@@ -4904,6 +4926,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_IsActive
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6688015753839463788, guid: 895f6f3c2d334633b5800312285058d2,
+        type: 3}
+      propertyPath: m_PhysicsLayerMask.m_Bits
+      value: 1024
       objectReference: {fileID: 0}
     - target: {fileID: 6694496370488184912, guid: 895f6f3c2d334633b5800312285058d2,
         type: 3}

@@ -29,7 +29,7 @@ public static class Phase01Builder
         {
             var report=BuildPipeline.BuildPlayer(new BuildPlayerOptions {
                 scenes=new[]{"Assets/_NeuroForge/Scenes/NeuroForge_XRTest.unity"},
-                locationPathName="Builds/Android/NeuroForge-Phase01-XRTest.apk",
+                locationPathName="Builds/Android/NeuroForge-Phase01-XRTest-DesktopFinal.apk",
                 target=BuildTarget.Android, options=BuildOptions.Development | BuildOptions.DetailedBuildReport });
             System.IO.File.WriteAllText("Documentation/Phase01/Build-Result.txt",report.summary.result+"; errors="+report.summary.totalErrors+"; warnings="+report.summary.totalWarnings);
         }
@@ -104,6 +104,7 @@ public static class Phase01Builder
         turn.leftHandSnapTurnAction=new InputActionProperty(new InputAction("Unused Left Turn",InputActionType.Value,"<XRController>{LeftHand}/{Primary2DAxis}",processors:"scaleVector2(x=0,y=0)",expectedControlType:"Vector2"));
         turn.rightHandSnapTurnAction=Action(asset,"XRI RightHand Locomotion/Snap Turn");
         var driver=origin.GetComponent<CharacterControllerDriver>(); driver.locomotionProvider=move; driver.minHeight=.9f; driver.maxHeight=2.2f;
+        foreach(var direct in setup.GetComponentsInChildren<XRDirectInteractor>(true))direct.physicsLayerMask=1<<10;
         GameObject normal=null, tele=null;
         foreach(var ray in setup.GetComponentsInChildren<XRRayInteractor>(true))
         {
@@ -165,8 +166,8 @@ public static class Phase01Builder
         var rt=panel.GetComponent<RectTransform>(); rt.sizeDelta=new Vector2(1000,720); rt.localScale=Vector3.one*.002f; rt.position=new Vector3(2.7f,1.65f,1.7f);
         var caster=panel.GetComponent<TrackedDeviceGraphicRaycaster>(); caster.checkFor3DOcclusion=true; caster.blockingMask=1<<8;
         var bg=new GameObject("Cream panel",typeof(RectTransform),typeof(Image)); bg.transform.SetParent(panel.transform,false); var bgr=bg.GetComponent<RectTransform>(); bgr.sizeDelta=rt.sizeDelta; bg.GetComponent<Image>().color=new Color(.97f,.95f,.86f);
-        var title=Text(panel.transform,"Instructions",new Vector2(0,100),new Vector2(920,440),42);
-        title.text="NEUROFORGE | XR TEST\n\nLeft stick: move   Right stick: 30° turn\nGrip: grab   Trigger: UI / activate\nHold B + trigger: teleport\n\nDesk: WASD move, Q/E turn\nMouse + simulator: look / hands\n\nPlace a colored cube in the socket.\nUnlock the orange door below.";
+        var title=Text(panel.transform,"Instructions",new Vector2(0,100),new Vector2(920,440),32);
+        title.text="NEUROFORGE | XR TEST\nWASD / ZQSD: walk   Q/E (A/E): turn\nRight mouse: look   Shift/Space: hands\nR: rotate/move hand   G: grip\nClick: trigger   T + click: teleport\nPlace a cube in the turquoise socket.\nSelect the door button below.\nQuest: sticks move/turn; grip grabs\nTrigger selects; B + trigger teleports";
         var buttonObject=new GameObject("Door button",typeof(RectTransform),typeof(Image),typeof(Button)); buttonObject.transform.SetParent(panel.transform,false); var br=buttonObject.GetComponent<RectTransform>(); br.anchoredPosition=new Vector2(0,-240); br.sizeDelta=new Vector2(860,150); buttonObject.GetComponent<Image>().color=new Color(.4f,.8f,.66f);
         var label=Text(buttonObject.transform,"Door status",Vector2.zero,new Vector2(800,140),48); label.text="DOOR LOCKED\nSelect to unlock";
         var control=panel.AddComponent<TestDoor>(); control.door=door; control.status=label; control.safety=safety;

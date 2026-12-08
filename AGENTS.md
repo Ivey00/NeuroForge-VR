@@ -14,3 +14,5 @@ Preservation: maintain visible .meta files and text serialization; commit a base
 
 Validate every phase with automated, Editor and physical headset results clearly separated. Never claim unperformed checks passed. Save scenes/settings, leave Play Mode off, record remaining blockers and manual steps in Documentation.
 
+
+Current validation policy: Unity Editor/XR Device Simulator is the primary environment. Quest 2 is unavailable; do not request connection, ADB deployment or physical tests until the user explicitly confirms availability. Preserve Quest controller settings and diagnostics. Physical validation is deferred and does not block technical readiness for Phase 02 scene construction. Phase 02 still requires explicit user approval.

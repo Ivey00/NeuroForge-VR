@@ -1,0 +1,21 @@
+﻿{
+    "desktop":  "PASS",
+    "desktopInputChecks":  32,
+    "geometryChecks":  17,
+    "safetyChecks":  30,
+    "androidBuild":  "PASS",
+    "job":  "build-e6a916c787",
+    "errors":  0,
+    "warnings":  3,
+    "durationSeconds":  38.8483747,
+    "apk":  "NeuroForge-Phase01-XRTest-DesktopFinal.apk",
+    "apkBytes":  44233311,
+    "sha256":  "89CBEF32C394C4B53D9E26A03167732BCD58E32F514B96DC6593B678C387A47A",
+    "signatureVerified":  true,
+    "updatedSceneTextVerifiedInApk":  true,
+    "physicalQuest":  "DEFERRED",
+    "physicalIssue":  "Earlier left-thumbstick failure; cause unconfirmed",
+    "deployed":  false,
+    "phase02TechnicallyReady":  true,
+    "phase02Approved":  false
+}

@@ -12,3 +12,5 @@ Phase 01 is now explicitly authorized. Each subsequent phase needs explicit user
 - Phase 07: Quest Validation, Optimization and Delivery. Physical Quest 2 profiling, 72 FPS target, accessibility and deployment verification.
 
 Every gate includes source preservation, Console/compilation checks, applicable Editor checks and explicit documentation of unperformed hardware checks. Preserve the original SampleScene. Do not treat empty scenes as validation of future gameplay.
+
+Phase 01 desktop gate: 79 automated checks pass and the Android test APK builds. Physical Quest locomotion/comfort validation is deferred by user instruction and does not block technical readiness for Phase 02 construction. Phase 02 still requires explicit approval. Keep historical device issues for later headset validation; do not assume their cause or request unavailable hardware.

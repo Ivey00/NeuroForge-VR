@@ -1,4 +1,6 @@
-﻿# Next-class Quest locomotion investigation
+DEFERRED: hardware is unavailable. Do not request connection, deployment or controller tests until the user explicitly confirms availability. These instructions are for that later session only.
+
+# Next-class Quest locomotion investigation
 
 Known failure: the user can grab cubes but LEFT-thumbstick walking fails in the standalone Quest APK. Right-stick turning and remaining hardware checks are unconfirmed. Desktop automated tests passing does not resolve this defect. Do not start Phase 02.
 
