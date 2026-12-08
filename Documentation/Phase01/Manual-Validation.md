@@ -18,3 +18,5 @@ Test build: NeuroForge > Phase 01 > Build Quest Test APK, or MCP build with expl
 No final laboratory, missions, NOVA dialogue, audio or ML implementation is authorized. Stop before Phase 02.
 
 The final APK has been verified, installed and launched through ADB on Quest 2. Automated results are 17/17 geometry and 30/30 Play Mode checks. Physical confirmation is still required; use steps 2–8 above in the running app. No new build is needed for manual testing unless a defect requires a code change.
+
+Control distinction: a PC keyboard does not drive the standalone Quest APK. Walk with the LEFT Quest thumbstick. WASD is for the Unity desktop simulator: open XRTest, enter Play Mode and click the Game view so keyboard input is routed to it. Input System uses physical key positions: these are ZQSD on a French AZERTY keyboard. Cube grabbing has been user-confirmed; physical navigation and the remaining headset checks are still pending.

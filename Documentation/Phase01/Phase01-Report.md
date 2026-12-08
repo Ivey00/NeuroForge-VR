@@ -71,3 +71,7 @@ Final build/deployment evidence (2026-12-08):
 Detailed machine-readable results: Build-Deployment.json, Automated-Geometry.json, Automated-PlayMode.json. Manual checks: Manual-Validation.md. Local Git validation commit and verified external backup follow below.
 
 Verified external backup location: C:\Users\pc dell\Documents\MTI\Base TI\NeuroForge-VR-Backups\Phase01-Validated-20261208-181002. Contains complete source (including untouched imported models), final APK under Artifacts, Git Repository.bundle and Backup-Verification.json with SHA256 checks. Same-disk backup; off-device disaster recovery is not established. Validation commit is recorded in Commit-Record.txt by a following record commit.
+
+User feedback: cube grabbing works (hand/method not specified). The user reported being unable to walk with WASD; context and left-thumbstick result have been requested. WASD is intentionally desktop-simulator-only; standalone Quest uses left-stick movement. Do not mark physical locomotion as passed from this report. Editor was read back outside Play Mode during this feedback. Unity's automatic cleanup of transient build-time XR preloads was committed as dd5e14d; the actual source settings match the verified backup copy.
+
+Latest delivery backup (includes user feedback and preload cleanup commit): C:\Users\pc dell\Documents\MTI\Base TI\NeuroForge-VR-Backups\Phase01-Delivery-20261208-181341. See Backup-Verification.json for source/APK hashes and Git bundle verification.
