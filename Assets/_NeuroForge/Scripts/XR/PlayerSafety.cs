@@ -1,0 +1,65 @@
+using UnityEngine;
+using UnityEngine.InputSystem;
+using UnityEngine.UI;
+using Unity.XR.CoreUtils;
+using UnityEngine.XR.Interaction.Toolkit;
+
+namespace NeuroForge.XR
+{
+    [DefaultExecutionOrder(-100)]
+    [RequireComponent(typeof(CharacterController), typeof(XROrigin))]
+    public class PlayerSafety : MonoBehaviour
+    {
+        public LayerMask solidMask = 1 << 8;
+        public float desktopSpeed = 1.5f;
+        public CanvasGroup fade;
+        public bool HeadBlocked { get; private set; }
+        public bool TeleportAiming { get; set; }
+        public float FadeAlpha => fade == null ? 0 : fade.alpha;
+        XROrigin origin;
+        CharacterController body;
+        Vector3 safeHead;
+        bool initialized;
+        float nextTurn;
+        XRRayInteractor[] rays;
+        public void ResetSafeHead() { initialized = false; }
+        void Awake()
+        {
+            origin = GetComponent<XROrigin>(); body = GetComponent<CharacterController>();
+            rays = GetComponentsInChildren<XRRayInteractor>(true);
+#if UNITY_EDITOR
+            Application.runInBackground = true;
+#endif
+        }
+        void LateUpdate()
+        {
+            // A physically extended controller must not start a UI ray beyond a wall.
+            foreach (var ray in rays)
+                ray.enabled = !HeadBlocked && ClearPath(origin.Camera.transform.position, ray.transform.position)
+                    && !Physics.CheckSphere(ray.transform.position, .03f, solidMask, QueryTriggerInteraction.Ignore);
+        }
+        public bool ClearPath(Vector3 a, Vector3 b) => !Physics.Linecast(a, b, solidMask, QueryTriggerInteraction.Ignore);
+        public bool DestinationClear(Vector3 feet) => !Physics.CheckCapsule(feet + Vector3.up * .35f, feet + Vector3.up * Mathf.Max(.35f, body.height - .3f), .28f, solidMask, QueryTriggerInteraction.Ignore);
+        void Update()
+        {
+            var head = origin.Camera.transform.position;
+            if (!initialized) { safeHead = head; initialized = true; }
+            HeadBlocked = Physics.CheckSphere(head, .12f, solidMask, QueryTriggerInteraction.Ignore) || !ClearPath(safeHead, head);
+            if (!HeadBlocked) safeHead = head;
+            if (fade != null) fade.alpha = Mathf.MoveTowards(fade.alpha, HeadBlocked ? 1 : 0, Time.unscaledDeltaTime * 8);
+            // Tracking stays untouched. The collision capsule follows the physical head horizontally.
+            var local = origin.CameraInOriginSpacePos;
+            body.height = Mathf.Clamp(local.y, .9f, 2.2f);
+            body.center = new Vector3(local.x, body.height * .5f + body.skinWidth, local.z);
+#if UNITY_EDITOR || UNITY_STANDALONE
+            var k = Keyboard.current;
+            if (k == null || HeadBlocked || TeleportAiming) return;
+            var direction = new Vector2((k.dKey.isPressed ? 1 : 0) - (k.aKey.isPressed ? 1 : 0), (k.wKey.isPressed ? 1 : 0) - (k.sKey.isPressed ? 1 : 0));
+            var forward = Vector3.ProjectOnPlane(origin.Camera.transform.forward, Vector3.up).normalized;
+            body.Move((forward * direction.y + Vector3.Cross(Vector3.up, forward) * direction.x).normalized * desktopSpeed * Time.deltaTime);
+            if (Time.unscaledTime >= nextTurn && (k.qKey.isPressed || k.eKey.isPressed))
+            { origin.RotateAroundCameraUsingOriginUp(k.qKey.isPressed ? -30 : 30); nextTurn = Time.unscaledTime + .3f; }
+#endif
+        }
+    }
+}

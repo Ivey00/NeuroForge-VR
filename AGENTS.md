@@ -8,8 +8,9 @@ Workflow: welcome/tutorial, data import, cleaning/preprocessing, EDA, stratified
 
 Art: colorful, playful, scientific cartoon laboratory; avoid dark navy environments, monotonous panels and industrial realism.
 
-Only Phase 00 is approved. Stop before locomotion, collisions, XR rigs, missions, rooms, NOVA models, audio or ML logic. Phase 01 requires explicit approval. Keep architecture simple, original content in Assets/_NeuroForge and vendors separate.
+Phase 01 is explicitly approved: reusable XR rig, collision-aware navigation, interactions and a minimal two-room technical test environment only. Stop before Phase 02, final laboratory rooms, NOVA dialogue, educational missions, audio and ML logic. Keep architecture simple, original content in Assets/_NeuroForge and vendors separate.
 
 Preservation: maintain visible .meta files and text serialization; commit a baseline before major changes and validated work afterward. Never delete project content casually. Make timestamped source backups outside the project, verify integrity and document exact locations. Never publish remotely without explicit permission.
 
 Validate every phase with automated, Editor and physical headset results clearly separated. Never claim unperformed checks passed. Save scenes/settings, leave Play Mode off, record remaining blockers and manual steps in Documentation.
+

@@ -1,6 +1,6 @@
-﻿# Roadmap
+# Roadmap
 
-Only Phase 00 is authorized. Each subsequent phase needs explicit user approval and a validation report before advancement.
+Phase 01 is now explicitly authorized. Each subsequent phase needs explicit user approval and a validation report before advancement.
 
 - Phase 00: Clean Project Foundation.
 - Phase 01: XR, Navigation and Collisions. Validate continuous controller movement, WASD simulator, snap turning, optional teleportation and prevention of movement through walls/locked doors in XRTest first.
