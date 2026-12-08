@@ -1,16 +1,23 @@
-﻿# Manual validation / resume Phase 00
+﻿# Manual headset validation — Phase 00 only
 
-Status: PARTIAL PASS. Phase 01 has not started.
+Status: PARTIAL PASS. Build, APK checks and Quest 2 installation passed. Launch was blocked by the Quest controllers-required dialog; controllers are currently unavailable.
 
-Verified in Editor: Unity MCP connectivity, correct project/version, Android active and selected target, no compilation failure, Input System only, OpenXR loader lifecycle, Meta Quest feature, Oculus Touch profile, single-pass instanced stereo, zero XR Project Validation errors, Quest URP loads with 4x MSAA, both scenes reopen, Main sole enabled build scene, Play Mode off.
+1. Charge/wake both Quest controllers and wear the headset in a safe, stationary position. Keep the USB cable connected and accept USB debugging if prompted again.
+2. Open NeuroForge VR from the headset's installed/unknown-source apps list, or run the PowerShell commands below from this project folder. Accept the controllers-required prompt once controllers are available.
+3. Confirm the app actually opens and remains visible without a crash. Expect only the minimal camera scene/skybox, with no rooms, buttons, controller models or locomotion. There is no XR rig yet; head tracking is not certified by this phase. Check that both eyes receive a coherent image; stop if uncomfortable.
+4. Leave it open briefly, then use the Quest system menu to exit. Note black frames, flicker, rendering differences or crashes and report what you saw. Do not treat this as a 72 FPS or navigation test.
+5. Record the result and collect startup logs after a real app launch. Only then update the hardware validation status. Phase 01 still requires explicit approval.
 
-Remaining:
+```powershell
+$adb = 'C:\Program Files\Unity\Hub\Editor\2022.3.62f2\Editor\Data\PlaybackEngines\AndroidPlayer\SDK\platform-tools\adb.exe'
+& $adb devices -l
+& $adb shell am start -W -n com.neuroforge.vr/com.unity3d.player.UnityPlayerActivity
+& $adb shell pidof com.neuroforge.vr
+& $adb logcat -d -t 1000 Unity:I AndroidRuntime:E '*:S'
+```
 
-1. Inspect the current Unity build progress or modal dialog. Development build job build-849fab44dd targets Builds/Android/NeuroForge-Phase00.apk; it has not reported completion. Last observed step: Incremental player build. Record its final result; do not launch another build while it remains active.
-2. Evaluate the native OpenXR 16KB alignment warning before claiming Android 15+ device support. Retain the fixed Editor version; any dependency change requires compatibility validation.
-3. Optional XR validation warnings concern PoseControl and StickControl migrations. They do not prevent this foundation build; review before creating input actions in Phase 01.
-4. Check Editor layout if maximizing/unmaximizing repeats errors. Earlier stack traces point to UnityEditor.WindowLayout/DockArea. Confirm VS Code debugger attach; no artificial test projects are needed.
-5. Physical Quest 2 validation remains required for deployment, stereo and rendering. No locomotion or interaction rig exists yet. 72 FPS requires headset profiling; navigation testing belongs to Phase 01.
-6. Update the report with the final build/hardware results, commit and make another verified external backup before declaring PASS.
+If multiple ADB devices are attached, add `-s <Quest serial>` before each command. A successful am start request alone does not prove the app opened: Quest may show a system dialog instead. The APK is already installed; rebuilding is unnecessary for these checks.
 
-See Continuation-Validation.md for evidence and Phase00-Report.md for preservation locations. No further restart is required by the checks already performed.
+OpenXR alignment: this Quest 2 was verified as Android 14, API 34, 4096-byte pages. Its 4 KB pages do not require 16 KB alignment. Other device/firmware configurations need their own checks.
+
+PoseControl and StickControl warnings were reviewed and remain optional. Decide on the migration before Phase 01 action bindings; no dependency or Unity upgrade is needed to complete the current validation.
