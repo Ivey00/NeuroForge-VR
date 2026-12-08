@@ -2,6 +2,8 @@
 
 **Date: 8 December 2026. Desktop construction gate: PASS.** The saved **NeuroForge_Main** contains seven connected, furnished rooms, the validated XR player and an Editor-only all-room preview. **Visual approval remains with the user. Phase 03 is not authorized.**
 
+**145/145 final desktop checks pass**, comprising 66 Main-scene checks and 79 Phase 01 regression checks. The earlier 23-check blockout report is retained separately.
+
 | Validation | Status | Evidence |
 |---|---|---|
 | Desktop laboratory | **PASS** | 29 Main Play Mode checks; 23 furnished circulation/collision checks; 14 static checks. |
@@ -65,6 +67,8 @@ Verified pre-Phase02 snapshot: **C:\Users\pc dell\Documents\MTI\Base TI\NFBackup
 
 The local delivery commits include the new lab, derivatives, reports and the previously untracked original model collection so its references are represented in Git. The build-cache ignore rule is now rooted at **/Obj/**, allowing the imported Wavefront **OBJ** source folders to be tracked. No remote publication. Existing ignored Unity/TMP resources and APKs are additionally preserved in the full external backup.
 
-Final backup target: **C:\Users\pc dell\Documents\MTI\Base TI\NFBackups\P02-20261208**. **Verification pending final delivery step.** [Backup-Project.ps1](Backup-Project.ps1) copies Assets, Packages, ProjectSettings, Documentation, IDE settings, AGENTS, .gitignore, every existing APK and all Git history in a bundle; each copied file is SHA-256 compared. Generated Library/Temp/Logs caches are excluded.
+Final backup: **C:\Users\pc dell\Documents\MTI\Base TI\NFBackups\P02-20261208**. **VERIFIED: 1,387 source files, including all 564 original model files; four APKs; complete verified Git bundle.** The snapshot is outside the project on the same computer. Its **Backup-Verification.json** contains per-file SHA-256 values and the exact backed-up HEAD; **Git-Bundle-Verification.txt** records native Git verification. [Backup-Project.ps1](Backup-Project.ps1) copies Assets, Packages, ProjectSettings, Documentation, IDE settings, AGENTS, .gitignore, every existing APK and all Git history in a bundle; each copied file is SHA-256 compared. Generated Library/Temp/Logs caches are excluded. The snapshot is refreshed after this final documentation commit so the verification manifest is authoritative for the delivered HEAD.
+
+Implementation commit: **b77f1ef**. Complete OBJ preservation and Windows verifier correction: **4e06fab**. The final report is recorded in a subsequent local documentation commit. The working tree is clean at delivery; no remote push.
 
 **Stop at Phase 02.** Technical desktop construction is ready for the next approved phase; user visual/technical approval is required before Phase 03. Physical Quest validation remains deferred and does not block future scene construction under the user's policy. Unity is to remain saved on Main, outside Play Mode.
