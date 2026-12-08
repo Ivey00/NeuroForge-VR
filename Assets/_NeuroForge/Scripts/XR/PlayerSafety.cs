@@ -22,6 +22,27 @@ namespace NeuroForge.XR
         bool initialized;
         float nextTurn;
         XRRayInteractor[] rays;
+#if DEVELOPMENT_BUILD || UNITY_EDITOR
+        float nextDiagnosticTime;
+        void TraceQuestLocomotion()
+        {
+            if (Application.isEditor || Time.unscaledTime < nextDiagnosticTime) return;
+            nextDiagnosticTime = Time.unscaledTime + 2;
+            var move = GetComponentInChildren<ActionBasedContinuousMoveProvider>(true);
+            var action = move == null ? null : move.leftHandMoveAction.action;
+            var device = UnityEngine.XR.InputDevices.GetDeviceAtXRNode(UnityEngine.XR.XRNode.LeftHand);
+            device.TryGetFeatureValue(UnityEngine.XR.CommonUsages.primary2DAxis, out var rawStick);
+            Debug.Log("[NeuroForge locomotion] rawLeft=" + rawStick + " deviceValid=" + device.isValid
+                + " action=" + (action == null ? "NULL" : action.name)
+                + " actionEnabled=" + (action != null && action.enabled)
+                + " controls=" + (action == null ? -1 : action.controls.Count)
+                + " actionValue=" + (action == null ? Vector2.zero : action.ReadValue<Vector2>())
+                + " providerEnabled=" + (move != null && move.enabled)
+                + " busy=" + (move != null && move.system != null && move.system.busy)
+                + " blocked=" + HeadBlocked + " aiming=" + TeleportAiming
+                + " capsuleEnabled=" + body.enabled + " position=" + transform.position);
+        }
+#endif
         public void ResetSafeHead() { initialized = false; }
         void Awake()
         {
@@ -62,6 +83,9 @@ namespace NeuroForge.XR
                 body.height = Mathf.Clamp(local.y, .9f, 2.2f);
                 body.center = new Vector3(local.x, body.height * .5f + body.skinWidth, local.z);
             }
+#if DEVELOPMENT_BUILD || UNITY_EDITOR
+            TraceQuestLocomotion();
+#endif
 #if UNITY_EDITOR || UNITY_STANDALONE
             var k = Keyboard.current;
             if (k == null || HeadBlocked || TeleportAiming || k.tKey.isPressed) return;

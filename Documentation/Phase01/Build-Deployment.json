@@ -15,5 +15,5 @@
     "adbInstall":  "Success",
     "adbLaunch":  "Status ok; UnityPlayerActivity COLD launch",
     "runningPid":  "19704",
-    "physicalChecks":  "Pending user confirmation"
+    "physicalChecks":  "User confirms cube grabbing; left-thumbstick locomotion fails. Other checks unconfirmed; headset unavailable after class."
 }

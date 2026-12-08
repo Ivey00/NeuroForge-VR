@@ -1,6 +1,6 @@
-﻿# Phase 01 validation report
+# Phase 01 validation report
 
-Status: PARTIAL PASS. Automated validation passed; final APK/deployment results are recorded below. Physical controller, rendering and comfort checks require user confirmation. Phase 02 has not started.
+Status: PARTIAL PASS — 47 automated checks pass, but Quest left-thumbstick locomotion FAILED in user testing. Cube grabbing is user-confirmed. The headset is now unavailable (class has ended), so the physical navigation defect is unresolved. Phase 02 must not start.
 
 ## Scope and preserved foundation
 
@@ -75,3 +75,17 @@ Verified external backup location: C:\Users\pc dell\Documents\MTI\Base TI\NeuroF
 User feedback: cube grabbing works (hand/method not specified). The user reported being unable to walk with WASD; context and left-thumbstick result have been requested. WASD is intentionally desktop-simulator-only; standalone Quest uses left-stick movement. Do not mark physical locomotion as passed from this report. Editor was read back outside Play Mode during this feedback. Unity's automatic cleanup of transient build-time XR preloads was committed as dd5e14d; the actual source settings match the verified backup copy.
 
 Latest delivery backup (includes user feedback and preload cleanup commit): C:\Users\pc dell\Documents\MTI\Base TI\NeuroForge-VR-Backups\Phase01-Delivery-20261208-181341. See Backup-Verification.json for source/APK hashes and Git bundle verification.
+
+## Confirmed headset defect — supersedes earlier pending navigation notes
+
+The user clarified that this was the Quest APK and the LEFT thumbstick also fails to move the player. This is a real reported headset validation failure, not merely a WASD/Quest control misunderstanding. Cube grabbing works; hands/method and right-stick turning are not confirmed. The user then reported Quest 2 is no longer available after class.
+
+No root cause has been proven and no fix to this physical failure is claimed. The saved move action references the same default input asset enabled by InputActionManager, binds <XRController>{LeftHand}/{Primary2DAxis}, and has speed 1.5 m/s; Editor simulation passed. These checks cannot determine the missing on-device behavior.
+
+Prepared development-only logging in PlayerSafety: every two seconds on device, records raw left XR axis/device validity, movement action enabled/control count/value, provider enabled state, locomotion-system busy state, head-blocked/teleport-aim flags, capsule state and body position. It is inactive in Editor tests and absent from non-development players. No speculative locomotion framework change was made. Diagnostics APK: Builds/Android/NeuroForge-Phase01-XRTest-Diagnostics.apk; build job build-758e9684f1. This artifact is for collecting evidence, not a claimed fix, and cannot be deployed while hardware is unavailable.
+
+Next class: follow Quest-Diagnostics.md, keep USB attached, collect logs while pushing the left stick, then resolve the observed input/provider/collision state and repeat physical tests. The original deployed XRTest APK remains preserved separately so its hash still identifies the version the user tested.
+
+Diagnostics build result: SUCCEEDED, 0 errors / 3 known warnings, 42.365 seconds. APK signature verified. Size 44233311 bytes; SHA256 6ACB802501EA74DFD390523B9A9994B702A11C053A60F9383252B610B6E85844. Not deployed: headset unavailable. No physical locomotion fix claimed.
+
+Latest preservation snapshot after confirmed Quest navigation failure: C:\Users\pc dell\Documents\MTI\Base TI\NeuroForge-VR-Backups\Phase01-Quest-Diagnostics-20261208-181814. Includes source, untouched imported models, both deployed and diagnostics APKs, Git history and SHA256 verification manifest. This snapshot supersedes earlier delivery status; hardware locomotion remains unresolved.

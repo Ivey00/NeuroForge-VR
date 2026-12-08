@@ -1,0 +1,13 @@
+﻿{
+    "job":  "build-758e9684f1",
+    "result":  "Succeeded",
+    "errors":  0,
+    "warnings":  3,
+    "durationSeconds":  42.3653823,
+    "apkBytes":  44233311,
+    "sha256":  "6ACB802501EA74DFD390523B9A9994B702A11C053A60F9383252B610B6E85844",
+    "signatureVerified":  true,
+    "deployed":  false,
+    "reason":  "Quest unavailable after class",
+    "fixClaimed":  false
+}
