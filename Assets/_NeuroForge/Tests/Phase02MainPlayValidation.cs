@@ -32,6 +32,17 @@ public class Phase02MainPlayValidation : MonoBehaviour
     [Serializable] public class Report {public string mode="Main scene Play Mode, synthetic keyboard/mouse, XRI input and explicit pose fixtures; no physical headset validation";public List<Result> results=new List<Result>();}
     Report report=new Report();Keyboard keyboard;Mouse mouse;
     readonly List<InputDevice> suspended=new List<InputDevice>();
+    InputSettings.EditorInputBehaviorInPlayMode focusPolicy;
+    bool ownsInput;
+    void OnDisable(){RestoreInput();}
+    void RestoreInput()
+    {
+        if(!ownsInput)return;ownsInput=false;
+        if(keyboard!=null && keyboard.added)InputSystem.RemoveDevice(keyboard);
+        if(mouse!=null && mouse.added)InputSystem.RemoveDevice(mouse);
+        foreach(var device in suspended)if(device.added){InputSystem.EnableDevice(device);device.MakeCurrent();}
+        suspended.Clear();InputSystem.settings.editorInputBehaviorInPlayMode=focusPolicy;
+    }
     PlayerSafety safety;XROrigin origin;CharacterController body;
     void Record(string check,bool passed,string evidence){report.results.Add(new Result{check=check,passed=passed,evidence=evidence});}
     void Keys(params Key[] keys){InputSystem.QueueStateEvent(keyboard,new KeyboardState(keys));}
@@ -41,8 +52,8 @@ public class Phase02MainPlayValidation : MonoBehaviour
     }
     IEnumerator Start()
     {
+        focusPolicy=InputSystem.settings.editorInputBehaviorInPlayMode;ownsInput=true;
         keyboard=InputSystem.AddDevice<Keyboard>("Phase02Keyboard");mouse=InputSystem.AddDevice<Mouse>("Phase02Mouse");
-        var focusPolicy=InputSystem.settings.editorInputBehaviorInPlayMode;
         InputSystem.settings.editorInputBehaviorInPlayMode=InputSettings.EditorInputBehaviorInPlayMode.AllDeviceInputAlwaysGoesToGameView;
         foreach(var device in InputSystem.devices.ToArray())if(device.enabled && device!=keyboard && device!=mouse && (device is Keyboard || device is Pointer)){suspended.Add(device);InputSystem.DisableDevice(device);}
         var checks=Checks();
@@ -52,9 +63,7 @@ public class Phase02MainPlayValidation : MonoBehaviour
             try{more=checks.MoveNext();if(more)current=checks.Current;}catch(Exception e){Record("Execution exception",false,e.ToString());break;}
             if(!more)break;yield return current;
         }
-        Keys();InputSystem.RemoveDevice(keyboard);InputSystem.RemoveDevice(mouse);
-        foreach(var device in suspended)if(device.added)InputSystem.EnableDevice(device);
-        InputSystem.settings.editorInputBehaviorInPlayMode=focusPolicy;
+        Keys();RestoreInput();
         File.WriteAllText("Documentation/Phase02/Main-PlayMode-Validation.json",JsonUtility.ToJson(report,true));EditorApplication.isPlaying=false;
     }
     IEnumerator Checks()

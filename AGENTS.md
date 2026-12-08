@@ -19,3 +19,5 @@ Current validation policy: Unity Editor/XR Device Simulator is the primary envir
 
 Phase 02 desktop construction is complete: saved Main has seven furnished rooms and Editor-only F8 preview. Main Play 29/29, furnished circulation 23/23, static 14/14 and Phase 01 regression 79/79 pass. Refer to Documentation/Phase02/Phase02-Report.md. Await user visual and technical approval before Phase 03. Do not rerun destructive scene builders over authored work; use explicit scene saves and reopen verification for tool-driven edits.
 
+Desktop input correction: interrupted validation previously left native keyboard/mouse disabled behind orphaned virtual devices. Validation teardown and Editor recovery now handle early stop/reload/Play transitions. Always verify native keyboard/mouse enabled and no validation devices remain after automated suites; synthetic input passes alone do not establish ordinary user input. Native Windows movement/look and six cleanup/recovery checks are recorded in Documentation/Phase02/Input-Recovery-Validation.json.
+

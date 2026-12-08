@@ -28,4 +28,6 @@ The **Start Adventure**, **Start Split** and **Train Model** station controls ma
 
 If controls seem stuck, release **G**, arrows and mouse buttons while still holding the hand modifier, then release the modifier. Stop and restart Play Mode to reset the simulator. Do not save scene changes made during Play Mode. **Stop Play Mode when finished.**
 
+**Input recovery correction:** an interrupted automated test previously left its virtual keyboard/mouse active and the real devices disabled. Test teardown now restores input even when stopped early; the Editor also removes orphaned validation devices before Play. Click inside the **Game** view and keep the pointer there while holding **right mouse** to look. This correction changes Editor test infrastructure only; Quest bindings and the player safety code are unchanged.
+
 **Quest hardware is unavailable.** These instructions describe the desktop simulator; physical controller behavior, comfort and frame rate remain deferred.

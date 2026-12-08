@@ -33,13 +33,24 @@ public class Phase01PlayValidation : MonoBehaviour
     Keyboard keyboard;
     Mouse testMouse;
     readonly List<InputDevice> suspended=new List<InputDevice>();
+    InputSettings.EditorInputBehaviorInPlayMode focusPolicy;
+    bool ownsInput;
+    void OnDisable(){RestoreInput();}
+    void RestoreInput()
+    {
+        if(!ownsInput)return;ownsInput=false;
+        if(keyboard!=null && keyboard.added)InputSystem.RemoveDevice(keyboard);
+        if(testMouse!=null && testMouse.added)InputSystem.RemoveDevice(testMouse);
+        foreach(var device in suspended)if(device.added){InputSystem.EnableDevice(device);device.MakeCurrent();}
+        suspended.Clear();InputSystem.settings.editorInputBehaviorInPlayMode=focusPolicy;
+    }
     void Record(string name,bool pass,string evidence) {report.results.Add(new Result{check=name,passed=pass,evidence=evidence});}
     void Keys(params Key[] keys) { InputSystem.QueueStateEvent(keyboard,new KeyboardState(keys)); }
     IEnumerator Start()
     {
         Application.runInBackground=true;
+        focusPolicy=InputSystem.settings.editorInputBehaviorInPlayMode;ownsInput=true;
         keyboard=InputSystem.AddDevice<Keyboard>("Phase01ValidationKeyboard");
-        var focusPolicy=InputSystem.settings.editorInputBehaviorInPlayMode;
         InputSystem.settings.editorInputBehaviorInPlayMode=InputSettings.EditorInputBehaviorInPlayMode.AllDeviceInputAlwaysGoesToGameView;
         foreach(var device in InputSystem.devices.ToArray())
             if(device.enabled && device!=keyboard && (device is Keyboard || device is Pointer)) {suspended.Add(device);InputSystem.DisableDevice(device);}
@@ -51,10 +62,7 @@ public class Phase01PlayValidation : MonoBehaviour
             catch(Exception e) {Record("Test execution exception",false,e.ToString()); break;}
             if(!more)break; yield return value;
         }
-        Keys(); InputSystem.RemoveDevice(keyboard);
-        if(testMouse!=null && testMouse.added)InputSystem.RemoveDevice(testMouse);
-        foreach(var device in suspended)if(device.added)InputSystem.EnableDevice(device);
-        InputSystem.settings.editorInputBehaviorInPlayMode=focusPolicy;
+        Keys(); RestoreInput();
         File.WriteAllText(desktopOnly ? "Documentation/Phase01/Automated-DesktopInput.json" : "Documentation/Phase01/Automated-PlayMode.json",JsonUtility.ToJson(report,true));
         EditorApplication.isPlaying=false;
     }

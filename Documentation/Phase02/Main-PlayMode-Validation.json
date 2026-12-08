@@ -39,32 +39,32 @@
         {
             "check": "Keyboard continuous route reaches room 2",
             "passed": true,
-            "evidence": "distance=0.3495951 position=(6.25, 0.03, 0.00)"
+            "evidence": "distance=0.349153 position=(6.25, 0.03, 0.00)"
         },
         {
             "check": "Keyboard continuous route reaches room 3",
             "passed": true,
-            "evidence": "distance=0.3437395 position=(12.86, 0.03, 0.00)"
+            "evidence": "distance=0.3462048 position=(12.85, 0.03, 0.00)"
         },
         {
             "check": "Keyboard continuous route reaches room 4",
             "passed": true,
-            "evidence": "distance=0.34519 position=(19.45, 0.03, 0.00)"
+            "evidence": "distance=0.3465614 position=(19.45, 0.03, 0.00)"
         },
         {
             "check": "Keyboard continuous route reaches room 5",
             "passed": true,
-            "evidence": "distance=0.3442395 position=(19.90, 0.03, 6.27)"
+            "evidence": "distance=0.3471087 position=(19.90, 0.03, 6.27)"
         },
         {
             "check": "Keyboard continuous route reaches room 6",
             "passed": true,
-            "evidence": "distance=0.3452203 position=(13.54, 0.03, 6.58)"
+            "evidence": "distance=0.3484762 position=(13.55, 0.03, 6.58)"
         },
         {
             "check": "Keyboard continuous route reaches room 7",
             "passed": true,
-            "evidence": "distance=0.3480302 position=(6.95, 0.03, 6.60)"
+            "evidence": "distance=0.3453666 position=(6.95, 0.03, 6.60)"
         },
         {
             "check": "Walking leaves tracked camera local position unchanged",
