@@ -35,8 +35,15 @@ try{
     $bundle=Join-Path $backupRoot 'Repository.bundle'
     & git bundle create $bundle --all
     if($LASTEXITCODE -ne 0){throw 'Git bundle creation failed'}
-    & git bundle verify $bundle 2> (Join-Path $backupRoot 'Git-Bundle-Verification.txt')
-    if($LASTEXITCODE -ne 0){throw 'Git bundle verification failed'}
+    # Windows PowerShell treats Git's successful stderr status as a NativeCommandError.
+    # Inspect the native exit code; preserve the complete verification output.
+    $previousPreference=$ErrorActionPreference
+    $ErrorActionPreference='Continue'
+    $verification=& git bundle verify $bundle 2>&1
+    $verificationExit=$LASTEXITCODE
+    $ErrorActionPreference=$previousPreference
+    $verification|Out-String|Set-Content -LiteralPath (Join-Path $backupRoot 'Git-Bundle-Verification.txt')
+    if($verificationExit -ne 0){throw 'Git bundle verification failed'}
     $commit=(& git rev-parse HEAD).Trim()
     $heads=& git bundle list-heads $bundle
     if(-not ($heads -match $commit)){throw 'Backup bundle does not contain current HEAD'}

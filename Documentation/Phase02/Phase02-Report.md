@@ -63,7 +63,7 @@ Screenshots are actual Unity renders. The overview temporarily hides ceilings; r
 
 Verified pre-Phase02 snapshot: **C:\Users\pc dell\Documents\MTI\Base TI\NFBackups\P02pre-20261208-192643** — 1,141 source files, four APKs and a verified Git bundle. All original model files compared against it retain their SHA-256 hashes.
 
-The local delivery commit includes the new lab, derivatives, reports and the previously untracked original model collection so its references are represented in Git. No remote publication. Existing ignored Unity/TMP resources and APKs are additionally preserved in the full external backup.
+The local delivery commits include the new lab, derivatives, reports and the previously untracked original model collection so its references are represented in Git. The build-cache ignore rule is now rooted at **/Obj/**, allowing the imported Wavefront **OBJ** source folders to be tracked. No remote publication. Existing ignored Unity/TMP resources and APKs are additionally preserved in the full external backup.
 
 Final backup target: **C:\Users\pc dell\Documents\MTI\Base TI\NFBackups\P02-20261208**. **Verification pending final delivery step.** [Backup-Project.ps1](Backup-Project.ps1) copies Assets, Packages, ProjectSettings, Documentation, IDE settings, AGENTS, .gitignore, every existing APK and all Git history in a bundle; each copied file is SHA-256 compared. Generated Library/Temp/Logs caches are excluded.
 

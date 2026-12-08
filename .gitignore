@@ -1,6 +1,7 @@
 [Ll]ibrary/
 [Tt]emp/
-[Oo]bj/
+# Unity build intermediates at project root; imported OBJ model folders are source assets.
+/[Oo]bj/
 [Ll]ogs/
 [Uu]ser[Ss]ettings/
 [Bb]uilds/
