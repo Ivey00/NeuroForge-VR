@@ -1,5 +1,7 @@
 # **Explore NeuroForge VR**
 
+**Current Welcome experience:** automatic all-room preview and F8 are now disabled for the finalized introduction. Start Adventure unlocks only Data Import. Use [Welcome controls and review](../Welcome/Manual-Validation.md). The preview instructions below describe the earlier Phase 02 construction snapshot.
+
 Open **Assets/_NeuroForge/Scenes/NeuroForge_Main.unity**. Use **NeuroForge → Phase 02 → Explore Main in Play Mode**, or press Unity's **Play** button. Click the **Game** view so it receives input.
 
 **All seven rooms open automatically in Editor Play Mode.** Follow the floor arrows and numbered room signs. Press **F8** to close the six progression doors; press **F8** again to explore. The mint **EDITOR PREVIEW** button in Welcome does the same through the XR UI ray.

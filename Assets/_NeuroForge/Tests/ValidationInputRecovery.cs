@@ -21,12 +21,12 @@ public static class ValidationInputRecovery
     public static bool IsValidationDevice(InputDevice device)
     {
         return device.name=="Phase02Keyboard" || device.name=="Phase02Mouse"
-            || device.name.StartsWith("Phase01Validation") || device.layout=="NeuroForgeAzertyTestKeyboard";
+            || device.name.StartsWith("Phase01Validation") || device.name.StartsWith("WelcomeValidation") || device.layout=="NeuroForgeAzertyTestKeyboard";
     }
     static void RecoverOrphans(){Recover(false);}
     static void Recover(bool reloading)
     {
-        if(!reloading && (Object.FindObjectOfType<Phase01PlayValidation>() || Object.FindObjectOfType<Phase02MainPlayValidation>()))return;
+        if(!reloading && (Object.FindObjectOfType<Phase01PlayValidation>() || Object.FindObjectOfType<Phase02MainPlayValidation>() || Object.FindObjectOfType<WelcomePlayValidation>()))return;
         var stale=InputSystem.devices.Where(IsValidationDevice).ToArray();
         if(stale.Length==0)return;
         foreach(var device in stale)InputSystem.RemoveDevice(device);

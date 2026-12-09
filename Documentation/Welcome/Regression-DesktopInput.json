@@ -1,0 +1,165 @@
+{
+    "mode": "Desktop simulator: synthetic physical key layouts, mouse, simulated grip/trigger and real XRI pointer paths. Fixture poses aim the hands; selection is driven by input.",
+    "results": [
+        {
+            "check": "QWERTY W moves body",
+            "passed": true,
+            "evidence": "body delta=(0.00, 0.00, 0.38)"
+        },
+        {
+            "check": "QWERTY W leaves tracked camera local position alone",
+            "passed": true,
+            "evidence": "local delta=(0.00, 0.00, 0.00)"
+        },
+        {
+            "check": "QWERTY S moves body",
+            "passed": true,
+            "evidence": "body delta=(0.00, 0.00, -0.38)"
+        },
+        {
+            "check": "QWERTY S leaves tracked camera local position alone",
+            "passed": true,
+            "evidence": "local delta=(0.00, 0.00, 0.00)"
+        },
+        {
+            "check": "QWERTY A moves body",
+            "passed": true,
+            "evidence": "body delta=(-0.38, 0.00, 0.00)"
+        },
+        {
+            "check": "QWERTY A leaves tracked camera local position alone",
+            "passed": true,
+            "evidence": "local delta=(0.00, 0.00, 0.00)"
+        },
+        {
+            "check": "QWERTY D moves body",
+            "passed": true,
+            "evidence": "body delta=(0.38, 0.00, 0.00)"
+        },
+        {
+            "check": "QWERTY D leaves tracked camera local position alone",
+            "passed": true,
+            "evidence": "local delta=(0.00, 0.00, 0.00)"
+        },
+        {
+            "check": "AZERTY printed Z/Q occupy physical W/A slots",
+            "passed": true,
+            "evidence": "forward=Z left=Q"
+        },
+        {
+            "check": "AZERTY printed Z moves body",
+            "passed": true,
+            "evidence": "body delta=(0.00, 0.00, 0.38)"
+        },
+        {
+            "check": "AZERTY printed Q moves body",
+            "passed": true,
+            "evidence": "body delta=(-0.38, 0.00, 0.00)"
+        },
+        {
+            "check": "AZERTY printed S moves body",
+            "passed": true,
+            "evidence": "body delta=(0.00, 0.00, -0.38)"
+        },
+        {
+            "check": "AZERTY printed D moves body",
+            "passed": true,
+            "evidence": "body delta=(0.38, 0.00, 0.00)"
+        },
+        {
+            "check": "Desktop snap on E",
+            "passed": true,
+            "evidence": "yaw delta=30.00001"
+        },
+        {
+            "check": "Right mouse rotates simulated head",
+            "passed": true,
+            "evidence": "rotation degrees=12.36799"
+        },
+        {
+            "check": "Mouse look does not translate head",
+            "passed": true,
+            "evidence": "local delta=(0.00, 0.00, 0.00)"
+        },
+        {
+            "check": "Simulated grip direct grab Left Controller",
+            "passed": true,
+            "evidence": "selected=True"
+        },
+        {
+            "check": "Simulated grip direct release Left Controller",
+            "passed": true,
+            "evidence": "selected=False"
+        },
+        {
+            "check": "Simulated grip direct grab Right Controller",
+            "passed": true,
+            "evidence": "selected=True"
+        },
+        {
+            "check": "Simulated grip direct release Right Controller",
+            "passed": true,
+            "evidence": "selected=False"
+        },
+        {
+            "check": "Simulated grip ray grab",
+            "passed": true,
+            "evidence": "selected=True"
+        },
+        {
+            "check": "Simulated grip ray release",
+            "passed": true,
+            "evidence": "selected=False"
+        },
+        {
+            "check": "Socket insertion via overlap",
+            "passed": true,
+            "evidence": "selected=True"
+        },
+        {
+            "check": "Simulated grip extracts socket object",
+            "passed": true,
+            "evidence": "hand=True socket=False"
+        },
+        {
+            "check": "XR ray finds world-space UI",
+            "passed": true,
+            "evidence": "hit=Door button"
+        },
+        {
+            "check": "Simulated trigger clicks door UI",
+            "passed": true,
+            "evidence": "door active=False"
+        },
+        {
+            "check": "T and mouse trigger teleport through XR ray",
+            "passed": true,
+            "evidence": "head=(2.00, 1.39, -3.00) target=(2.00, 0.03, -3.00)"
+        },
+        {
+            "check": "Held forward key stops at locked door",
+            "passed": true,
+            "evidence": "from=(0.00, 0.03, -2.00) to=(0.00, 0.03, 1.57)"
+        },
+        {
+            "check": "Continuous keyboard walking passes open doorway",
+            "passed": true,
+            "evidence": "position=(0.00, 0.03, 2.78)"
+        },
+        {
+            "check": "Held strafe key cannot leave outer wall",
+            "passed": true,
+            "evidence": "position=(5.55, 0.03, -3.00)"
+        },
+        {
+            "check": "Keyboard forward stops at solid table",
+            "passed": true,
+            "evidence": "position=(-3.00, 0.03, -1.91)"
+        },
+        {
+            "check": "Teleport input cannot cross locked boundary",
+            "passed": true,
+            "evidence": "from=(0.00, 0.03, 0.00) to=(0.00, 0.03, 0.00)"
+        }
+    ]
+}

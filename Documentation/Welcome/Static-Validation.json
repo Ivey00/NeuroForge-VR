@@ -1,0 +1,85 @@
+{
+    "mode": "Saved/reopened Welcome static configuration",
+    "results": [
+        {
+            "check": "Welcome references assigned",
+            "passed": true,
+            "evidence": "Required story and XR references"
+        },
+        {
+            "check": "Actual supplied voice retained",
+            "passed": true,
+            "evidence": "37.64245s mono recording"
+        },
+        {
+            "check": "Valid ordered subtitle times",
+            "passed": true,
+            "evidence": "22 cues within actual recording"
+        },
+        {
+            "check": "Measured event times configured",
+            "passed": true,
+            "evidence": "ASR word alignment retained in Audio-Word-Times.json"
+        },
+        {
+            "check": "Four supplied graphics applied",
+            "passed": true,
+            "evidence": "Roadmap, Start, ImportSign, Desk"
+        },
+        {
+            "check": "Original proportions retained",
+            "passed": true,
+            "evidence": "2146x733, 2172x724, 2172x724, 1774x887"
+        },
+        {
+            "check": "Transparent PNG handling retained",
+            "passed": true,
+            "evidence": "Derivative imports only; original metadata preserved"
+        },
+        {
+            "check": "Desk front uses normalized planar UV",
+            "passed": true,
+            "evidence": "UV 0..1, two triangles; original desk collider and mesh retained"
+        },
+        {
+            "check": "Old Welcome graphics inactive",
+            "passed": true,
+            "evidence": "Inactive originals retained"
+        },
+        {
+            "check": "All six doors serialize locked",
+            "passed": true,
+            "evidence": "Completion opens only Door 01"
+        },
+        {
+            "check": "Automatic preview cannot bypass story",
+            "passed": true,
+            "evidence": "Original Editor-only preview retained but off"
+        },
+        {
+            "check": "No missing scripts",
+            "passed": true,
+            "evidence": "Includes inactive originals"
+        },
+        {
+            "check": "No missing/error materials",
+            "passed": true,
+            "evidence": "Entire saved scene"
+        },
+        {
+            "check": "One camera/listener/event system",
+            "passed": true,
+            "evidence": "XR singletons retained"
+        },
+        {
+            "check": "Voice prioritized and optional hooks safe",
+            "passed": true,
+            "evidence": "Optional SFX absent, ambient ducking configured"
+        },
+        {
+            "check": "Only original realtime light",
+            "passed": true,
+            "evidence": "No extra lights or bloom"
+        }
+    ]
+}

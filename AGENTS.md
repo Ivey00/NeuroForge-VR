@@ -21,3 +21,7 @@ Phase 02 desktop construction is complete: saved Main has seven furnished rooms 
 
 Desktop input correction: interrupted validation previously left native keyboard/mouse disabled behind orphaned virtual devices. Validation teardown and Editor recovery now handle early stop/reload/Play transitions. Always verify native keyboard/mouse enabled and no validation devices remain after automated suites; synthetic input passes alone do not establish ordinary user input. Native Windows movement/look and six cleanup/recovery checks are recorded in Documentation/Phase02/Input-Recovery-Validation.json.
 
+Explicit new scope: finalize Welcome only and its existing transition to Data Import, including supplied artwork/voice, timed NOVA introduction, subtitles, skip/replay and one-time Welcome completion unlocking only Door 01. This authorizes that limited introduction/progression work despite the earlier Phase 03 stop. Other educational rooms/missions remain out of scope. Keep automatic all-room preview off during the Welcome experience. Stop for visual/functional approval before modifying Room 02.
+
+Welcome desktop gate: 37 Play checks, 16 static checks, 23 circulation checks and 79 Phase 01 regressions pass. Supplied assets/metadata and Rooms 02-07 are preserved. See Documentation/Welcome/Welcome-Report.md and Manual-Validation.md. The 37.64s supplied voice has 22 timed subtitle cues; optional SFX fields remain empty. Human visual/audio approval is pending; physical Quest remains unavailable. Leave Main saved outside Play Mode and wait before modifying Room 02.
+

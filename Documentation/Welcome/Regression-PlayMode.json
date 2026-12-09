@@ -1,0 +1,155 @@
+{
+    "mode": "Automated Play Mode: synthetic keyboard, XRI provider and programmatic interaction checks; not physical controller validation",
+    "results": [
+        {
+            "check": "Initial head height",
+            "passed": true,
+            "evidence": "height=1.36144"
+        },
+        {
+            "check": "WASD forward moves capsule",
+            "passed": true,
+            "evidence": "delta=(0.00, 0.00, 0.75)"
+        },
+        {
+            "check": "WASD backward moves capsule",
+            "passed": true,
+            "evidence": "delta=(0.00, 0.00, -0.60)"
+        },
+        {
+            "check": "WASD left moves capsule",
+            "passed": true,
+            "evidence": "delta=(-0.60, 0.00, 0.00)"
+        },
+        {
+            "check": "WASD right moves capsule",
+            "passed": true,
+            "evidence": "delta=(0.60, 0.00, 0.00)"
+        },
+        {
+            "check": "Desktop snap turn",
+            "passed": true,
+            "evidence": "yaw delta=30.00001"
+        },
+        {
+            "check": "Standard continuous provider moves capsule",
+            "passed": true,
+            "evidence": "delta=(0.30, -0.05, 0.52)"
+        },
+        {
+            "check": "Standard snap provider",
+            "passed": true,
+            "evidence": "yaw delta=30"
+        },
+        {
+            "check": "Teleport aim pauses movement",
+            "passed": true,
+            "evidence": "aim=True move=False"
+        },
+        {
+            "check": "Continuous movement resumes",
+            "passed": true,
+            "evidence": "move enabled=True"
+        },
+        {
+            "check": "Simulated left stick moves player",
+            "passed": true,
+            "evidence": "delta=(0.53, 0.00, 0.30) from=(0.30, 0.00, -2.83) to=(0.83, 0.00, -2.53) enabled=True value=(0.00, 1.00) blocked=False providerEnabled=True busy=False aim=False phase=Moving"
+        },
+        {
+            "check": "Simulated right stick snap turn",
+            "passed": true,
+            "evidence": "yaw delta=30.00002"
+        },
+        {
+            "check": "Programmatic direct select Left Controller",
+            "passed": true,
+            "evidence": "selected=True"
+        },
+        {
+            "check": "Programmatic release Left Controller",
+            "passed": true,
+            "evidence": "selected=False"
+        },
+        {
+            "check": "Programmatic direct select Right Controller",
+            "passed": true,
+            "evidence": "selected=True"
+        },
+        {
+            "check": "Programmatic release Right Controller",
+            "passed": true,
+            "evidence": "selected=False"
+        },
+        {
+            "check": "Programmatic ray select",
+            "passed": true,
+            "evidence": "selected=True"
+        },
+        {
+            "check": "Automatic socket insertion",
+            "passed": true,
+            "evidence": "hasSelection=True"
+        },
+        {
+            "check": "Socket removal by hand interactor",
+            "passed": true,
+            "evidence": "socket selects target=False hand selects target=True"
+        },
+        {
+            "check": "Grab filter rejects selection through locked door",
+            "passed": true,
+            "evidence": "Head-to-target obstruction filter"
+        },
+        {
+            "check": "Ray UI blocked for controller beyond door",
+            "passed": true,
+            "evidence": "ray enabled=False"
+        },
+        {
+            "check": "UI event opens door and updates label",
+            "passed": true,
+            "evidence": "DOOR OPEN\nSelect to lock"
+        },
+        {
+            "check": "UI event locks door",
+            "passed": true,
+            "evidence": "DOOR LOCKED\nSelect to unlock"
+        },
+        {
+            "check": "Teleport through locked doorway rejected",
+            "passed": true,
+            "evidence": "CanReach=False"
+        },
+        {
+            "check": "Visible anchor teleports player",
+            "passed": true,
+            "evidence": "body=(2.00, 0.03, -3.00) reachable=True blocked=False"
+        },
+        {
+            "check": "Occupied landing capsule rejected",
+            "passed": true,
+            "evidence": "DestinationClear=False"
+        },
+        {
+            "check": "Head clipping fades and blocks locomotion",
+            "passed": true,
+            "evidence": "blocked=True fade=1 head=(6.00, 1.60, -3.00)"
+        },
+        {
+            "check": "Head fully beyond wall remains blocked",
+            "passed": true,
+            "evidence": "blocked=True"
+        },
+        {
+            "check": "Head retreat clears fade",
+            "passed": true,
+            "evidence": "blocked=False fade=0"
+        },
+        {
+            "check": "Door cannot close on room-scale offset capsule",
+            "passed": true,
+            "evidence": "door active=False capsule=(0.00, 0.82, 2.00)"
+        }
+    ]
+}

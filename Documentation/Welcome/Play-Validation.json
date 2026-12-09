@@ -1,0 +1,190 @@
+{
+    "mode": "Welcome actual audio playback, time-aligned events, synthetic simulator UI input and collision-aware keyboard movement. No physical headset validation.",
+    "results": [
+        {
+            "check": "All six doors initially locked",
+            "passed": true,
+            "evidence": "IntroPlayed=True"
+        },
+        {
+            "check": "Automatic all-room preview disabled",
+            "passed": true,
+            "evidence": "Story mode starts with six locked doors"
+        },
+        {
+            "check": "Welcome recording starts once on entry",
+            "passed": true,
+            "evidence": "time=2.218662 count=1"
+        },
+        {
+            "check": "Orientation delay respects actual entry time",
+            "passed": true,
+            "evidence": "delay=2.003453"
+        },
+        {
+            "check": "Greeting activates eye illumination",
+            "passed": true,
+            "evidence": "Speaking eye accents enabled"
+        },
+        {
+            "check": "Discovery cue reveals brain at measured speech time",
+            "passed": true,
+            "evidence": "audioTime=10.112 cue=9.7"
+        },
+        {
+            "check": "Hologram renders lighter LOD",
+            "passed": true,
+            "evidence": "Distant mesh 13797 triangles; near renderers not visible"
+        },
+        {
+            "check": "Workflow cue 1 reveals model and roadmap highlight",
+            "passed": true,
+            "evidence": "audioTime=21.05599 cue=20.92"
+        },
+        {
+            "check": "Workflow cue 2 reveals model and roadmap highlight",
+            "passed": true,
+            "evidence": "audioTime=22.05866 cue=21.92"
+        },
+        {
+            "check": "Workflow cue 3 reveals model and roadmap highlight",
+            "passed": true,
+            "evidence": "audioTime=22.84798 cue=22.72"
+        },
+        {
+            "check": "Workflow cue 4 reveals model and roadmap highlight",
+            "passed": true,
+            "evidence": "audioTime=23.91465 cue=23.78"
+        },
+        {
+            "check": "Workflow cue 5 reveals model and roadmap highlight",
+            "passed": true,
+            "evidence": "audioTime=24.27732 cue=24.14"
+        },
+        {
+            "check": "Workflow cue 6 reveals model and roadmap highlight",
+            "passed": true,
+            "evidence": "audioTime=25.85599 cue=25.72"
+        },
+        {
+            "check": "Call to action shows instruction and pulsing Start",
+            "passed": true,
+            "evidence": "scale range=0.01281381 audioTime=34.87998"
+        },
+        {
+            "check": "Recording reaches its natural end",
+            "passed": true,
+            "evidence": "duration=37.64245 time=37.64245"
+        },
+        {
+            "check": "Introduction does not auto-repeat",
+            "passed": true,
+            "evidence": "play count=1"
+        },
+        {
+            "check": "Introduction never changes tracked camera pose",
+            "passed": true,
+            "evidence": "local=(0.00, 0.00, 0.00)"
+        },
+        {
+            "check": "Every subtitle fits within two bold lines",
+            "passed": true,
+            "evidence": "22 measured cues, automatic font range 1.05-1.35"
+        },
+        {
+            "check": "Skip preserves locked progression",
+            "passed": true,
+            "evidence": "Skip shows CTA without completing Welcome"
+        },
+        {
+            "check": "XR ray reaches REPLAY INTRO",
+            "passed": true,
+            "evidence": "REPLAY INTRO"
+        },
+        {
+            "check": "XR trigger replays actual voice",
+            "passed": true,
+            "evidence": "play count=2"
+        },
+        {
+            "check": "XR ray reaches SKIP INTRO",
+            "passed": true,
+            "evidence": "SKIP INTRO"
+        },
+        {
+            "check": "XR trigger skips without unlocking",
+            "passed": true,
+            "evidence": "WelcomeCompleted=False"
+        },
+        {
+            "check": "Teleport cannot bypass locked Welcome boundary",
+            "passed": true,
+            "evidence": "Room 02 anchor requires visible path"
+        },
+        {
+            "check": "Direct Start selection blocked through locked boundary",
+            "passed": true,
+            "evidence": "Head fixture in Room 02, hand at Start in Welcome"
+        },
+        {
+            "check": "UI Start ray blocked through locked boundary",
+            "passed": true,
+            "evidence": "Environment occlusion prevents UI selection across closed Door 01"
+        },
+        {
+            "check": "Keyboard walking stops at locked Data Import door",
+            "passed": true,
+            "evidence": "(2.92, 0.03, 0.00) blocked=False"
+        },
+        {
+            "check": "XR ray reaches Start Adventure artwork",
+            "passed": true,
+            "evidence": "Start Adventure artwork"
+        },
+        {
+            "check": "XR trigger completes Welcome once",
+            "passed": true,
+            "evidence": "completion count=1"
+        },
+        {
+            "check": "Only Data Import door unlocks",
+            "passed": true,
+            "evidence": "Open doors=1"
+        },
+        {
+            "check": "Start provides immediate feedback and direction",
+            "passed": true,
+            "evidence": "WELCOME COMPLETE\nDATA IMPORT IS OPEN"
+        },
+        {
+            "check": "Repeated activation cannot repeat progression",
+            "passed": true,
+            "evidence": "completion count=1"
+        },
+        {
+            "check": "Continuous walking passes newly unlocked doorway",
+            "passed": true,
+            "evidence": "(4.01, 0.03, 0.00)"
+        },
+        {
+            "check": "Replay and skip retain completed progression",
+            "passed": true,
+            "evidence": "No reset or subsequent-room unlocking"
+        },
+        {
+            "check": "Outer wall still stops artificial movement",
+            "passed": true,
+            "evidence": "(-2.91, 0.03, -1.50)"
+        },
+        {
+            "check": "Textured desk preserves solid furniture collision",
+            "passed": true,
+            "evidence": "(0.20, 0.03, 0.78)"
+        },
+        {
+            "check": "Start physical collider retained",
+            "passed": true,
+            "evidence": "Start housing collider remains active despite removed obsolete renderer"
+        }
+    ]
+}
