@@ -1,0 +1,65 @@
+{
+    "mode": "Saved Room02 static configuration",
+    "results": [
+        {
+            "check": "All required references",
+            "passed": true,
+            "evidence": "Serialized references assigned"
+        },
+        {
+            "check": "Official dataset validated",
+            "passed": true,
+            "evidence": "All 30 values/order checked by Read"
+        },
+        {
+            "check": "Custom models reused",
+            "passed": true,
+            "evidence": "Supplied models, derivative prefabs"
+        },
+        {
+            "check": "Both furniture packs reused",
+            "passed": true,
+            "evidence": "KayKit shelf, Mnostva/Cozy plant"
+        },
+        {
+            "check": "Light Yellow and Cerulean configured",
+            "passed": true,
+            "evidence": "Exact configured palette"
+        },
+        {
+            "check": "Whole sheet keeps original proportions",
+            "passed": true,
+            "evidence": "No crop or stretch"
+        },
+        {
+            "check": "Sheet and stationary holder separate",
+            "passed": true,
+            "evidence": "Independent sheet Rigidbody"
+        },
+        {
+            "check": "Room badge applied",
+            "passed": true,
+            "evidence": "Existing supplied badge"
+        },
+        {
+            "check": "No missing scripts",
+            "passed": true,
+            "evidence": "Includes inactive originals"
+        },
+        {
+            "check": "No missing or pink materials",
+            "passed": true,
+            "evidence": "Active/inactive scene renderers"
+        },
+        {
+            "check": "Doors retain locked defaults",
+            "passed": true,
+            "evidence": "Progression opens doors during Play only"
+        },
+        {
+            "check": "Native input restored",
+            "passed": true,
+            "evidence": "No orphan test devices"
+        }
+    ]
+}

@@ -4,7 +4,7 @@ Educational VR Machine Learning laboratory guided by NOVA, for beginners and you
 
 Target: Meta Quest 2, Unity 2022.3.62f2, URP, OpenXR, XR Interaction Toolkit and Input System. Do not upgrade Unity or add competing XR frameworks/full Meta SDK without a concrete requirement. Target 72 FPS; only headset profiling can establish performance.
 
-Workflow: welcome/tutorial, data import, cleaning/preprocessing, EDA, stratified train/test split (30%, seed 42), logistic regression (max_iter=500), prediction/evaluation including recall and classification report. Use sklearn breast cancer dataset in later phases. Educational only, never medical diagnosis; label simulated missing values and duplicates.
+Workflow: welcome/tutorial, data import, cleaning/preprocessing, EDA, stratified train/test split (30%, seed 42), logistic regression (max_iter=500), prediction/evaluation including recall and classification report. Use the user's official Student Pass/Fail dataset, stored in Assets/_NeuroForge/Data/student_results.csv and StudentResults.asset, with its exact 10 ordered rows. Educational only; label any later simulated missing values and duplicates.
 
 Art: colorful, playful, scientific cartoon laboratory; avoid dark navy environments, monotonous panels and industrial realism.
 
@@ -24,4 +24,8 @@ Desktop input correction: interrupted validation previously left native keyboard
 Explicit new scope: finalize Welcome only and its existing transition to Data Import, including supplied artwork/voice, timed NOVA introduction, subtitles, skip/replay and one-time Welcome completion unlocking only Door 01. This authorizes that limited introduction/progression work despite the earlier Phase 03 stop. Other educational rooms/missions remain out of scope. Keep automatic all-room preview off during the Welcome experience. Stop for visual/functional approval before modifying Room 02.
 
 Welcome desktop gate: 37 Play checks, 16 static checks, 23 circulation checks and 79 Phase 01 regressions pass. Supplied assets/metadata and Rooms 02-07 are preserved. See Documentation/Welcome/Welcome-Report.md and Manual-Validation.md. The 37.64s supplied voice has 22 timed subtitle cues; optional SFX fields remain empty. Human visual/audio approval is pending; physical Quest remains unavailable. Leave Main saved outside Play Mode and wait before modifying Room 02.
+
+Room 02 Data Import is explicitly authorized. Modify only Room 02 and its progression to Room 03; preserve Welcome and other room interiors. Use the supplied custom table, import box, sheet holder/image and existing furniture packs. The user's official Student Pass/Fail dataset (student_results.xlsx, 10 ordered rows, 2 features, 1 target, 6 pass/4 fail) supersedes the earlier breast-cancer dataset plan for the adventure. Simulate read_excel inside Unity, with reusable structured data and one educational import action. No Python runtime/backend, package upgrades or headset deployment. Keep all original assets and exact dataset values; stop after Room 02 validation.
+
+Room 02 desktop gate: 27 interaction/recovery/data/progression tests, 37 Welcome regressions, 23 circulation checks and 12 static checks pass. See Documentation/Room02/Report.md. Original dataset values remain fixed; AdventureDatasetState publishes the read-only rows to later rooms. Optional insertion/success sounds are unassigned. Human headset/readability/reach review is deferred. Stop after Room 02; do not implement Cleaning or later missions without approval.
 
