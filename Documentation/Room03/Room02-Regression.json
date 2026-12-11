@@ -1,0 +1,170 @@
+{
+    "mode": "Room 02 synthetic simulator input, pose fixtures and actual XRI socket/physics. Not physical Quest testing.",
+    "results": [
+        {
+            "check": "Recovery follows moved rotated resized holder",
+            "passed": true,
+            "evidence": "Holder-relative home and scale"
+        },
+        {
+            "check": "Slot and solid frame follow box edits",
+            "passed": true,
+            "evidence": "Machine-local opening and collision frame"
+        },
+        {
+            "check": "Exact official rows available",
+            "passed": true,
+            "evidence": "Canonical Read validates all 30 values and order"
+        },
+        {
+            "check": "Six pass and four fail",
+            "passed": true,
+            "evidence": "Row index excluded from three data columns"
+        },
+        {
+            "check": "No premature import",
+            "passed": true,
+            "evidence": "Welcome initially incomplete"
+        },
+        {
+            "check": "DataFrame initially hidden",
+            "passed": true,
+            "evidence": "One main import action"
+        },
+        {
+            "check": "Welcome progression retained",
+            "passed": true,
+            "evidence": "Data Import accessible, Cleaning locked"
+        },
+        {
+            "check": "Keyboard walking works",
+            "passed": true,
+            "evidence": "(6.60, 0.03, 0.60)"
+        },
+        {
+            "check": "Walking does not move tracked camera locally",
+            "passed": true,
+            "evidence": "Body-only collision movement"
+        },
+        {
+            "check": "Snap turning retained",
+            "passed": true,
+            "evidence": "30 degree snap"
+        },
+        {
+            "check": "Sheet grabs independently using simulator grip",
+            "passed": true,
+            "evidence": "Direct selection=True"
+        },
+        {
+            "check": "Holder remains stationary",
+            "passed": true,
+            "evidence": "No movable holder body"
+        },
+        {
+            "check": "Held sheet cannot be consumed",
+            "passed": true,
+            "evidence": "Release is required before import"
+        },
+        {
+            "check": "Sheet ray grabbing works",
+            "passed": true,
+            "evidence": "Ray selected=True"
+        },
+        {
+            "check": "Lost sheet automatically recovers",
+            "passed": true,
+            "evidence": "Recoveries=2 distance=0"
+        },
+        {
+            "check": "Recovery preserves authored pose and readable size",
+            "passed": true,
+            "evidence": "Original user pose, rotation and enlarged scale restored"
+        },
+        {
+            "check": "Wrong object cannot hover or import",
+            "passed": true,
+            "evidence": "Independent fixture: no dependency on another room's retired NaN prop"
+        },
+        {
+            "check": "Cleaning teleport locked before import",
+            "passed": true,
+            "evidence": "Locked boundary not bypassed"
+        },
+        {
+            "check": "Correct sheet starts import without button",
+            "passed": true,
+            "evidence": "visible=True can=False paper=(7.20, 1.67, 1.80) mouth=(7.20, 1.49, 1.80) closest=(7.20, 1.49, 1.80) hovered=0 held=False"
+        },
+        {
+            "check": "Enlarged released edge accepted above opening",
+            "passed": true,
+            "evidence": "Full-size sheet released bottom-edge first with 25 degree yaw, rather than root centered inside box"
+        },
+        {
+            "check": "Paper fits slot and finishes entirely inside",
+            "passed": true,
+            "evidence": "Temporary feed scale, upper edge below mouth before deactivation"
+        },
+        {
+            "check": "Import publishes actual adventure data",
+            "passed": true,
+            "evidence": "Reusable state, not UI-only"
+        },
+        {
+            "check": "Import happens exactly once",
+            "passed": true,
+            "evidence": "Duplicate import rejected"
+        },
+        {
+            "check": "Successful import shows DataFrame",
+            "passed": true,
+            "evidence": "Green feedback, table, summary"
+        },
+        {
+            "check": "Python instruction exact",
+            "passed": true,
+            "evidence": "df = pd.read_excel(\"student_results.xlsx\")"
+        },
+        {
+            "check": "DataFrame displays all exact rows",
+            "passed": true,
+            "evidence": "40 displayed cells, including non-feature index"
+        },
+        {
+            "check": "Only next door unlocks",
+            "passed": true,
+            "evidence": "Rooms 04-07 remain locked"
+        },
+        {
+            "check": "Sheet consumed after insertion",
+            "passed": true,
+            "evidence": "No repeated physical import"
+        },
+        {
+            "check": "No extra confirmation task",
+            "passed": true,
+            "evidence": "Import is the only educational action"
+        },
+        {
+            "check": "DataFrame text fits",
+            "passed": true,
+            "evidence": "All text elements checked"
+        },
+        {
+            "check": "Optional T and trigger teleport retained",
+            "passed": true,
+            "evidence": "Own-room safe landing"
+        },
+        {
+            "check": "Walk through newly opened Cleaning doorway",
+            "passed": true,
+            "evidence": "(10.31, 0.03, 0.00)"
+        },
+        {
+            "check": "Custom table blocks movement",
+            "passed": true,
+            "evidence": "(6.60, 0.03, 0.83)"
+        }
+    ]
+}

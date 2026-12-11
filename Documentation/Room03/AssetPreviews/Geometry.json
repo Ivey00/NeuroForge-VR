@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Room03MissingVisual",
+    "size": "(0.6400, 0.5047, 0.3420)",
+    "pivot": "(0.0000, 0.2523, 0.0000)",
+    "triangles": 32366
+  },
+  {
+    "name": "Room03FormatVisual",
+    "size": "(0.6400, 0.4381, 0.3925)",
+    "pivot": "(0.0000, 0.2191, 0.0000)",
+    "triangles": 39346
+  },
+  {
+    "name": "Room03RecyclerVisual",
+    "size": "(0.6400, 0.3017, 0.4958)",
+    "pivot": "(0.0000, 0.1509, 0.0000)",
+    "triangles": 41564
+  },
+  {
+    "name": "Room03MeanVisual",
+    "size": "(0.2200, 0.1031, 0.2101)",
+    "pivot": "(0.0000, 0.0516, 0.0000)",
+    "triangles": 50773
+  },
+  {
+    "name": "Room03CommaVisual",
+    "size": "(0.2200, 0.1694, 0.0890)",
+    "pivot": "(0.0000, 0.0847, 0.0000)",
+    "triangles": 43136
+  },
+  {
+    "name": "Room03TrayVisual",
+    "size": "(0.5200, 0.0318, 0.2021)",
+    "pivot": "(0.0000, 0.0159, 0.0000)",
+    "triangles": 28178
+  }
+]

@@ -1,0 +1,47 @@
+[
+    {
+        "suite":  "Logic-Validation",
+        "passed":  37,
+        "total":  37
+    },
+    {
+        "suite":  "Static-Validation",
+        "passed":  11,
+        "total":  11
+    },
+    {
+        "suite":  "Play-Mean",
+        "passed":  29,
+        "total":  29
+    },
+    {
+        "suite":  "Play-Median",
+        "passed":  30,
+        "total":  30
+    },
+    {
+        "suite":  "Play-Drop",
+        "passed":  24,
+        "total":  24
+    },
+    {
+        "suite":  "Furniture-Validation",
+        "passed":  6,
+        "total":  6
+    },
+    {
+        "suite":  "Circulation-Validation",
+        "passed":  23,
+        "total":  23
+    },
+    {
+        "suite":  "Room02-Regression",
+        "passed":  33,
+        "total":  33
+    },
+    {
+        "suite":  "Welcome-Regression",
+        "passed":  37,
+        "total":  37
+    }
+]

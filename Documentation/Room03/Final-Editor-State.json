@@ -1,0 +1,26 @@
+{
+  "playing": false,
+  "scene": "Assets/_NeuroForge/Scenes/NeuroForge_Main.unity",
+  "dirty": false,
+  "missingScripts": 0,
+  "machineSockets": 6,
+  "controlsBound": true,
+  "nativeInputs": [
+    {
+      "name": "Keyboard",
+      "enabled": true
+    },
+    {
+      "name": "Mouse",
+      "enabled": true
+    }
+  ],
+  "validationDevices": [],
+  "console": {
+    "success": true,
+    "message": "Retrieved 1 log entries.",
+    "data": [
+      "Call to StopSubsystems without an initialized manager.Please make sure wait for initialization to complete before calling this API."
+    ]
+  }
+}

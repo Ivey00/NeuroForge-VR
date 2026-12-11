@@ -9,6 +9,13 @@ namespace NeuroForge.Laboratory
         public StudentDataset Dataset {get;private set;}
         public IReadOnlyList<StudentDataset.Row> Rows {get;private set;}
         public int ImportCount {get;private set;}
+        public IReadOnlyList<CleanedStudentRow> CleanedRows {get;private set;}
+        public bool CleaningComplete=>CleanedRows!=null;
+        public bool PublishCleaned(CleaningPractice practice)
+        {
+            if(!Imported || CleaningComplete || practice==null || !practice.Complete)return false;
+            CleanedRows=practice.Snapshot();return true;
+        }
         public UnityEvent onImported=new UnityEvent();
         public bool Import(StudentDataset dataset)
         {

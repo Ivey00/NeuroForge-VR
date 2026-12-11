@@ -1,0 +1,35 @@
+{
+    "mode": "Actual CharacterController.Move against Room 03 furniture in Edit Mode",
+    "results": [
+        {
+            "check": "Workstation 1 — Missing table stops movement",
+            "passed": true,
+            "evidence": "local z=-0.715"
+        },
+        {
+            "check": "Workstation 2 — Format table stops movement",
+            "passed": true,
+            "evidence": "local z=-0.715"
+        },
+        {
+            "check": "Workstation 3 — Duplicate table stops movement",
+            "passed": true,
+            "evidence": "local z=-0.7149999"
+        },
+        {
+            "check": "Workstation 4 — Outlier table stops movement",
+            "passed": true,
+            "evidence": "local z=-0.7149999"
+        },
+        {
+            "check": "Central DataFrame support stops movement",
+            "passed": true,
+            "evidence": "local z=0.655"
+        },
+        {
+            "check": "Bookshelf stops movement before wall",
+            "passed": true,
+            "evidence": "gap=0.3049994"
+        }
+    ]
+}

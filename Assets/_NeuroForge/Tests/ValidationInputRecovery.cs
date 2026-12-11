@@ -21,7 +21,7 @@ public static class ValidationInputRecovery
     public static bool IsValidationDevice(InputDevice device)
     {
         return device.name=="Phase02Keyboard" || device.name=="Phase02Mouse"
-            || device.name.StartsWith("Phase01Validation") || device.name.StartsWith("WelcomeValidation") || device.name.StartsWith("Room02Validation") || device.layout=="NeuroForgeAzertyTestKeyboard";
+            || device.name.StartsWith("Phase01Validation") || device.name.StartsWith("WelcomeValidation") || device.name.StartsWith("Room02Validation") || device.name.StartsWith("Room03Validation") || device.layout=="NeuroForgeAzertyTestKeyboard";
     }
     static void RecoverOrphans(){Recover(false);}
     static void Recover(bool reloading)

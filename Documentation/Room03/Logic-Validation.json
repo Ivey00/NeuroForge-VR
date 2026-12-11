@@ -1,0 +1,190 @@
+{
+    "mode": "Pure C# cleaning calculations and state guards; no headset claims",
+    "results": [
+        {
+            "check": "Mean exact simulated problems",
+            "passed": true,
+            "evidence": "Stable IDs; exact 12 ordered practice rows"
+        },
+        {
+            "check": "Mean wrong and future operations rejected",
+            "passed": true,
+            "evidence": "Current stage only; no mutation on wrong object"
+        },
+        {
+            "check": "Mean dynamic replacement",
+            "passed": true,
+            "evidence": "Exact supplied values total 41; mean 41/11 or median 3; full precision"
+        },
+        {
+            "check": "Mean return gate",
+            "passed": true,
+            "evidence": "Correct record and column required"
+        },
+        {
+            "check": "Mean repeat repair blocked",
+            "passed": true,
+            "evidence": "Exactly once"
+        },
+        {
+            "check": "Mean culture-independent conversion",
+            "passed": true,
+            "evidence": "French host culture does not change parsing"
+        },
+        {
+            "check": "Mean converted cube return gate",
+            "passed": true,
+            "evidence": "Output correction must return to original cell"
+        },
+        {
+            "check": "Mean keep either duplicate",
+            "passed": true,
+            "evidence": "Index is excluded; exactly one of (2,6,0) remains"
+        },
+        {
+            "check": "Mean non-outlier rejected",
+            "passed": true,
+            "evidence": "No valid row deletion"
+        },
+        {
+            "check": "Mean invalid hours removed",
+            "passed": true,
+            "evidence": "0–24 hours/day, numeric, nonnegative absences, binary target, no missing/duplicates"
+        },
+        {
+            "check": "Mean actual cleaned results",
+            "passed": true,
+            "evidence": "User strategy retained; not forced back to official reference"
+        },
+        {
+            "check": "Mean completed operations blocked",
+            "passed": true,
+            "evidence": "No repeated execution"
+        },
+        {
+            "check": "Median exact simulated problems",
+            "passed": true,
+            "evidence": "Stable IDs; exact 12 ordered practice rows"
+        },
+        {
+            "check": "Median wrong and future operations rejected",
+            "passed": true,
+            "evidence": "Current stage only; no mutation on wrong object"
+        },
+        {
+            "check": "Median dynamic replacement",
+            "passed": true,
+            "evidence": "Exact supplied values total 41; mean 41/11 or median 3; full precision"
+        },
+        {
+            "check": "Median return gate",
+            "passed": true,
+            "evidence": "Correct record and column required"
+        },
+        {
+            "check": "Median repeat repair blocked",
+            "passed": true,
+            "evidence": "Exactly once"
+        },
+        {
+            "check": "Median culture-independent conversion",
+            "passed": true,
+            "evidence": "French host culture does not change parsing"
+        },
+        {
+            "check": "Median converted cube return gate",
+            "passed": true,
+            "evidence": "Output correction must return to original cell"
+        },
+        {
+            "check": "Median keep either duplicate",
+            "passed": true,
+            "evidence": "Index is excluded; exactly one of (2,6,0) remains"
+        },
+        {
+            "check": "Median detects and removes new duplicate",
+            "passed": true,
+            "evidence": "Imputed row 10 duplicates row 3; keep one of each pair"
+        },
+        {
+            "check": "Median non-outlier rejected",
+            "passed": true,
+            "evidence": "No valid row deletion"
+        },
+        {
+            "check": "Median invalid hours removed",
+            "passed": true,
+            "evidence": "0–24 hours/day, numeric, nonnegative absences, binary target, no missing/duplicates"
+        },
+        {
+            "check": "Median actual cleaned results",
+            "passed": true,
+            "evidence": "User strategy retained; not forced back to official reference"
+        },
+        {
+            "check": "Median completed operations blocked",
+            "passed": true,
+            "evidence": "No repeated execution"
+        },
+        {
+            "check": "Drop exact simulated problems",
+            "passed": true,
+            "evidence": "Stable IDs; exact 12 ordered practice rows"
+        },
+        {
+            "check": "Drop wrong and future operations rejected",
+            "passed": true,
+            "evidence": "Current stage only; no mutation on wrong object"
+        },
+        {
+            "check": "Drop drop incomplete row",
+            "passed": true,
+            "evidence": "Other records retain their IDs"
+        },
+        {
+            "check": "Drop culture-independent conversion",
+            "passed": true,
+            "evidence": "French host culture does not change parsing"
+        },
+        {
+            "check": "Drop converted cube return gate",
+            "passed": true,
+            "evidence": "Output correction must return to original cell"
+        },
+        {
+            "check": "Drop keep either duplicate",
+            "passed": true,
+            "evidence": "Index is excluded; exactly one of (2,6,0) remains"
+        },
+        {
+            "check": "Drop non-outlier rejected",
+            "passed": true,
+            "evidence": "No valid row deletion"
+        },
+        {
+            "check": "Drop invalid hours removed",
+            "passed": true,
+            "evidence": "0–24 hours/day, numeric, nonnegative absences, binary target, no missing/duplicates"
+        },
+        {
+            "check": "Drop actual cleaned results",
+            "passed": true,
+            "evidence": "User strategy retained; not forced back to official reference"
+        },
+        {
+            "check": "Drop completed operations blocked",
+            "passed": true,
+            "evidence": "No repeated execution"
+        },
+        {
+            "check": "Incomplete snapshots rejected",
+            "passed": true,
+            "evidence": "Cannot publish invalid data"
+        },
+        {
+            "check": "Official reference unchanged",
+            "passed": true,
+            "evidence": "Canonical Read checks every exact original value"
+        }
+    ]
+}

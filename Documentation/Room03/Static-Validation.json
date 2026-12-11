@@ -1,0 +1,60 @@
+{
+    "mode": "Saved Room 03 references and UI",
+    "results": [
+        {
+            "check": "Four independent stations",
+            "passed": true,
+            "evidence": "Separate tables and badges"
+        },
+        {
+            "check": "Required references",
+            "passed": true,
+            "evidence": "Serialized scene refs"
+        },
+        {
+            "check": "Four instruction code and feedback panels",
+            "passed": true,
+            "evidence": "Per-station state and example"
+        },
+        {
+            "check": "All text has rounded background",
+            "passed": true,
+            "evidence": "No unstyled floating text"
+        },
+        {
+            "check": "Bold readable typography",
+            "passed": true,
+            "evidence": "Dynamic value labels use same panel system"
+        },
+        {
+            "check": "Six configured machine sockets",
+            "passed": true,
+            "evidence": "Two missing-value paths, format input/output, duplicate, outlier"
+        },
+        {
+            "check": "Recycler prefab reused",
+            "passed": true,
+            "evidence": "Same functional prefab, three guarded operations"
+        },
+        {
+            "check": "Original 10-row dataset still valid",
+            "passed": true,
+            "evidence": "Practice separate from imported data"
+        },
+        {
+            "check": "No new audio logic",
+            "passed": true,
+            "evidence": "NOVA preserved"
+        },
+        {
+            "check": "No missing scripts",
+            "passed": true,
+            "evidence": "Includes inactive original station"
+        },
+        {
+            "check": "URP materials",
+            "passed": true,
+            "evidence": "No incompatible shaders"
+        }
+    ]
+}
