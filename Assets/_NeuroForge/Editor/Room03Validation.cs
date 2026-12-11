@@ -47,7 +47,7 @@ public static class Room03Validation
         Action<string,bool,string> check=(name,pass,details)=>report.results.Add(new Phase01Validation.Result{check=name,passed=pass,evidence=details});
         check("Four independent stations",e.transform.Cast<Transform>().Count(t=>t.name.StartsWith("Workstation"))==4,"Separate tables and badges");
         check("Required references",e.state && e.edaDoor && e.safety && e.room && e.head && e.frame && e.formatOutput && e.rowTray && e.rounded,"Serialized scene refs");
-        check("Four instruction code and feedback panels",e.instructions.Length==4 && e.codes.Length==4 && e.checks.Length==4 && e.stationLights.Length==4 && e.instructions.All(t=>t) && e.codes.All(t=>t),"Per-station state and example");
+        check("Four instruction code and feedback panels",e.instructions.Length==4 && e.codes.Length==4 && e.checks.Length==4 && e.instructions.All(t=>t) && e.codes.All(t=>t) && e.checks.All(t=>t),"Required feedback assigned; decorative bulbs are optional");
         check("All text has rounded background",e.GetComponentsInChildren<TMP_Text>(true).All(t=>t.transform.parent.GetComponent<UnityEngine.UI.Image>()?.sprite==e.rounded),"No unstyled floating text");
         check("Bold readable typography",e.GetComponentsInChildren<TMP_Text>(true).All(t=>(t.fontStyle & FontStyles.Bold)!=0 && t.fontSize>=26),"Dynamic value labels use same panel system");
         var sockets=e.GetComponentsInChildren<CleaningSocket>(true);check("Six configured machine sockets",sockets.Length==6 && sockets.All(s=>s.experience==e && s.attachTransform && s.snapPoint && s.GetComponent<SphereCollider>().isTrigger),"Two missing-value paths, format input/output, duplicate, outlier");

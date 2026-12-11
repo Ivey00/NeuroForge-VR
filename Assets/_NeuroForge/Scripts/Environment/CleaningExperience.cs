@@ -18,9 +18,13 @@ namespace NeuroForge.Laboratory
         public GameObject rowTray;
         public Sprite rounded;
         public Material cubeMaterial,activeMaterial,quietMaterial;
+        public CleaningRowSettings rowInteraction=new CleaningRowSettings();
         public TMP_Text[] instructions,codes,checks;
         public Renderer[] stationLights;
         public TMP_Text progress,summary;
+        public bool illustratedInstructions;
+        public RawImage[] explanationImages;
+        public Image[] completedIcons;
         public CleaningPractice Practice {get;private set;}
         public const float RowTop=1.85f,RowStep=.12f;
         public bool Ready=>state && state.Imported && Practice!=null;
@@ -39,7 +43,7 @@ namespace NeuroForge.Laboratory
         {
             go.layer=10;var body=go.AddComponent<Rigidbody>();body.mass=column<0?.18f:.035f;body.drag=2;body.angularDrag=5;body.isKinematic=true;body.collisionDetectionMode=CollisionDetectionMode.ContinuousSpeculative;
             var grab=go.AddComponent<XRGrabInteractable>();grab.colliders.Clear();grab.colliders.Add(shape);grab.useDynamicAttach=true;grab.throwOnDetach=false;grab.trackScale=false;grab.movementType=XRBaseInteractable.MovementType.VelocityTracking;grab.interactionLayers=1|(1<<5);
-            go.AddComponent<ObstructionFilter>().safety=safety;
+            if(column>=0)go.AddComponent<ObstructionFilter>().safety=safety;
             var piece=go.AddComponent<CleaningPiece>();piece.experience=this;piece.recordId=id;piece.column=column;piece.home=home;piece.row=row;Pieces.Add(piece);return piece;
         }
         public static CleaningSocket MakeSocket(Transform parent,string name,Vector3 local,CleaningExperience e,CleaningOperation operation,float radius=.17f)
@@ -55,10 +59,12 @@ namespace NeuroForge.Laboratory
             {
                 int id=Practice.Records[n].Id;var home=Empty(frame,"Record home "+id,new Vector3(0,RowTop-n*RowStep,0));rowHomes.Add(id,home);
                 var go=Empty(frame,"Record "+id,home.localPosition).gameObject;var visual=Instantiate(rowTray,go.transform);visual.name="Original row tray visual";visual.transform.localScale=Vector3.Scale(visual.transform.localScale,new Vector3(2.15f,1,1.25f));
-                var shape=go.AddComponent<BoxCollider>();shape.center=new Vector3(-.57f,.035f,0);shape.size=new Vector3(.13f,.10f,.24f);
+                var shape=go.AddComponent<BoxCollider>();shape.center=new Vector3(-.67f,.035f,0);shape.size=new Vector3(.20f,.12f,.24f);
                 var row=MakePiece(go,id,-1,home,null,shape);
+                var attach=Empty(go.transform,"GrabAttachPoint",new Vector3(0,.04f,0));row.Grab.attachTransform=attach;row.Grab.useDynamicAttach=false;row.Grab.trackScale=true;row.Grab.addDefaultGrabTransformers=false;row.Grab.movementType=XRBaseInteractable.MovementType.Kinematic;row.Grab.attachEaseInTime=0;
+                row.rowCarry=go.AddComponent<CleaningRowCarry>();row.rowCarry.Configure();row.Grab.AddSingleGrabTransformer(row.rowCarry);
                 row.label=CleaningUI.Panel(go.transform,"Non-editable row index",id.ToString(),new Vector3(-.45f,.06f,-.15f),new Vector2(.22f,.10f),rounded,Cream,.045f);
-                CleaningUI.Panel(go.transform,"Grab row handle","ROW",new Vector3(-.57f,.03f,-.14f),new Vector2(.12f,.07f),rounded,Coral,.022f);
+                CleaningUI.Panel(go.transform,"Grab row handle","ROW",new Vector3(-.67f,.03f,-.14f),new Vector2(.20f,.10f),rounded,Coral,.028f);
                 for(int c=0;c<3;c++)
                 {
                     var cell=Empty(go.transform,"Cell home "+c,new Vector3(x[c+1],.065f,-.015f));var cube=GameObject.CreatePrimitive(PrimitiveType.Cube);cube.name="Record "+id+" column "+c;cube.transform.SetParent(frame,false);cube.transform.SetPositionAndRotation(cell.position,cell.rotation);cube.transform.localScale=new Vector3(.235f,.091f,.14f);cube.GetComponent<Renderer>().sharedMaterial=cubeMaterial;
@@ -79,6 +85,12 @@ namespace NeuroForge.Laboratory
             return true;
         }
         public void Enqueue(CleaningSocket socket,CleaningPiece piece){pending.Enqueue(new KeyValuePair<CleaningSocket,CleaningPiece>(socket,piece));}
+        public bool TryRecycleReleasedRow(CleaningPiece row)
+        {
+            if(!Ready || Busy || !row || row.Consumed || row.Held || row.column>=0)return false;
+            var socket=GetComponentsInChildren<CleaningSocket>().Where(s=>s.name=="RowInsertionZone" && s.Accept(row)).OrderBy(s=>(s.snapPoint.position-row.transform.position).sqrMagnitude).FirstOrDefault();
+            if(!socket)return false;StartCoroutine(Recycle(row,socket));return true;
+        }
         void LateUpdate()
         {
             while(pending.Count>0)
@@ -106,11 +118,13 @@ namespace NeuroForge.Laboratory
         }
         IEnumerator Recycle(CleaningPiece row,CleaningSocket socket)
         {
+            if(row.rowCarry)row.rowCarry.BeginConsume();
             Busy=true;var family=Pieces.Where(p=>p.recordId==row.recordId).ToArray();foreach(var p in family){p.Consumed=true;p.Grab.enabled=false;p.GetComponent<Rigidbody>().isKinematic=true;foreach(var c in p.GetComponentsInChildren<Collider>())c.enabled=false;}
             var start=row.transform.position;var startRotation=row.transform.rotation;var scale=row.transform.localScale;
             // Values stay visible on their tray while the whole record fits into the bin.
             foreach(var p in family.Where(p=>p.column>=0))p.transform.SetParent(row.transform,true);
-            for(float t=0;t<.65f;t+=Time.deltaTime){float f=Mathf.SmoothStep(0,1,t/.65f);row.transform.position=Vector3.Lerp(start,socket.snapPoint.position-socket.transform.up*.14f,f);row.transform.rotation=Quaternion.Slerp(startRotation,socket.snapPoint.rotation,f);row.transform.localScale=Vector3.Lerp(scale,scale*.30f,f);yield return null;}
+            float duration=rowInteraction.recycleDuration;
+            for(float t=0;t<duration;t+=Time.deltaTime){float f=Mathf.SmoothStep(0,1,t/duration);row.transform.position=Vector3.Lerp(start,socket.snapPoint.position-socket.transform.up*.14f,f);row.transform.rotation=Quaternion.Slerp(startRotation,socket.snapPoint.rotation,f);row.transform.localScale=Vector3.Lerp(scale,scale*.30f,f);yield return null;}
             bool deleted=Practice.Drop(socket.operation,row.recordId);if(!deleted)throw new InvalidOperationException("Validated row recycle lost its operation guard");
             row.gameObject.SetActive(false);rowHomes[row.recordId].gameObject.SetActive(false);
             for(int n=0;n<Practice.Records.Count;n++)rowHomes[Practice.Records[n].Id].localPosition=new Vector3(0,RowTop-n*RowStep,0);
@@ -121,12 +135,26 @@ namespace NeuroForge.Laboratory
             if(Practice==null || instructions==null || instructions.Length!=4)return;
             int stage=Ready?Practice.Stage:-1;shownStage=stage;
             progress.text=stage<0?"Complete DATA IMPORT first.":stage==4?"CLEANING COMPLETE — EDA is ready!":"STEP "+(stage+1)+" / 4 — follow the yellow station";
-            for(int i=0;i<4;i++){checks[i].text=stage>i?"<color=#216D65>✓ DONE</color>":stage==i?"YOUR TURN":"NEXT";stationLights[i].sharedMaterial=stage==i?activeMaterial:quietMaterial;}
+            for(int i=0;i<4;i++)
+            {
+                checks[i].text=stage>i?"<color=#216D65>DONE</color>":stage==i?"YOUR TURN":"NEXT";
+                if(completedIcons!=null && i<completedIcons.Length && completedIcons[i])completedIcons[i].enabled=stage>i;
+                // Decorative bulbs may be removed during authored layout edits.
+                if(stationLights!=null && i<stationLights.Length && stationLights[i])stationLights[i].sharedMaterial=stage==i?activeMaterial:quietMaterial;
+                var background=checks[i].transform.parent.GetComponent<Image>();if(background)background.color=stage==i?new Color(1,.84f,.35f):stage>i?Mint:Cream;
+            }
             foreach(var control in GetComponentsInChildren<CleaningControl>(true)){var button=control.GetComponent<Button>();if(button)button.interactable=CanOperate(control.action);}
             instructions[0].text=stage>0?"Missing values fixed!":Practice.PendingRecord>=0?"Return the corrected cube to its original cell.":stationCube && stationCube.Docked?"Press MEAN or MEDIAN.":"Grab the None cube. Place it in the repair slot.\nOr recycle its whole incomplete row.";
             instructions[1].text=stage>1?"Numbers ready!":Practice.Stage==1 && Practice.PendingRecord>=0?"Collect the corrected cube from OUTPUT.\nReturn it to its original cell.":Practice.Stage==1 && stationCube && stationCube.Docked?"Press COMMA → DOT.":Practice.Stage==1 && Pieces.Any(p=>p.recordId==5 && p.column==0 && p.Held)?"Place the cube in the INPUT slot.":"Grab the \"8,0\" cube.\nPlace it in the INPUT slot.";
             instructions[2].text=stage>2?"One copy of each record kept!":"Find matching records. Recycle ONE row\nfrom EACH matching pair using ROW.\n"+Practice.DuplicateExtras+" extra record(s) left.";
             instructions[3].text=stage>3?"Invalid hours removed!":"60 hours in one day is impossible!\nRecycle that whole row.\nAn unusual value is not always an error.";
+            if(illustratedInstructions)
+            {
+                instructions[0].text=stage>0?"DONE — missing values fixed!":Practice.PendingRecord>=0?"Return the corrected cube to its cell.":stationCube && stationCube.Docked?"Choose MEAN or MEDIAN.":"Bring None to REPAIR — or recycle its ROW.";
+                instructions[1].text=stage>1?"DONE — numeric format fixed!":Practice.Stage==1 && Practice.PendingRecord>=0?"Collect OUTPUT and return it to its cell.":Practice.Stage==1 && stationCube && stationCube.Docked?"Press COMMA → DOT.":"Bring \"8,0\" to INPUT.";
+                instructions[2].text=stage>2?"DONE — one copy of each record kept!":Practice.DuplicateExtras+" extra record(s) — recycle a matching ROW.";
+                instructions[3].text=stage>3?"DONE — impossible hours removed!":"Recycle the ROW with 60 hours in one day.";
+            }
             foreach(var p in Pieces.Where(p=>p.column>=0 && p.gameObject.activeInHierarchy))
             {
                 bool relevant=stage==0?Practice.Find(p.recordId)?.Value(p.column)==null:stage==1?Practice.Find(p.recordId)?.Value(p.column) is string:stage==2?Practice.IsDuplicate(p.recordId):stage==3?p.recordId==11:false;

@@ -1,0 +1,94 @@
+﻿AGENTS.md
+Assets/_NeuroForge/Editor/Room03UsabilityFix.cs
+Assets/_NeuroForge/Editor/Room03UsabilityFix.cs.meta
+Assets/_NeuroForge/Editor/Room03Validation.cs
+Assets/_NeuroForge/Materials/Laboratory/Room03CorrectMedianVisual_0.mat
+Assets/_NeuroForge/Materials/Laboratory/Room03CorrectMedianVisual_0.mat.meta
+Assets/_NeuroForge/Materials/Laboratory/Room03CorrectMedianVisual_0_Base.png
+Assets/_NeuroForge/Materials/Laboratory/Room03CorrectMedianVisual_0_Base.png.meta
+Assets/_NeuroForge/Materials/Room03/Illustrations.meta
+Assets/_NeuroForge/Materials/Room03/Illustrations/Duplicates.png
+Assets/_NeuroForge/Materials/Room03/Illustrations/Duplicates.png.meta
+Assets/_NeuroForge/Materials/Room03/Illustrations/Format.png
+Assets/_NeuroForge/Materials/Room03/Illustrations/Format.png.meta
+Assets/_NeuroForge/Materials/Room03/Illustrations/Impossible.png
+Assets/_NeuroForge/Materials/Room03/Illustrations/Impossible.png.meta
+Assets/_NeuroForge/Materials/Room03/Illustrations/Incomplete.png
+Assets/_NeuroForge/Materials/Room03/Illustrations/Incomplete.png.meta
+Assets/_NeuroForge/Materials/Room03/Illustrations/Missing.png
+Assets/_NeuroForge/Materials/Room03/Illustrations/Missing.png.meta
+Assets/_NeuroForge/Models/median_button_2.zip
+Assets/_NeuroForge/Models/median_button_2.zip.meta
+Assets/_NeuroForge/Models/Room03Sources/median_button_2.meta
+Assets/_NeuroForge/Models/Room03Sources/median_button_2/Meshy_AI_Median_Button_20261211_texture_fbx.meta
+Assets/_NeuroForge/Models/Room03Sources/median_button_2/Meshy_AI_Median_Button_20261211_texture_fbx/Meshy_AI_Median_Button_20261211_texture.fbx
+Assets/_NeuroForge/Models/Room03Sources/median_button_2/Meshy_AI_Median_Button_20261211_texture_fbx/Meshy_AI_Median_Button_20261211_texture.fbx.meta
+Assets/_NeuroForge/Models/Room03Sources/median_button_2/Meshy_AI_Median_Button_20261211_texture_fbx/Meshy_AI_Median_Button_20261211_texture.png
+Assets/_NeuroForge/Models/Room03Sources/median_button_2/Meshy_AI_Median_Button_20261211_texture_fbx/Meshy_AI_Median_Button_20261211_texture.png.meta
+Assets/_NeuroForge/Models/Room03Sources/median_button_2/Meshy_AI_Median_Button_20261211_texture_fbx/Meshy_AI_Median_Button_20261211_texture_metallic.png
+Assets/_NeuroForge/Models/Room03Sources/median_button_2/Meshy_AI_Median_Button_20261211_texture_fbx/Meshy_AI_Median_Button_20261211_texture_metallic.png.meta
+Assets/_NeuroForge/Models/Room03Sources/median_button_2/Meshy_AI_Median_Button_20261211_texture_fbx/Meshy_AI_Median_Button_20261211_texture_normal.png
+Assets/_NeuroForge/Models/Room03Sources/median_button_2/Meshy_AI_Median_Button_20261211_texture_fbx/Meshy_AI_Median_Button_20261211_texture_normal.png.meta
+Assets/_NeuroForge/Models/Room03Sources/median_button_2/Meshy_AI_Median_Button_20261211_texture_fbx/Meshy_AI_Median_Button_20261211_texture_roughness.png
+Assets/_NeuroForge/Models/Room03Sources/median_button_2/Meshy_AI_Median_Button_20261211_texture_fbx/Meshy_AI_Median_Button_20261211_texture_roughness.png.meta
+Assets/_NeuroForge/Prefabs/Laboratory/Room03CorrectMedianVisual.prefab
+Assets/_NeuroForge/Prefabs/Laboratory/Room03CorrectMedianVisual.prefab.meta
+Assets/_NeuroForge/Prefabs/Laboratory/Room03CorrectMedianVisual_Far_0.asset
+Assets/_NeuroForge/Prefabs/Laboratory/Room03CorrectMedianVisual_Far_0.asset.meta
+Assets/_NeuroForge/Prefabs/Laboratory/Room03CorrectMedianVisual_Near_0.asset
+Assets/_NeuroForge/Prefabs/Laboratory/Room03CorrectMedianVisual_Near_0.asset.meta
+Assets/_NeuroForge/Prefabs/Laboratory/Room03MedianButton.prefab
+Assets/_NeuroForge/Scenes/NeuroForge_Main.unity
+Assets/_NeuroForge/Scripts/Environment/CleaningExperience.cs
+Assets/_NeuroForge/Scripts/Environment/CleaningPiece.cs
+Assets/_NeuroForge/Scripts/Environment/CleaningRowCarry.cs
+Assets/_NeuroForge/Scripts/Environment/CleaningRowCarry.cs.meta
+Assets/_NeuroForge/Scripts/Environment/CleaningSocket.cs
+Assets/_NeuroForge/Tests/Room03PlayValidation.cs
+Assets/_NeuroForge/Tests/Room03RowCarryPlayValidation.cs
+Assets/_NeuroForge/Tests/Room03RowCarryPlayValidation.cs.meta
+Assets/_NeuroForge/UI/Filtrer les valeurs aberrantes.png
+Assets/_NeuroForge/UI/Filtrer les valeurs aberrantes.png.meta
+Assets/_NeuroForge/UI/format_converter.png
+Assets/_NeuroForge/UI/Gérer les données manquantes — Étape 4.png
+Assets/_NeuroForge/UI/Gérer les données manquantes — Étape 4.png.meta
+Assets/_NeuroForge/UI/ground.jpg
+Assets/_NeuroForge/UI/ground.jpg.meta
+Assets/_NeuroForge/UI/handle_outliers.png
+Assets/_NeuroForge/UI/missing_values.png
+Assets/_NeuroForge/UI/Nettoyage des données _ doublons supprimés.png
+Assets/_NeuroForge/UI/Nettoyage des données _ doublons supprimés.png.meta
+Assets/_NeuroForge/UI/Nettoyage des données _ structure corrigée.png
+Assets/_NeuroForge/UI/Nettoyage des données _ structure corrigée.png.meta
+Assets/_NeuroForge/UI/remove_duplicates.png
+Assets/_NeuroForge/UI/Validation et standardisation des données.png
+Assets/_NeuroForge/UI/Validation et standardisation des données.png.meta
+Assets/_NeuroForge/UI/wallpaper.jpg
+Assets/_NeuroForge/UI/wallpaper.jpg.meta
+Documentation/Room03/Fixes/Circulation-Validation.json
+Documentation/Room03/Fixes/Control-Ids.json
+Documentation/Room03/Fixes/Control-Preservation.json
+Documentation/Room03/Fixes/Files.txt
+Documentation/Room03/Fixes/Final-Editor-State.json
+Documentation/Room03/Fixes/Final-Format.png
+Documentation/Room03/Fixes/Furniture-Validation.json
+Documentation/Room03/Fixes/Manual-Validation.md
+Documentation/Room03/Fixes/Protected-Ids.json
+Documentation/Room03/Fixes/Report.md
+Documentation/Room03/Fixes/Room02-Regression.json
+Documentation/Room03/Fixes/Row-Carry-Play.json
+Documentation/Room03/Fixes/Scope-Preservation.json
+Documentation/Room03/Fixes/Source-Preservation.json
+Documentation/Room03/Fixes/Static-Fixes.json
+Documentation/Room03/Fixes/Validation-Summary.json
+Documentation/Room03/Fixes/Welcome-Regression.json
+Documentation/Room03/Manual-Validation.md
+Documentation/Room03/Report.md
+Documentation/Room03/Screenshots/Cleaned-DataFrame.png
+Documentation/Room03/Screenshots/Format-Station.png
+Documentation/Room03/Screenshots/Missing-Station.png
+Documentation/Room03/Screenshots/North-Stations.png
+Documentation/Room03/Screenshots/Practice-DataFrame.png
+Documentation/Room03/Screenshots/South-Stations.png
+Documentation/Room03/Screenshots/Success.png
+Documentation/Room03/Static-Validation.json

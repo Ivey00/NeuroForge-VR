@@ -1,0 +1,290 @@
+{
+    "mode": "Synthetic simulator grip with real XRI raycasts and controller trajectories. No row teleport/forced selection for these checks. Not physical Quest validation.",
+    "results": [
+        {
+            "check": "Repeated incorrect drop 0 distant ray selection",
+            "passed": true,
+            "evidence": "selection distance=2.034232 held=True"
+        },
+        {
+            "check": "Repeated incorrect drop 0 near-hand reduced representation",
+            "passed": true,
+            "evidence": "holding distance=0.45 scale=(0.60, 0.60, 0.60)"
+        },
+        {
+            "check": "Repeated incorrect drop 0 values and detection colliders preserved",
+            "passed": true,
+            "evidence": "Whole record shrinks together; three labels remain synchronized"
+        },
+        {
+            "check": "Controller controls record 1",
+            "passed": true,
+            "evidence": "Only controller moved, not the row rigidbody"
+        },
+        {
+            "check": "Incorrect row is not highlighted 0",
+            "passed": true,
+            "evidence": "No silent deletion of valid record"
+        },
+        {
+            "check": "Incorrect drop restores exact home 0",
+            "passed": true,
+            "evidence": "Immediately selectable again, no record mutation"
+        },
+        {
+            "check": "Repeated incorrect drop 1 distant ray selection",
+            "passed": true,
+            "evidence": "selection distance=2.034232 held=True"
+        },
+        {
+            "check": "Repeated incorrect drop 1 near-hand reduced representation",
+            "passed": true,
+            "evidence": "holding distance=0.45 scale=(0.60, 0.60, 0.60)"
+        },
+        {
+            "check": "Repeated incorrect drop 1 values and detection colliders preserved",
+            "passed": true,
+            "evidence": "Whole record shrinks together; three labels remain synchronized"
+        },
+        {
+            "check": "Controller controls record 1",
+            "passed": true,
+            "evidence": "Only controller moved, not the row rigidbody"
+        },
+        {
+            "check": "Incorrect row is not highlighted 1",
+            "passed": true,
+            "evidence": "No silent deletion of valid record"
+        },
+        {
+            "check": "Incorrect drop restores exact home 1",
+            "passed": true,
+            "evidence": "Immediately selectable again, no record mutation"
+        },
+        {
+            "check": "Repeated incorrect drop 2 distant ray selection",
+            "passed": true,
+            "evidence": "selection distance=2.034232 held=True"
+        },
+        {
+            "check": "Repeated incorrect drop 2 near-hand reduced representation",
+            "passed": true,
+            "evidence": "holding distance=0.45 scale=(0.60, 0.60, 0.60)"
+        },
+        {
+            "check": "Repeated incorrect drop 2 values and detection colliders preserved",
+            "passed": true,
+            "evidence": "Whole record shrinks together; three labels remain synchronized"
+        },
+        {
+            "check": "Controller controls record 1",
+            "passed": true,
+            "evidence": "Only controller moved, not the row rigidbody"
+        },
+        {
+            "check": "Incorrect row is not highlighted 2",
+            "passed": true,
+            "evidence": "No silent deletion of valid record"
+        },
+        {
+            "check": "Incorrect drop restores exact home 2",
+            "passed": true,
+            "evidence": "Immediately selectable again, no record mutation"
+        },
+        {
+            "check": "Repeated outside drop 0 distant ray selection",
+            "passed": true,
+            "evidence": "selection distance=2.137779 held=True"
+        },
+        {
+            "check": "Repeated outside drop 0 near-hand reduced representation",
+            "passed": true,
+            "evidence": "holding distance=0.4499998 scale=(0.60, 0.60, 0.60)"
+        },
+        {
+            "check": "Repeated outside drop 0 values and detection colliders preserved",
+            "passed": true,
+            "evidence": "Whole record shrinks together; three labels remain synchronized"
+        },
+        {
+            "check": "Controller controls record 10",
+            "passed": true,
+            "evidence": "Only controller moved, not the row rigidbody"
+        },
+        {
+            "check": "Outside drop zone rejected 0",
+            "passed": true,
+            "evidence": "Release outside boundary must not be recycled while returning"
+        },
+        {
+            "check": "Outside release restores family state 0",
+            "passed": true,
+            "evidence": "Exact home scale, collider flags and independent cell ownership restored"
+        },
+        {
+            "check": "Repeated outside drop 1 distant ray selection",
+            "passed": true,
+            "evidence": "selection distance=2.137779 held=True"
+        },
+        {
+            "check": "Repeated outside drop 1 near-hand reduced representation",
+            "passed": true,
+            "evidence": "holding distance=0.4499998 scale=(0.60, 0.60, 0.60)"
+        },
+        {
+            "check": "Repeated outside drop 1 values and detection colliders preserved",
+            "passed": true,
+            "evidence": "Whole record shrinks together; three labels remain synchronized"
+        },
+        {
+            "check": "Controller controls record 10",
+            "passed": true,
+            "evidence": "Only controller moved, not the row rigidbody"
+        },
+        {
+            "check": "Outside drop zone rejected 1",
+            "passed": true,
+            "evidence": "Release outside boundary must not be recycled while returning"
+        },
+        {
+            "check": "Outside release restores family state 1",
+            "passed": true,
+            "evidence": "Exact home scale, collider flags and independent cell ownership restored"
+        },
+        {
+            "check": "Repeated outside drop 2 distant ray selection",
+            "passed": true,
+            "evidence": "selection distance=2.137779 held=True"
+        },
+        {
+            "check": "Repeated outside drop 2 near-hand reduced representation",
+            "passed": true,
+            "evidence": "holding distance=0.4499998 scale=(0.60, 0.60, 0.60)"
+        },
+        {
+            "check": "Repeated outside drop 2 values and detection colliders preserved",
+            "passed": true,
+            "evidence": "Whole record shrinks together; three labels remain synchronized"
+        },
+        {
+            "check": "Controller controls record 10",
+            "passed": true,
+            "evidence": "Only controller moved, not the row rigidbody"
+        },
+        {
+            "check": "Outside drop zone rejected 2",
+            "passed": true,
+            "evidence": "Release outside boundary must not be recycled while returning"
+        },
+        {
+            "check": "Outside release restores family state 2",
+            "passed": true,
+            "evidence": "Exact home scale, collider flags and independent cell ownership restored"
+        },
+        {
+            "check": "Incomplete record distant ray selection",
+            "passed": true,
+            "evidence": "selection distance=2.137779 held=True"
+        },
+        {
+            "check": "Incomplete record near-hand reduced representation",
+            "passed": true,
+            "evidence": "holding distance=0.4499998 scale=(0.60, 0.60, 0.60)"
+        },
+        {
+            "check": "Incomplete record values and detection colliders preserved",
+            "passed": true,
+            "evidence": "Whole record shrinks together; three labels remain synchronized"
+        },
+        {
+            "check": "Furniture does not cancel the held row",
+            "passed": true,
+            "evidence": "Controller trajectory through a table; all detection colliders remain enabled"
+        },
+        {
+            "check": "Controller controls record 10",
+            "passed": true,
+            "evidence": "Only controller moved, not the row rigidbody"
+        },
+        {
+            "check": "Compatible row highlights bin before release",
+            "passed": true,
+            "evidence": "Deliberately offset release, not precise center insertion"
+        },
+        {
+            "check": "Incomplete row recycled once",
+            "passed": true,
+            "evidence": "Actual ray release invokes shared validated recycler"
+        },
+        {
+            "check": "Duplicate record distant ray selection",
+            "passed": true,
+            "evidence": "selection distance=2.182224 held=True"
+        },
+        {
+            "check": "Duplicate record near-hand reduced representation",
+            "passed": true,
+            "evidence": "holding distance=0.4499999 scale=(0.60, 0.60, 0.60)"
+        },
+        {
+            "check": "Duplicate record values and detection colliders preserved",
+            "passed": true,
+            "evidence": "Whole record shrinks together; three labels remain synchronized"
+        },
+        {
+            "check": "Controller controls record 12",
+            "passed": true,
+            "evidence": "Only controller moved, not the row rigidbody"
+        },
+        {
+            "check": "Duplicate recycler highlights",
+            "passed": true,
+            "evidence": "Only current valid operation"
+        },
+        {
+            "check": "Duplicate recycled exactly once",
+            "passed": true,
+            "evidence": "One copy kept"
+        },
+        {
+            "check": "Impossible record distant ray selection",
+            "passed": true,
+            "evidence": "selection distance=2.137779 held=True"
+        },
+        {
+            "check": "Impossible record near-hand reduced representation",
+            "passed": true,
+            "evidence": "holding distance=0.4499998 scale=(0.60, 0.60, 0.60)"
+        },
+        {
+            "check": "Impossible record values and detection colliders preserved",
+            "passed": true,
+            "evidence": "Whole record shrinks together; three labels remain synchronized"
+        },
+        {
+            "check": "Controller controls record 11",
+            "passed": true,
+            "evidence": "Only controller moved, not the row rigidbody"
+        },
+        {
+            "check": "Impossible recycler highlights",
+            "passed": true,
+            "evidence": "Valid row in a generous zone"
+        },
+        {
+            "check": "Actual cleaned data reaches EDA",
+            "passed": true,
+            "evidence": "No changes to educational operations or imported data"
+        },
+        {
+            "check": "Ray range unchanged",
+            "passed": true,
+            "evidence": "Original distant selection range=5"
+        },
+        {
+            "check": "No duplicate processing after waiting",
+            "passed": true,
+            "evidence": "Completed records cannot be deleted again"
+        }
+    ]
+}

@@ -1,5 +1,7 @@
 # Data Cleaning — simple desktop test
 
+**Updated row interaction and illustrations:** use [the fixes retest guide](Fixes/Manual-Validation.md). Whole rows now come near the controller, shrink while held, and return automatically after unsuccessful drops.
+
 **Use Unity Editor and XR Device Simulator. Quest 2 testing is deferred.**
 
 1. Open **NeuroForge_Main**, press **Play**, click inside **Game**. Complete Welcome and import the Excel sheet in Room 02. Enter **03 DATA CLEANING** through the newly opened door.

@@ -1,0 +1,60 @@
+{
+    "mode": "Saved illustrations, model bindings and Inspector settings; headset readability remains manual",
+    "results": [
+        {
+            "check": "Five supplied explanations visible",
+            "passed": true,
+            "evidence": "Four activities and optional incomplete-row removal"
+        },
+        {
+            "check": "Original image proportions preserved",
+            "passed": true,
+            "evidence": "Actual PNG dimensions compared with displayed rects; no crop or UV changes"
+        },
+        {
+            "check": "Source artwork pixels unchanged",
+            "passed": true,
+            "evidence": "Display derivatives are byte-for-byte copies"
+        },
+        {
+            "check": "Readable import settings",
+            "passed": true,
+            "evidence": "NPOT preserved, 2048 limit, mipmaps and clamp; actual headset readability unperformed"
+        },
+        {
+            "check": "Large illustrations",
+            "passed": true,
+            "evidence": "Actual world-space width: main images 2.05m; optional side image 1.65m"
+        },
+        {
+            "check": "Compact dynamic feedback retained",
+            "passed": true,
+            "evidence": "Stateful feedback and existing checkmark sprites; no unsupported font glyph"
+        },
+        {
+            "check": "Correct Python supersedes incorrect artwork",
+            "passed": true,
+            "evidence": "Native code overlays cover the art's incorrect code blocks"
+        },
+        {
+            "check": "Correct median model is visible",
+            "passed": true,
+            "evidence": "Supplied median_button_2 archive, not a generated replacement"
+        },
+        {
+            "check": "Median events and collider preserved",
+            "passed": true,
+            "evidence": "Existing GUI and physical button objects remain bound"
+        },
+        {
+            "check": "Tunable carry settings assigned",
+            "passed": true,
+            "evidence": "Central Row Interaction Inspector settings"
+        },
+        {
+            "check": "Forgiving row zones exposed",
+            "passed": true,
+            "evidence": "World-space half extents per bin; original XRI trigger retained"
+        }
+    ]
+}

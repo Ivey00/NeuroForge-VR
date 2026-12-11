@@ -24,6 +24,7 @@ public class Room03PlayValidation : MonoBehaviour
     void Keys(params Key[] keys){InputSystem.QueueStateEvent(keyboard,new KeyboardState(keys));}
     void Capture(string name,Vector3 point,Vector3 target)
     {
+        Canvas.ForceUpdateCanvases();
         Directory.CreateDirectory("Documentation/Room03/Screenshots");var go=new GameObject("Cleaning documentation camera");var camera=go.AddComponent<Camera>();camera.enabled=false;camera.fieldOfView=80;camera.nearClipPlane=.025f;camera.transform.position=e.room.TransformPoint(point);camera.transform.LookAt(e.room.TransformPoint(target));var rt=RenderTexture.GetTemporary(1440,1000,24);var previous=RenderTexture.active;
         try{camera.targetTexture=rt;camera.Render();RenderTexture.active=rt;var image=new Texture2D(1440,1000,TextureFormat.RGB24,false);image.ReadPixels(new Rect(0,0,1440,1000),0,0);image.Apply();File.WriteAllBytes("Documentation/Room03/Screenshots/"+name+".png",image.EncodeToPNG());Destroy(image);}
         finally{RenderTexture.active=previous;camera.targetTexture=null;RenderTexture.ReleaseTemporary(rt);Destroy(go);}
@@ -41,10 +42,15 @@ public class Room03PlayValidation : MonoBehaviour
     IEnumerator Drop(CleaningPiece piece,CleaningSocket socket)
     {
         var playerBody=e.safety.GetComponent<CharacterController>();playerBody.enabled=false;var approach=socket.transform.position-socket.transform.forward*.9f;e.safety.transform.position=new Vector3(approach.x,.03f,approach.z);playerBody.enabled=true;e.safety.ResetSafeHead();Physics.SyncTransforms();
+        if(piece.column<0)
+        {
+            hand.gameObject.SetActive(true);hand.transform.position=piece.Grab.colliders[0].bounds.center;Keys(Key.Space,Key.G);hand.interactionManager.SelectEnter((IXRSelectInteractor)hand,(IXRSelectInteractable)piece.Grab);yield return new WaitForSeconds(.35f);
+            hand.transform.position+=socket.snapPoint.position-piece.transform.position;yield return new WaitForSeconds(.18f);Keys(Key.Space);if(hand.IsSelecting(piece.Grab))hand.interactionManager.SelectExit((IXRSelectInteractor)hand,(IXRSelectInteractable)piece.Grab);yield return null;hand.gameObject.SetActive(false);Keys();yield return new WaitForSeconds(.28f);yield break;
+        }
         // Exercise the select/exit lifecycle, then place the released rigidbody at the authored socket.
         hand.gameObject.SetActive(true);hand.interactionManager.SelectEnter((IXRSelectInteractor)hand,(IXRSelectInteractable)piece.Grab);yield return null;
         hand.transform.position+=socket.snapPoint.position-piece.transform.position;piece.transform.SetPositionAndRotation(socket.snapPoint.position,socket.snapPoint.rotation);piece.GetComponent<Rigidbody>().position=socket.snapPoint.position;Physics.SyncTransforms();yield return null;
-        hand.interactionManager.SelectExit((IXRSelectInteractor)hand,(IXRSelectInteractable)piece.Grab);hand.gameObject.SetActive(false);yield return new WaitForFixedUpdate();yield return null;
+        if(hand.IsSelecting(piece.Grab))hand.interactionManager.SelectExit((IXRSelectInteractor)hand,(IXRSelectInteractable)piece.Grab);hand.gameObject.SetActive(false);yield return new WaitForFixedUpdate();yield return null;
         var rb=piece.GetComponent<Rigidbody>();rb.constraints=RigidbodyConstraints.None;rb.isKinematic=true;piece.transform.SetPositionAndRotation(socket.snapPoint.position,socket.snapPoint.rotation);rb.position=socket.snapPoint.position;rb.rotation=socket.snapPoint.rotation;Physics.SyncTransforms();yield return new WaitForSeconds(.28f);
     }
     IEnumerator Return(CleaningPiece piece)
@@ -69,8 +75,8 @@ public class Room03PlayValidation : MonoBehaviour
         Keys(Key.Space);yield return new WaitForSeconds(.12f);Keys();yield return new WaitForSeconds(.12f);hand.gameObject.SetActive(false);missing.Recover();yield return null;
         var ray=safety.GetComponentsInChildren<XRRayInteractor>(true).First(r=>r.name=="Ray Interactor" && r.transform.parent.name.Contains("Right"));ray.rayOriginTransform=ray.transform;ray.transform.position=origin.Camera.transform.position;ray.transform.rotation=Quaternion.LookRotation(missing.transform.position-ray.transform.position);Physics.SyncTransforms();
         Keys(Key.Space);yield return new WaitForSeconds(.12f);Keys(Key.Space,Key.G);yield return new WaitForSeconds(.2f);Check("Ray cube grab using simulator grip",ray.IsSelecting(missing.Grab),"Real raycast on independently grabbable cube");Keys(Key.Space);yield return new WaitForSeconds(.12f);Keys();yield return new WaitForSeconds(.12f);missing.Recover();ray.gameObject.SetActive(false);
-        hand.gameObject.SetActive(true);hand.transform.position=row.transform.TransformPoint(new Vector3(-.57f,.035f,0));Physics.SyncTransforms();Keys(Key.Space);yield return new WaitForSeconds(.12f);Keys(Key.Space,Key.G);yield return new WaitForSeconds(.20f);
-        Check("Whole tray grab using simulator grip",hand.IsSelecting(row.Grab),"Dedicated ROW handle collider");Check("Cube blocked while tray held",!missing.Process(hand,missing.Grab),"No simultaneous parent/child grabbing");Keys(Key.Space);yield return new WaitForSeconds(.12f);Keys();yield return new WaitForSeconds(.12f);hand.gameObject.SetActive(false);row.Recover();
+        hand.gameObject.SetActive(true);hand.transform.position=row.transform.TransformPoint(new Vector3(-.67f,.035f,0));Physics.SyncTransforms();Keys(Key.Space);yield return new WaitForSeconds(.12f);Keys(Key.Space,Key.G);yield return new WaitForSeconds(.20f);
+        Check("Whole tray grab using simulator grip",hand.IsSelecting(row.Grab),"Dedicated ROW handle collider");Check("Cube blocked while tray held",!missing.Process(hand,missing.Grab),"No simultaneous parent/child grabbing");Keys(Key.Space);yield return new WaitForSeconds(.12f);Keys();yield return new WaitForSeconds(.55f);hand.gameObject.SetActive(false);row.Recover();
         yield return Drop(missing,e.GetComponentsInChildren<CleaningSocket>().First(s=>s.operation==CleaningOperation.Return && s.recordId==10 && s.column==0));
         Check("Wrong cell cannot change data",e.Practice.Stage==0 && e.Practice.Find(10).Value(1)==null && !e.Pieces.Single(p=>p.recordId==10 && p.column==0).home.GetComponentInChildren<CleaningSocket>().Accept(missing),"Cell identifiers protect return targets");
         // Released lost object must recover without deleting any data.
@@ -92,7 +98,7 @@ public class Room03PlayValidation : MonoBehaviour
         var formatted=e.Pieces.Single(p=>p.recordId==5 && p.column==0);var converter=machineSockets.Single(s=>s.operation==CleaningOperation.Format);
         Check("Wrong object rejected by converter",!converter.Accept(e.Pieces.Single(p=>p.recordId==1 && p.column==0)),"No mutation");
         yield return Drop(formatted,converter);Check("Converter input snapped",formatted.Docked,"Actual input socket");
-        var control=e.GetComponentsInChildren<CleaningControl>().First(c=>c.action==2 && c.GetComponent<XRSimpleInteractable>());var button=control.GetComponent<XRSimpleInteractable>();hand.gameObject.SetActive(true);hand.transform.position=button.transform.position;hand.interactionManager.SelectEnter((IXRSelectInteractor)hand,(IXRSelectInteractable)button);yield return null;hand.interactionManager.SelectExit((IXRSelectInteractor)hand,(IXRSelectInteractable)button);hand.gameObject.SetActive(false);
+        var control=e.GetComponentsInChildren<CleaningControl>().First(c=>c.action==2 && c.GetComponent<XRSimpleInteractable>());var button=control.GetComponent<XRSimpleInteractable>();hand.gameObject.SetActive(true);hand.transform.position=button.transform.position;hand.interactionManager.SelectEnter((IXRSelectInteractor)hand,(IXRSelectInteractable)button);yield return null;if(hand.IsSelecting(button))hand.interactionManager.SelectExit((IXRSelectInteractor)hand,(IXRSelectInteractable)button);hand.gameObject.SetActive(false);
         Check("Output tray contains corrected numeric cube",Vector3.Distance(formatted.transform.position,e.formatOutput.position)<.01f && e.Practice.Find(5).Value(0) is double && e.Practice.Stage==1,"Physical output; no early completion");
         var output=e.GetComponentsInChildren<CleaningSocket>().Single(s=>s.output);yield return Drop(formatted,output);Check("Output socket accepts corrected cube",formatted.Docked && e.Practice.Stage==1,"Output can be picked up and re-docked without completing the mission");
         yield return Return(formatted);Check("Format return completes mission",e.Practice.Stage==2 && formatted.AtHome,"Stable record 5 column 0");

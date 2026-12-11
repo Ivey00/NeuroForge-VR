@@ -1,0 +1,35 @@
+{
+    "mode": "Actual CharacterController.Move: player solids preserved while held rows are triggers",
+    "results": [
+        {
+            "check": "Workstation 1 — Missing player stops at table",
+            "passed": true,
+            "evidence": "local z=-0.715"
+        },
+        {
+            "check": "Workstation 2 — Format player stops at table",
+            "passed": true,
+            "evidence": "local z=-0.715"
+        },
+        {
+            "check": "Workstation 3 — Duplicate player stops at table",
+            "passed": true,
+            "evidence": "local z=-0.7149999"
+        },
+        {
+            "check": "Workstation 4 — Outlier player stops at table",
+            "passed": true,
+            "evidence": "local z=-0.7149999"
+        },
+        {
+            "check": "Player stops at DataFrame support",
+            "passed": true,
+            "evidence": "local z=0.655"
+        },
+        {
+            "check": "Player stops at bookshelf",
+            "passed": true,
+            "evidence": "gap=0.3049994"
+        }
+    ]
+}

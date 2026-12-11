@@ -1,3 +1,4 @@
+using System.Linq;
 using UnityEngine;
 using UnityEngine.XR.Interaction.Toolkit;
 namespace NeuroForge.Laboratory
@@ -10,14 +11,21 @@ namespace NeuroForge.Laboratory
         public Transform snapPoint;
         public bool output;
         public Renderer compatibleGlow;
+        [Tooltip("Forgiving drop half-extents in world metres, aligned with this bin.")]
+        public Vector3 rowDropHalfExtents=new Vector3(.45f,.35f,.40f);
         public bool Accept(CleaningPiece piece,bool hovering=false)
         {
-            if(!piece || !experience.Ready || piece.Consumed || (!hovering && piece.Held) || piece.AtHome || piece.Docked || !experience.Visible(this))return false;
+            if(!piece || !experience.Ready || piece.Consumed || (piece.rowCarry && piece.rowCarry.IsReturning) || (!hovering && piece.Held) || piece.AtHome || piece.Docked || !experience.Visible(this))return false;
             if(output)return experience.Practice.Stage==1 && experience.Practice.PendingRecord==piece.recordId && experience.Practice.PendingColumn==piece.column;
             if(operation==CleaningOperation.Return)return piece.recordId==recordId && piece.column==column;
+            if((piece.column<0)!=(name=="RowInsertionZone"))return false;
             // The broad trigger includes a tray's offset ROW handle; the record itself
             // must still be released near the visible opening.
-            if(piece.column<0 && Vector3.Distance(piece.transform.position,snapPoint.position)>.40f)return false;
+            if(piece.column<0)
+            {
+                var delta=piece.transform.position-snapPoint.position;
+                if(Mathf.Abs(Vector3.Dot(delta,transform.right))>rowDropHalfExtents.x || Mathf.Abs(Vector3.Dot(delta,transform.up))>rowDropHalfExtents.y || Mathf.Abs(Vector3.Dot(delta,transform.forward))>rowDropHalfExtents.z)return false;
+            }
             return !experience.Busy && experience.Practice.Accepts(operation,piece.recordId,piece.column) && experience.Visible(this);
         }
         public override bool CanHover(IXRHoverInteractable interactable)=>Accept(interactable.transform.GetComponent<CleaningPiece>(),true) && base.CanHover(interactable);
@@ -26,5 +34,10 @@ namespace NeuroForge.Laboratory
         {base.OnSelectEntered(args);experience.Enqueue(this,args.interactableObject.transform.GetComponent<CleaningPiece>());}
         protected override void OnHoverEntered(HoverEnterEventArgs args){base.OnHoverEntered(args);if(compatibleGlow)compatibleGlow.enabled=true;}
         protected override void OnHoverExited(HoverExitEventArgs args){base.OnHoverExited(args);if(compatibleGlow)compatibleGlow.enabled=false;}
+        void LateUpdate()
+        {
+            if(name!="RowInsertionZone" || !compatibleGlow || !experience)return;
+            compatibleGlow.enabled=experience.Pieces.Any(p=>p.column<0 && p.Held && Accept(p,true));
+        }
     }
 }

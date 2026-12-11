@@ -1,5 +1,7 @@
 # Room 03 — Data Cleaning Lab
 
+**Latest delivery:** [illustrations, corrected median model and row-carry usability fixes](Fixes/Report.md). The report below records the original implementation; the fixes report contains current interaction behavior, evidence and Inspector settings.
+
 **11 December 2026. Room 03 only. Desktop automated/Editor validation: PASS, subject to the attached final evidence. Human visual/usability review: pending. Physical Quest, Android build and 72 FPS validation: deferred/unperformed for this change.**
 
 Four independent workstations use mint **#D5F2E3**, coral **#EF967C**, cream **#FFF5E4**, teal **#216D65** and warm yellow for the active step. Each has a separate table, supplied mission badge, contextual instructions, Python example, interaction tools and progress feedback. The central DataFrame has 12 imported row trays, non-editable stable indices and 36 independent TMP-labelled cubes. Rounded, padded panels back every displayed label. Clear east/west circulation and the original XR rig/safety remain in place.

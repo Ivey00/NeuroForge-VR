@@ -14,7 +14,7 @@
         {
             "check": "Four instruction code and feedback panels",
             "passed": true,
-            "evidence": "Per-station state and example"
+            "evidence": "Required feedback assigned; decorative bulbs are optional"
         },
         {
             "check": "All text has rounded background",

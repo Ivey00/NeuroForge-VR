@@ -13,6 +13,7 @@ namespace NeuroForge.Laboratory
         public Transform home;
         public TMP_Text label;
         public CleaningPiece row;
+        public CleaningRowCarry rowCarry;
         public bool AtHome {get;private set;}=true;
         public bool Docked {get;private set;}
         public bool Consumed {get;set;}
@@ -28,7 +29,11 @@ namespace NeuroForge.Laboratory
         {
             if(interactor is XRSocketInteractor)return true;
             if(!experience.Ready || Consumed)return false;
-            if(column>=0)return !row || !row.Held;
+            if(column>=0)return !row || (!row.Held && !(row.rowCarry && row.rowCarry.ManagingPose));
+            if(experience.safety.HeadBlocked || (rowCarry && rowCarry.IsReturning))return false;
+            // Furniture must not cancel an already-held kinematic row. Initial
+            // selection still requires a clear view, and releases validate visibility.
+            if(!Held && (!experience.safety.ClearPath(experience.head.position,transform.position) || !experience.safety.ClearPath(experience.head.position,interactor.transform.position)))return false;
             return experience.Pieces.Where(p=>p.recordId==recordId && p.column>=0).All(p=>p.AtHome && !p.Grab.isSelected);
         }
         void Picked(SelectEnterEventArgs args)
@@ -38,6 +43,7 @@ namespace NeuroForge.Laboratory
         }
         void LateUpdate()
         {
+            if(rowCarry && rowCarry.ManagingPose)return;
             if(Consumed || Grab.isSelected)return;
             if(AtHome || Docked){var anchor=AtHome?home:dock;if(anchor){body.isKinematic=true;body.constraints=RigidbodyConstraints.FreezeAll;transform.SetPositionAndRotation(anchor.position,anchor.rotation);body.position=anchor.position;body.rotation=anchor.rotation;}return;}
             if(body.isKinematic)body.isKinematic=false;
