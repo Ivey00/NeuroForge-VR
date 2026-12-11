@@ -2,6 +2,16 @@
     "mode": "Room 02 synthetic simulator input, pose fixtures and actual XRI socket/physics. Not physical Quest testing.",
     "results": [
         {
+            "check": "Recovery follows moved rotated resized holder",
+            "passed": true,
+            "evidence": "Holder-relative home and scale"
+        },
+        {
+            "check": "Slot and solid frame follow box edits",
+            "passed": true,
+            "evidence": "Machine-local opening and collision frame"
+        },
+        {
             "check": "Exact official rows available",
             "passed": true,
             "evidence": "Canonical Read validates all 30 values and order"
@@ -52,6 +62,11 @@
             "evidence": "No movable holder body"
         },
         {
+            "check": "Held sheet cannot be consumed",
+            "passed": true,
+            "evidence": "Release is required before import"
+        },
+        {
             "check": "Sheet ray grabbing works",
             "passed": true,
             "evidence": "Ray selected=True"
@@ -60,6 +75,11 @@
             "check": "Lost sheet automatically recovers",
             "passed": true,
             "evidence": "Recoveries=2 distance=0"
+        },
+        {
+            "check": "Recovery preserves authored pose and readable size",
+            "passed": true,
+            "evidence": "Original user pose, rotation and enlarged scale restored"
         },
         {
             "check": "Wrong object cannot hover or import",
@@ -74,7 +94,17 @@
         {
             "check": "Correct sheet starts import without button",
             "passed": true,
-            "evidence": "Socket overlap automatically starts insertion"
+            "evidence": "visible=True can=False paper=(7.20, 1.67, 1.80) mouth=(7.20, 1.49, 1.80) closest=(7.20, 1.49, 1.80) hovered=0 held=False"
+        },
+        {
+            "check": "Enlarged released edge accepted above opening",
+            "passed": true,
+            "evidence": "Full-size sheet released bottom-edge first with 25 degree yaw, rather than root centered inside box"
+        },
+        {
+            "check": "Paper fits slot and finishes entirely inside",
+            "passed": true,
+            "evidence": "Temporary feed scale, upper edge below mouth before deactivation"
         },
         {
             "check": "Import publishes actual adventure data",
@@ -129,7 +159,7 @@
         {
             "check": "Walk through newly opened Cleaning doorway",
             "passed": true,
-            "evidence": "(10.30, 0.03, 0.00)"
+            "evidence": "(10.31, 0.03, 0.00)"
         },
         {
             "check": "Custom table blocks movement",

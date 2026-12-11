@@ -41,6 +41,15 @@ public class Room02PlayValidation : MonoBehaviour
     IEnumerator Checks()
     {
         yield return new WaitForSeconds(.6f);var e=FindObjectOfType<DataImportExperience>();var rows=e.dataset.Read();var doors=FindObjectsOfType<LabDoor>().OrderBy(d=>d.name).ToArray();
+        var authoredPosition=e.sheet.transform.position;var authoredRotation=e.sheet.transform.rotation;var authoredScale=e.sheet.transform.lossyScale;
+        var support=e.sheet.home.parent;var supportPosition=support.position;var supportRotation=support.rotation;var supportScale=support.localScale;
+        var dockLocal=e.sheet.home.localPosition;support.position+=new Vector3(.10f,.05f,0);support.Rotate(Vector3.up,15,Space.World);support.localScale*=1.1f;yield return null;yield return null;
+        Record("Recovery follows moved rotated resized holder",Vector3.Distance(e.sheet.transform.position,support.TransformPoint(dockLocal))<.005f && Vector3.Distance(e.sheet.transform.lossyScale,authoredScale*1.1f)<.005f,"Holder-relative home and scale");
+        support.SetPositionAndRotation(supportPosition,supportRotation);support.localScale=supportScale;yield return null;yield return null;
+        var machinePosition=e.machine.position;var machineRotation=e.machine.rotation;var mouthLocal=e.socket.transform.localPosition;
+        e.machine.position+=Vector3.right*.1f;e.machine.Rotate(Vector3.up,20,Space.World);Physics.SyncTransforms();
+        Record("Slot and solid frame follow box edits",e.socket.transform.parent==e.machine && Vector3.Distance(e.socket.transform.position,e.machine.TransformPoint(mouthLocal))<.001f && e.machine.Find("Import collision frame"),"Machine-local opening and collision frame");
+        e.machine.SetPositionAndRotation(machinePosition,machineRotation);Physics.SyncTransforms();
         var safety=FindObjectOfType<PlayerSafety>();var origin=safety.GetComponent<XROrigin>();var body=safety.GetComponent<CharacterController>();
         Action<Vector3> place=point=>{body.enabled=false;safety.transform.SetPositionAndRotation(point,Quaternion.identity);origin.CameraFloorOffsetObject.transform.localPosition=Vector3.zero;origin.Camera.transform.localPosition=new Vector3(0,1.6f,0);origin.Camera.transform.localRotation=Quaternion.identity;body.enabled=true;safety.ResetSafeHead();Physics.SyncTransforms();};
         Record("Exact official rows available",rows.Count==10 && rows[0].StudyHours==1 && rows[9].Absences==4,"Canonical Read validates all 30 values and order");
@@ -57,6 +66,7 @@ public class Room02PlayValidation : MonoBehaviour
         var grab=e.sheet.GetComponent<XRGrabInteractable>();var rb=e.sheet.GetComponent<Rigidbody>();var hand=safety.GetComponentsInChildren<XRDirectInteractor>(true).First(h=>h.transform.parent.name.Contains("Right"));
         var holder=e.transform.Find("Room02Holder");var holderPose=holder.position;hand.transform.position=e.sheet.transform.position;Physics.SyncTransforms();Keys(Key.Space);yield return new WaitForSeconds(.15f);Keys(Key.Space,Key.G);yield return new WaitForSeconds(.25f);
         Record("Sheet grabs independently using simulator grip",hand.IsSelecting(grab),"Direct selection="+hand.IsSelecting(grab));Record("Holder remains stationary",holder.position==holderPose && !holder.GetComponent<Rigidbody>(),"No movable holder body");
+        Record("Held sheet cannot be consumed",!e.socket.CanSelect(grab) && !e.Processing,"Release is required before import");
         Keys(Key.Space);yield return new WaitForSeconds(.15f);Keys();yield return new WaitForSeconds(.15f);
         foreach(var h in safety.GetComponentsInChildren<XRDirectInteractor>(true))h.gameObject.SetActive(false);
         e.sheet.Recover();var ray=safety.GetComponentsInChildren<XRRayInteractor>(true).First(r=>r.name=="Ray Interactor" && r.transform.parent.name.Contains("Right"));ray.rayOriginTransform=ray.transform;ray.transform.position=origin.Camera.transform.position;ray.transform.rotation=Quaternion.LookRotation(e.sheet.transform.position-ray.transform.position);Physics.SyncTransforms();
@@ -64,11 +74,18 @@ public class Room02PlayValidation : MonoBehaviour
         int previousRecoveries=e.sheet.RecoveryCount;rb.constraints=RigidbodyConstraints.None;rb.isKinematic=false;rb.position=new Vector3(10.2f,-1,0);rb.velocity=Vector3.zero;Physics.SyncTransforms();float recoveryDeadline=Time.unscaledTime+4;
         while((e.sheet.RecoveryCount<=previousRecoveries || Vector3.Distance(e.sheet.transform.position,e.sheet.home.position)>.03f) && Time.unscaledTime<recoveryDeadline)yield return null;
         Record("Lost sheet automatically recovers",Vector3.Distance(e.sheet.transform.position,e.sheet.home.position)<.03f && e.sheet.RecoveryCount>previousRecoveries,"Recoveries="+e.sheet.RecoveryCount+" distance="+Vector3.Distance(e.sheet.transform.position,e.sheet.home.position));
+        Record("Recovery preserves authored pose and readable size",Vector3.Distance(e.sheet.transform.position,authoredPosition)<.005f && Quaternion.Angle(e.sheet.transform.rotation,authoredRotation)<.1f && Vector3.Distance(e.sheet.transform.lossyScale,authoredScale)<.005f,"Original user pose, rotation and enlarged scale restored");
         var wrong=FindObjectsOfType<XRGrabInteractable>().First(g=>g.name.Contains("NaN"));Record("Wrong object cannot hover or import",!e.socket.CanHover(wrong) && !e.state.Imported,"Identity/type/interaction-layer checks");
         Record("Cleaning teleport locked before import",!FindObjectsOfType<LabRoom>().Single(r=>r.stage==3).GetComponentInChildren<SafeTeleportAnchor>().CanReach(),"Locked boundary not bypassed");
-        rb.constraints=RigidbodyConstraints.None;rb.isKinematic=true;rb.position=e.socket.transform.position;rb.rotation=e.socket.transform.rotation;Physics.SyncTransforms();yield return new WaitForSeconds(.3f);
-        Record("Correct sheet starts import without button",e.Processing && e.sheet.Consumed,"Socket overlap automatically starts insertion");
+        hand.gameObject.SetActive(true);hand.interactionManager.SelectEnter((IXRSelectInteractor)hand,(IXRSelectInteractable)grab);yield return null;hand.interactionManager.SelectExit((IXRSelectInteractor)hand,(IXRSelectInteractable)grab);hand.gameObject.SetActive(false);yield return new WaitForFixedUpdate();yield return null;
+        rb.constraints=RigidbodyConstraints.None;rb.isKinematic=true;
+        rb.rotation=e.socket.transform.rotation*Quaternion.Euler(0,25,0);
+        rb.position=e.socket.transform.position+e.socket.transform.up*(e.sheet.WorldSize.y*.5f+.04f)-rb.rotation*Vector3.Scale(e.sheet.PaperCollider.center,e.sheet.transform.lossyScale);
+        Physics.SyncTransforms();yield return new WaitForSeconds(.3f);
+        Record("Correct sheet starts import without button",e.Processing && e.sheet.Consumed,"visible="+e.SlotVisible()+" can="+e.socket.CanSelect(grab)+" paper="+e.sheet.GeometryCenter+" mouth="+e.socket.transform.position+" closest="+e.sheet.PaperCollider.ClosestPoint(e.socket.transform.position)+" hovered="+e.socket.interactablesHovered.Count+" held="+e.sheet.HeldByHand);
+        Record("Enlarged released edge accepted above opening",e.Processing && e.socket.ReleaseScale.x>3,"Full-size sheet released bottom-edge first with 25 degree yaw, rather than root centered inside box");
         yield return new WaitForSeconds(1.4f);
+        Record("Paper fits slot and finishes entirely inside",e.sheet.WorldSize.x<=e.socket.OpeningWidth*.89f && Vector3.Dot(e.sheet.GeometryCenter-e.socket.transform.position,e.socket.transform.up)+e.sheet.WorldSize.y*.5f<-.07f,"Temporary feed scale, upper edge below mouth before deactivation");
         Record("Import publishes actual adventure data",e.state.Imported && e.state.Dataset==e.dataset && e.state.Rows.Count==10,"Reusable state, not UI-only");
         Record("Import happens exactly once",e.state.ImportCount==1 && !e.state.Import(e.dataset),"Duplicate import rejected");
         Record("Successful import shows DataFrame",e.dataframe.activeSelf && e.successIndicator.activeSelf && e.instruction.text.Contains("SUCCESSFUL"),"Green feedback, table, summary");

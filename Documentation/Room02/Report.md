@@ -8,7 +8,7 @@ Room 02 uses Light Yellow **#FFF0AD** and Cerulean **#159BC4**, with the supplie
 
 After completing Welcome, enter Data Import. Pick up the Excel sheet using direct or ray grabbing and release it upright in the green outline over the box's top slot. No confirmation button or extra educational task is required.
 
-The socket accepts only this specific dataset sheet, checks orientation/position and visibility, then animates insertion and processing. Success publishes the dataset into **AdventureDatasetState**, displays the complete DataFrame, shows green feedback and enables the existing route to Data Cleaning. Only the Cleaning door is newly unlocked. Duplicate imports are rejected. Other rooms' interiors and Welcome logic are unchanged.
+The socket accepts only this specific released dataset sheet, checks its edge/surface near the opening and visibility, then animates alignment, fitting, insertion and processing. Anchors and collision geometry follow the user's edited holder/box; recovery preserves the authored larger reading size. See [the layout correction report](LayoutFix/Report.md) for current validation. Success publishes the dataset into **AdventureDatasetState**, displays the complete DataFrame, shows green feedback and enables the existing route to Data Cleaning. Only the Cleaning door is newly unlocked. Duplicate imports are rejected. Other rooms' interiors and Welcome logic are unchanged.
 
 The holder is stationary. The sheet is independently grabbable and latches precisely to its home pose on recovery. Drops outside the room/below the floor recover automatically; a sheet resting away from its holder also returns after a short delay. The user can still handle/drop the sheet normally after grabbing it.
 
