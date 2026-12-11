@@ -1,0 +1,4588 @@
+{
+  "others": [
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-4958089573938085395-1402035137",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/PlantTall_0.mat",
+        "Assets/_NeuroForge/Materials/Laboratory/PlantTall_1.mat",
+        "Assets/_NeuroForge/Materials/Laboratory/PlantTall_2.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1296038634484157082-977905143",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/DataCartridge_0.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-3049290355525764762-977905143",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/DataCartridge_0.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-3527472401122892456-217638014",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/PlantSmall_0.mat",
+        "Assets/_NeuroForge/Materials/Laboratory/PlantSmall_1.mat",
+        "Assets/_NeuroForge/Materials/Laboratory/PlantSmall_2.mat",
+        "Assets/_NeuroForge/Materials/Laboratory/PlantSmall_3.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-5546906791159381458-150294292",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Room02CozyPlant_0.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-3494893799631549712-1826042991",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Yellow.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-4268974926275815557-1333554933",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Welcome/Violet.mat",
+        "Assets/_NeuroForge/Materials/Laboratory/Brain_1.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-3779648456277723075-1333554933",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Welcome/Violet.mat",
+        "Assets/_NeuroForge/Materials/Laboratory/Brain_1.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-5970085159638908611-2099374599",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/ReceptionDesk_0.mat",
+        "Assets/_NeuroForge/Materials/Laboratory/ReceptionDesk_1.mat",
+        "Assets/_NeuroForge/Materials/Laboratory/ReceptionDesk_2.mat",
+        "Assets/_NeuroForge/Materials/Laboratory/ReceptionDesk_3.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-2092028198493437439-992876901",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/SortingMachine_0.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-2863976936398529482-992876901",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/SortingMachine_0.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-5558926224001400044-618489832",
+      "materials": [
+        "Resources/unity_builtin_extra"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-7046811648331695931-618489832",
+      "materials": [
+        "Resources/unity_builtin_extra"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-2904516110793444804-618489832",
+      "materials": [
+        "Assets/ThirdParty/XRI/Starter Assets/Models/Primitive_Cylinder.fbx"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-5356774533987768721-618489832",
+      "materials": [
+        "Assets/ThirdParty/XRI/Starter Assets/Models/XRControllerRight.fbx"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-7843618644674844917-618489832",
+      "materials": [
+        "Resources/unity_builtin_extra"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-7096862296611904432-618489832",
+      "materials": [
+        "Resources/unity_builtin_extra"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-698495997960219101-618489832",
+      "materials": [
+        "Assets/ThirdParty/XRI/Starter Assets/Models/Primitive_Cylinder.fbx"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-7757576140415204744-618489832",
+      "materials": [
+        "Assets/ThirdParty/XRI/Starter Assets/Models/XRControllerRight.fbx"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-8897497078309114006-618489832",
+      "materials": [
+        "Assets/ThirdParty/XRI/Starter Assets/Tunneling Vignette/TunnelingVignette.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-6487340789204644953-825329120",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/DataReader_0.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-7763897806135337666-825329120",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/DataReader_0.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-7223324383218630689-1337115292",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/NOVA_0.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-999771517195487608-1337115292",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/NOVA_0.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-5182084803736666015-1391625152",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/EDATable_0.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-2864949920156239542-1391625152",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/EDATable_0.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-4958089573938085395-1268524984",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/PlantTall_0.mat",
+        "Assets/_NeuroForge/Materials/Laboratory/PlantTall_1.mat",
+        "Assets/_NeuroForge/Materials/Laboratory/PlantTall_2.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-3405973253109883376-1203752880",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Room02Table_0.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-7787966905850461388-1203752880",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Room02Table_0.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-5256011265832479332-84894829",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Room02Box_0.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-8684334554446545699-84894829",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Room02Box_0.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-3527472401122892456-618374395",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/PlantSmall_0.mat",
+        "Assets/_NeuroForge/Materials/Laboratory/PlantSmall_1.mat",
+        "Assets/_NeuroForge/Materials/Laboratory/PlantSmall_2.mat",
+        "Assets/_NeuroForge/Materials/Laboratory/PlantSmall_3.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-8163058660842968739-1889171285",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Room02Bookshelf_0.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-4958089573938085395-1201609920",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/PlantTall_0.mat",
+        "Assets/_NeuroForge/Materials/Laboratory/PlantTall_1.mat",
+        "Assets/_NeuroForge/Materials/Laboratory/PlantTall_2.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-4268974926275815557-507321436",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Brain_0.mat",
+        "Assets/_NeuroForge/Materials/Laboratory/Brain_1.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-3779648456277723075-507321436",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Brain_0.mat",
+        "Assets/_NeuroForge/Materials/Laboratory/Brain_1.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-8365032313591386691-1202395195",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Console_0.mat",
+        "Assets/_NeuroForge/Materials/Laboratory/Console_1.mat",
+        "Assets/_NeuroForge/Materials/Laboratory/Console_2.mat",
+        "Assets/_NeuroForge/Materials/Laboratory/Console_3.mat",
+        "Assets/_NeuroForge/Materials/Laboratory/Console_4.mat",
+        "Assets/_NeuroForge/Materials/Laboratory/Console_5.mat",
+        "Assets/_NeuroForge/Materials/Laboratory/Console_6.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-8084408724266448643-1695588841",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Room02Holder_0.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-7146385949736914294-1695588841",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Room02Holder_0.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-3527472401122892456-891862347",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/PlantSmall_0.mat",
+        "Assets/_NeuroForge/Materials/Laboratory/PlantSmall_1.mat",
+        "Assets/_NeuroForge/Materials/Laboratory/PlantSmall_2.mat",
+        "Assets/_NeuroForge/Materials/Laboratory/PlantSmall_3.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1409538-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Sky.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-7712449-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Violet.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-8156622-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Sky.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-9247611-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-13631302-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Sky.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-16435566-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Welcome/Gold.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-18599722-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-26955922-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-31185583-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Violet.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-32996471-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Yellow.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-38754025-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-47416049-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-58939587-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-64045178-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-67530873-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Violet.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-78600711-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-78829136-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Violet.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-84232556-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Room02/Cream.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-87166686-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-87659135-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Yellow.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-91490030-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-97457446-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Welcome/Gold.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-102435315-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-108627153-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-108908177-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Architecture/SharedWallColor.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-109021092-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-110483351-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Welcome/Violet.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-112722284-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-115112917-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-121366079-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-122494232-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Yellow.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-129465179-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-133078821-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Sky.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-140851653-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/CeilingWarm.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-142102809-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Room02/Cerulean.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-144734380-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Room02/Cream.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-146744573-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-157079977-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Architecture/SharedWallColor.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-161187699-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Welcome/Gold.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-163998244-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-167650402-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-170926766-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-172033901-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Room02/Cerulean.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-181050251-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Yellow.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-188739969-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/SoftLight.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-202731006-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Violet.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-215190145-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Violet.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-218240648-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-234507946-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Welcome/Violet.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-234530739-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-234775807-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-244234243-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-249552418-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Violet.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-250373345-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/CeilingWarm.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-254447023-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-254695187-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-254712931-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Room02/Cerulean.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-260117119-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-260870656-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-260938343-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-261889880-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-269717479-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-271533099-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-271914053-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Architecture/SharedWallColor.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-275445325-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-276087119-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Sky.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-279346501-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-279679193-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-289631574-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-291300479-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Violet.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-291472710-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Violet.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-297380821-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-298165924-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Violet.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-299615608-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-304887587-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-308357994-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-318223758-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Architecture/SharedWallColor.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-337004576-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-340628440-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Architecture/SharedWallColor.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-360278470-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Room02/Cerulean.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-360603110-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-368959461-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Architecture/SharedWallColor.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-370885404-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-383117370-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-388936177-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Sky.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-389258357-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Architecture/SharedWallColor.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-390703170-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-393100392-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-399879775-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Architecture/SharedWallColor.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-409358424-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Sky.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-413760139-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-417824958-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Violet.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-430521459-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-432559876-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-442973619-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-443722990-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Violet.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-447855752-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-451810366-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-462302981-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Sky.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-465169988-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-467368466-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-470349210-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-481078498-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-481111122-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/SoftLight.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-483222392-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Violet.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-484963707-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Architecture/SharedWallColor.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-487702987-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-487821255-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Sky.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-489701923-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Room02/Cerulean.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-493476267-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Violet.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-494776494-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-502140280-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Welcome/Mint.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-507356070-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-515502213-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-524100414-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Welcome/Gold.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-526841238-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Architecture/SharedWallColor.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-533498192-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Room02/Cream.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-537602986-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-541345252-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-544521423-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-545937952-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Violet.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-551022235-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Architecture/SharedWallColor.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-552790658-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Sky.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-555490103-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Violet.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-560035488-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Sky.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-570817502-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-575923899-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Welcome/Gold.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-577086104-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-591784260-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/SoftLight.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-601979758-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Welcome/Gold.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-603451602-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-608086535-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-615359626-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-625695844-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-632845563-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Orange.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-636165367-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-636442989-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Violet.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-641632858-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-652342136-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-667531812-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-669877917-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-671614072-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-677989207-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-690023509-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Welcome/Cream.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-693211248-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-701269989-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Sky.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-704767382-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Room02/Cerulean.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-715030660-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Yellow.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-715833313-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-720034913-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-725028586-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-731200971-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Architecture/SharedWallColor.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-735560588-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Architecture/SharedWallColor.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-736956504-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-737068965-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-747161887-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Yellow.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-749783569-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-767092182-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-776943466-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-786305490-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-789640306-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-802942471-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-805887162-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-806137888-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-807389803-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-809102675-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-809420092-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-815447044-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Violet.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-819270071-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Violet.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-831659590-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-835221293-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-846732439-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-850740103-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Violet.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-855402528-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Architecture/SharedWallColor.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-862903696-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Ink.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-866695805-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Orange.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-871227307-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Yellow.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-877454243-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-882464091-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Violet.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-882739851-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-896679727-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-898133842-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Architecture/SharedWallColor.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-898392940-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Welcome/Gold.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-898657929-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-915820291-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-917585632-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Room02/Cream.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-925718249-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Yellow.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-928006187-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Yellow.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-928563920-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-933735410-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Sky.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-936593145-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Room02/Cream.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-936658207-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-937286167-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-938913174-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-940302423-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-941264322-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-942686423-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-943439909-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Sky.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-964181489-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Violet.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-965322921-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-974540695-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Architecture/SharedWallColor.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-975279130-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-976076431-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-978921561-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-987293322-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-994583772-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/SoftLight.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-994657035-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-995029795-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-995637878-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1000421824-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Architecture/SharedWallColor.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1007299955-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Ink.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1012065907-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1017187085-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1022462226-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1029668244-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Room02/Cerulean.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1031130115-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1034923228-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Violet.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1056819700-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Architecture/SharedWallColor.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1062273366-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Architecture/SharedWallColor.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1065728918-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Welcome/Gold.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1069775999-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1072304252-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Yellow.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1073759973-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1075510560-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1077822158-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Yellow.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1083973752-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1090195424-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Room02/Cream.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1093636808-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1108243171-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1109534622-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1111086993-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Welcome/Mint.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1114749919-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1120015577-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1126772867-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1131049950-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1137934043-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Sky.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1141568382-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1143477075-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Violet.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1146143408-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1160252692-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Welcome/Violet.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1164667936-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Welcome/Gold.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1165302060-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1169674068-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1172241896-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Welcome/DeskFascia.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1175803193-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1179240081-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1182303344-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1184190766-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1184560336-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1185578824-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/SoftLight.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1187333606-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Sky.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1193061687-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Violet.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1206033312-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1207390758-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1209144964-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Architecture/SharedWallColor.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1210700907-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1211271262-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1217331319-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1227589012-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Room02/Success.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1228623975-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1230095052-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1235147651-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Orange.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1235577153-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Architecture/SharedWallColor.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1240571036-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Architecture/SharedWallColor.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1246269351-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Welcome/Gold.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1248203659-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1251776872-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1251998596-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1254157252-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1254200006-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1265449897-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Architecture/SharedWallColor.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1267721768-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Architecture/SharedWallColor.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1269467177-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1272214250-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1276058361-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1278366734-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Room02/Cream.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1285993045-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/CeilingWarm.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1294129311-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1318673233-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1325750275-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1332217495-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Architecture/SharedWallColor.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1335057182-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Room02/Cream.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1337220498-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1344177782-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Architecture/SharedWallColor.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1350652020-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Sky.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1354197904-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Violet.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1358525854-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Architecture/SharedWallColor.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1365866993-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1369645086-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1378865266-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1383137816-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1392658876-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/SoftLight.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1393306891-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Room02/Cream.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1397102334-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1398432870-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/CeilingWarm.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1407571447-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Welcome/Cream.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1408871042-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1433215976-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/SoftLight.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1439761286-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1442202735-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Room02/Cerulean.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1457730424-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1460276976-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1460932121-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1463074033-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1472998195-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Architecture/SharedWallColor.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1474096678-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1475829252-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Sky.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1492002312-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Ink.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1495564643-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Architecture/SharedWallColor.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1505788400-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1506106637-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Welcome/Gold.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1506793783-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Orange.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1507791922-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1511936365-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Violet.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1518903227-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1520311014-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Architecture/SharedWallColor.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1526572355-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1526591080-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1530750400-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1531412507-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1539950544-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Room02/Cerulean.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1542640780-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1555755230-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Yellow.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1560257441-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1565256487-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Architecture/SharedWallColor.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1572159365-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1577557302-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1579294221-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Welcome/Mint.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1584112976-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Welcome/Gold.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1586364050-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1607264190-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1607433079-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Yellow.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1609675453-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Violet.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1610391177-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Welcome/Gold.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1612083663-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1613514342-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/SoftLight.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1613809232-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1617395825-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Drop Shadow.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1619607570-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Architecture/SharedWallColor.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1620196476-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Orange.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1622747388-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1624638030-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1626630375-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1626823528-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/SoftLight.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1630758287-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1631749252-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/CeilingWarm.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1634003681-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1636643013-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1645964164-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1646332115-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Room02/Cerulean.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1646584950-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Violet.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1657114774-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Architecture/SharedWallColor.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1659932396-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Welcome/Mint.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1663502634-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Architecture/SharedWallColor.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1666704358-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Architecture/SharedWallColor.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1669236815-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Violet.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1674299639-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1678631346-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Sky.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1679410711-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1685471206-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1686094412-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Architecture/SharedWallColor.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1687972943-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1688069820-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/SoftLight.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1690056912-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1694280072-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1708578782-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1709144118-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1724970923-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Room02/Success.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1733485683-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1736054688-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Sky.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1737281491-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1740484031-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1747775536-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1749068425-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1759269907-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Sky.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1759726287-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1765416294-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Room02/Cream.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1766194997-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Yellow.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1768961290-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1781217712-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1793896880-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Welcome/Gold.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1796184971-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Architecture/SharedWallColor.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1796937253-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Welcome/Mint.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1799971943-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1801355442-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1807569168-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Yellow.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1813597115-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1823331612-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1825533807-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Welcome/Mint.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1828804767-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1833636058-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1834211079-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Welcome/Gold.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1836196987-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Yellow.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1836667080-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Welcome/Gold.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1837546609-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1838676559-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1843076179-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1846055231-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Violet.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1846301822-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1846627894-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Welcome/Gold.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1847198493-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Room02/Success.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1850429496-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Architecture/SharedWallColor.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1857982648-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1871050805-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1873067868-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Orange.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1874157197-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1887914351-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1888328410-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Sky.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1894944374-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Sky.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1902206637-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Sky.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1906874353-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Sky.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1907263650-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1911888081-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1920175524-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1927486899-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1928987541-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/SoftLight.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1929962309-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1931345082-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Welcome/Gold.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1934456377-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Violet.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1944247691-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Welcome/Gold.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1947739967-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1954512899-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1959960724-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1960541265-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1969955980-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1978100935-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1978342522-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Architecture/SharedWallColor.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1978567243-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1982022439-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Welcome/Cream.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1982558807-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1986925131-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1988843907-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1990965440-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Architecture/SharedWallColor.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1992394369-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-2000139980-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-2005820635-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-2021205593-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-2032873980-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-2039154581-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Room02/Success.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-2040347886-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Welcome/Mint.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-2047114354-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-2047992169-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-2048635320-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-2048746950-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Sky.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-2055994687-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-2058808662-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-2069934188-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Yellow.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-2071210977-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-2071736183-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-2074845545-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-2076880174-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-2079679062-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-2093523692-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Room02/Cream.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-2093853569-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Room02/Success.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-2102326088-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Yellow.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-2109018657-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-2119416865-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/Yellow.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-2127328393-0",
+      "materials": [
+        "Assets/_NeuroForge/Materials/Laboratory/SoftLight.mat"
+      ]
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-2142482150-0",
+      "materials": [
+        "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+      ]
+    }
+  ],
+  "poses": [
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1155748806-0",
+      "position": "(13.200000, 0.000000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-64013342-0",
+      "position": "(0.000000, -0.120000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(6.600000, 0.240000, 6.600000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1415263793-0",
+      "position": "(-3.150000, 1.350000, -3.150000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(0.160000, 1.350000, 0.160000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-432644446-0",
+      "position": "(-3.150000, 1.350000, 3.150000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(0.160000, 1.350000, 0.160000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-346713026-0",
+      "position": "(3.150000, 1.350000, -3.150000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(0.160000, 1.350000, 0.160000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-376976515-0",
+      "position": "(3.150000, 1.350000, 3.150000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(0.160000, 1.350000, 0.160000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1883747104-0",
+      "position": "(0.000000, 2.400000, 3.160000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1939852864-0",
+      "position": "(0.000000, 2.680000, 3.130000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(5.700000, 0.090000, 0.060000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1115165970-0",
+      "position": "(-2.100000, 0.015000, -1.500000)",
+      "rotation": "(0.707107, 0.000000, 0.000000, 0.707107)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-488601798-0",
+      "position": "(0.000000, 1.050000, 1.250000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1616670972-0",
+      "position": "(0.000000, 0.000000, 0.000000)",
+      "rotation": "(0.000000, 0.707107, 0.000000, 0.707107)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-2029598197-0",
+      "position": "(0.000000, 0.012000, 1.250000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(0.080000, 0.012000, 0.300000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-827186850-0",
+      "position": "(0.000000, 0.020000, 1.400000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-791302816-0",
+      "position": "(0.000000, 0.012000, 1.800000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(0.080000, 0.012000, 0.300000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-709250920-0",
+      "position": "(0.000000, 0.020000, 1.950000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-444227837-0",
+      "position": "(0.000000, 0.012000, 2.350000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(0.080000, 0.012000, 0.300000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1605908540-0",
+      "position": "(0.000000, 0.020000, 2.500000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1787216477-0",
+      "position": "(0.000000, 0.000000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-835052958-0",
+      "position": "(0.000000, 1.500000, 1.300000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-6367390619585503334-1246925431",
+      "position": "(-1.200000, 0.000000, 1.800000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(0.737189, 0.737189, 0.737189)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-7383914122998198922-1246925431",
+      "position": "(-0.001871, 0.842396, 0.001611)",
+      "rotation": "(-0.707107, 0.000000, 0.000000, 0.707107)",
+      "scale": "(100.000000, 100.000000, 100.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-4186959393476851552-1246925431",
+      "position": "(-0.001871, 0.842396, 0.001611)",
+      "rotation": "(-0.707107, 0.000000, 0.000000, 0.707107)",
+      "scale": "(100.000000, 100.000000, 100.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1564418979-0",
+      "position": "(1.250000, 0.860000, 1.800000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.700000, 0.140000, 1.300000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-958907415-0",
+      "position": "(0.510000, 0.420000, 1.250000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(0.120000, 0.420000, 0.120000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1792424385-0",
+      "position": "(0.510000, 0.420000, 2.350000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(0.120000, 0.420000, 0.120000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-780682180-0",
+      "position": "(1.990000, 0.420000, 1.250000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(0.120000, 0.420000, 0.120000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-60619789-0",
+      "position": "(1.990000, 0.420000, 2.350000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(0.120000, 0.420000, 0.120000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1454420559-0",
+      "position": "(1.250000, 0.840000, 1.138000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.700000, 0.070000, 0.040000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1584618808-0",
+      "position": "(0.000000, 1.850000, 2.850000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1334593195-0",
+      "position": "(0.750000, 1.070000, 1.700000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(0.190000, 0.190000, 0.190000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1381037354-0",
+      "position": "(0.000000, 0.000000, -0.510000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-934801305-0",
+      "position": "(1.200000, 1.070000, 1.700000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(0.190000, 0.190000, 0.190000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1645112321-0",
+      "position": "(0.000000, 0.000000, -0.510000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-515928114-0",
+      "position": "(1.650000, 1.070000, 1.700000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(0.190000, 0.190000, 0.190000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1731216970-0",
+      "position": "(0.000000, 0.000000, -0.510000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1559307179-0",
+      "position": "(1.250000, 0.950000, 1.300000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(0.950000, 0.030000, 0.300000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1012407637-0",
+      "position": "(1.250000, 0.840000, 1.120000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-7565993449974696078-861344922",
+      "position": "(2.350000, 0.000000, -1.650000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(0.743749, 0.743749, 0.743749)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1339858021832078304-861344922",
+      "position": "(-0.000001, 0.000000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(100.000000, 100.000000, 100.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1540643758-0",
+      "position": "(2.350000, 0.060000, -1.650000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(0.580000, 0.120000, 0.580000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1964625018-0",
+      "position": "(2.040000, 0.340000, -1.650000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(0.070000, 0.680000, 0.680000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-177031318-0",
+      "position": "(2.350000, 0.340000, -1.960000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(0.550000, 0.680000, 0.070000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-387845798-0",
+      "position": "(2.660000, 0.340000, -1.650000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(0.070000, 0.680000, 0.680000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-913510926-0",
+      "position": "(2.350000, 0.340000, -1.340000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(0.550000, 0.680000, 0.070000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-274593492-0",
+      "position": "(2.350000, 0.480000, -2.030000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1839071770-0",
+      "position": "(1.200000, 1.250000, 2.580000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1878640289-0",
+      "position": "(0.000000, 3.020000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(6.600000, 0.140000, 6.600000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1798940204-0",
+      "position": "(-1.500000, 2.930000, 0.600000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(0.800000, 0.035000, 0.250000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1149708079-0",
+      "position": "(1.500000, 2.930000, 0.600000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(0.800000, 0.035000, 0.250000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-3968142714949642049-2021253057",
+      "position": "(-2.700000, 0.000000, -2.650000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(0.962440, 0.962440, 0.962440)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-6262098484364992086-2021253057",
+      "position": "(0.004239, 0.100115, 0.001181)",
+      "rotation": "(-0.707107, 0.000000, 0.000000, 0.707107)",
+      "scale": "(100.000000, 100.000000, 100.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-822508651-0",
+      "position": "(1.900000, 0.015000, -1.700000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(0.650000, 0.015000, 0.650000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1355452886-0",
+      "position": "(1.900000, 0.035000, -1.700000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-546435086-0",
+      "position": "(1.900000, 0.050000, -1.700000)",
+      "rotation": "(0.707107, 0.000000, 0.000000, 0.707107)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-902761027-0",
+      "position": "(0.000000, 0.000000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1372773434-0",
+      "position": "(0.000000, 1.400000, -3.195000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(6.350000, 2.800000, 0.012000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-2115400571-0",
+      "position": "(0.000000, 1.400000, 3.195000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(6.350000, 2.800000, 0.012000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1393161842-0",
+      "position": "(-3.195000, 1.400000, -2.180000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(0.012000, 2.800000, 2.030000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1959920997-0",
+      "position": "(-3.195000, 1.400000, 2.180000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(0.012000, 2.800000, 2.030000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-657525595-0",
+      "position": "(-3.195000, 2.600000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(0.012000, 0.400000, 2.350000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1771603288-0",
+      "position": "(3.195000, 1.400000, -2.180000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(0.012000, 2.800000, 2.030000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-611348879-0",
+      "position": "(3.195000, 1.400000, 2.180000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(0.012000, 2.800000, 2.030000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1323543139-0",
+      "position": "(3.195000, 2.600000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(0.012000, 0.400000, 2.350000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1665512539-0",
+      "position": "(-0.038000, 2.500000, 3.120000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(0.001000, 0.001000, 0.001000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-126440851-0",
+      "position": "(0.000000, 2.170000, 0.650000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(0.001000, 0.001000, 0.001000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-623566082-0",
+      "position": "(0.000000, 0.000000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1105556380-0",
+      "position": "(0.000000, 0.270000, 0.450000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(0.001000, 0.001000, 0.001000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-50713034-0",
+      "position": "(0.000000, 0.000000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1525144033-0",
+      "position": "(0.000000, 0.000000, 0.800000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-516627490-0",
+      "position": "(0.000000, 1.250000, 0.180000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(0.001000, 0.001000, 0.001000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-2057769139-0",
+      "position": "(0.000000, 0.000000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-389660766-0",
+      "position": "(0.000000, 1.100000, 1.020000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-135896631-0",
+      "position": "(-1.700000, 0.000000, 2.450000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-6336534747790411377-1332632172",
+      "position": "(0.000000, 0.000000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.211075, 1.104430, 0.713480)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-2781895530049531081-1332632172",
+      "position": "(-0.001878, 0.328068, 0.001775)",
+      "rotation": "(-0.707107, 0.000000, 0.000000, 0.707107)",
+      "scale": "(100.000000, 100.000000, 100.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-4437484504902518599-1332632172",
+      "position": "(-0.001878, 0.328068, 0.001775)",
+      "rotation": "(-0.707107, 0.000000, 0.000000, 0.707107)",
+      "scale": "(100.000000, 100.000000, 100.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-2001894237-0",
+      "position": "(0.000000, 0.680000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-440330666-0",
+      "position": "(-0.950000, 0.320000, -0.290000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1715413001-0",
+      "position": "(-0.950000, 0.320000, 0.290000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-235808608-0",
+      "position": "(0.950000, 0.320000, -0.290000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1761640483-0",
+      "position": "(0.950000, 0.320000, 0.290000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1160402422-0",
+      "position": "(0.000000, 1.300000, 0.590000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(0.001000, 0.001000, 0.001000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1497493726-0",
+      "position": "(0.000000, 0.000000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-2118867751-0",
+      "position": "(0.650000, 2.720000, 0.600000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(0.001000, 0.001000, 0.001000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1326778386-0",
+      "position": "(0.000000, 0.000000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-889080905-0",
+      "position": "(-220.000000, 0.000000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1262141787872016727-537762358",
+      "position": "(-0.550000, 0.730000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-8105180283001792840-537762358",
+      "position": "(0.000000, 0.000000, 0.000000)",
+      "rotation": "(0.000000, 1.000000, 0.000000, 0.000000)",
+      "scale": "(0.337001, 0.337001, 0.337001)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-6238499508406958771-537762358",
+      "position": "(-0.001940, 0.751009, 0.001803)",
+      "rotation": "(-0.707107, 0.000000, 0.000000, 0.707107)",
+      "scale": "(100.000000, 100.000000, 100.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1637649780021747508-537762358",
+      "position": "(-0.001940, 0.751009, 0.001803)",
+      "rotation": "(-0.707107, 0.000000, 0.000000, 0.707107)",
+      "scale": "(100.000000, 100.000000, 100.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-3949367555809203227-537762358",
+      "position": "(0.000000, 0.250000, 0.130000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-7925333407546773899-537762358",
+      "position": "(0.000000, 0.025000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-3045599129393264402-537762358",
+      "position": "(-0.300000, 0.250000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-2925385542113033688-537762358",
+      "position": "(0.300000, 0.250000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-5423112984313818381-537762358",
+      "position": "(0.000000, 0.180000, -0.200000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-2187842800266553852-537762358",
+      "position": "(0.000000, 0.000000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-8553152998171653942-537762358",
+      "position": "(0.000000, 0.000000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(0.150000, 0.018000, 0.150000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-5810267043454214498-537762358",
+      "position": "(0.000000, 0.140000, -0.240000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-777847387787045977-537762358",
+      "position": "(0.000000, 0.080000, -0.240000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1479415409316329300-537762358",
+      "position": "(0.000000, 0.000000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-4656418182072473530-537762358",
+      "position": "(0.000000, 0.620000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-2620220556179407808-537762358",
+      "position": "(0.000000, 0.550000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-9191204951515747289-1818900691",
+      "position": "(0.820000, 0.730000, 0.040000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(0.700000, 0.700000, 0.700000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-4595527684339729546-1818900691",
+      "position": "(0.000000, 0.000000, 0.000000)",
+      "rotation": "(0.000000, 1.000000, 0.000000, 0.000000)",
+      "scale": "(0.337030, 0.337030, 0.337030)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-6751233787232786121-1818900691",
+      "position": "(-0.001951, 0.449615, 0.002013)",
+      "rotation": "(-0.707107, 0.000000, 0.000000, 0.707107)",
+      "scale": "(100.000000, 100.000000, 100.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-6533091660555633933-1818900691",
+      "position": "(-0.001951, 0.449615, 0.002013)",
+      "rotation": "(-0.707107, 0.000000, 0.000000, 0.707107)",
+      "scale": "(100.000000, 100.000000, 100.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-8474516735905853394-1818900691",
+      "position": "(0.000000, 0.025000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-2660787601730661365-1818900691",
+      "position": "(-0.300000, 0.160000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-5580952382707855177-1818900691",
+      "position": "(0.000000, 0.160000, -0.230000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-9205323585547055881-1818900691",
+      "position": "(0.300000, 0.160000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-4123153424544160488-1818900691",
+      "position": "(0.000000, 0.160000, 0.230000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-8635447194367052516-1818900691",
+      "position": "(0.000000, 0.340000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-3767570370587376460-1818900691",
+      "position": "(0.000000, 0.000000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-7269781572177644505-1818900691",
+      "position": "(0.000000, 0.000000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(0.340000, 0.018000, 0.260000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-8159034957999834204-1818900691",
+      "position": "(0.000000, 0.140000, -0.240000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-4739103735231344701-1818900691",
+      "position": "(0.000000, 0.080000, -0.240000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-9212004591957519233-1818900691",
+      "position": "(0.000000, 0.000000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-9023489288990706358-1818900691",
+      "position": "(0.000000, 0.620000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-8200767293719617042-1818900691",
+      "position": "(0.000000, 0.550000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-627527427-0",
+      "position": "(0.720000, 1.150000, 0.240000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(0.001000, 0.001000, 0.001000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1423349873-0",
+      "position": "(0.000000, 0.000000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-407834169-0",
+      "position": "(-0.550000, 0.810000, -0.340000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(0.001000, 0.001000, 0.001000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-592400767-0",
+      "position": "(0.000000, 0.000000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1757977604-0",
+      "position": "(0.020000, 0.730000, -0.100000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-8506596669256869380-1230249435",
+      "position": "(0.000008, 0.000000, -0.000007)",
+      "rotation": "(0.000000, 1.000000, 0.000000, 0.000042)",
+      "scale": "(0.116348, 0.116348, 0.116348)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1246690542971514398-1230249435",
+      "position": "(-0.001918, 0.445212, 0.000563)",
+      "rotation": "(-0.707107, 0.000000, 0.000000, 0.707107)",
+      "scale": "(100.000000, 100.000000, 100.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-2316061160545598469-1230249435",
+      "position": "(-0.001918, 0.445212, 0.000563)",
+      "rotation": "(-0.707107, 0.000000, 0.000000, 0.707107)",
+      "scale": "(100.000000, 100.000000, 100.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1952683850-0",
+      "position": "(-0.000002, 0.687595, 0.000001)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(8.594935, 8.594935, 8.594935)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1324692383-0",
+      "position": "(0.000000, 0.111800, -0.083000)",
+      "rotation": "(0.419863, 0.000000, 0.000000, 0.907588)",
+      "scale": "(0.001000, 0.001000, 0.001000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1674678308-0",
+      "position": "(0.000000, 0.000000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1082492441-0",
+      "position": "(0.370000, 0.730000, -0.100000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-8851004009357453117-151834643",
+      "position": "(0.000000, 0.000000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(0.115823, 0.115823, 0.115823)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-384082127407370844-151834643",
+      "position": "(-0.001930, 0.729508, 0.001631)",
+      "rotation": "(-0.707107, 0.000000, 0.000000, 0.707107)",
+      "scale": "(100.000000, 100.000000, 100.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-3679282358538410519-151834643",
+      "position": "(-0.001930, 0.729508, 0.001631)",
+      "rotation": "(-0.707107, 0.000000, 0.000000, 0.707107)",
+      "scale": "(100.000000, 100.000000, 100.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-2085740533-0",
+      "position": "(0.000001, 0.690712, 0.000001)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(8.633901, 8.633901, 8.633901)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-472174873-0",
+      "position": "(0.000000, 0.111000, -0.114000)",
+      "rotation": "(0.395586, 0.000000, 0.000000, 0.918429)",
+      "scale": "(0.001000, 0.001000, 0.001000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-2096774770-0",
+      "position": "(0.000000, 0.000000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-4685155854994580918-1152021784",
+      "position": "(0.000000, 0.000000, 0.000000)",
+      "rotation": "(0.000000, 1.000000, 0.000000, 0.000000)",
+      "scale": "(0.115859, 0.115859, 0.115859)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-8409103206289555303-1152021784",
+      "position": "(-0.001966, 0.459916, 0.001957)",
+      "rotation": "(-0.707107, 0.000000, 0.000000, 0.707107)",
+      "scale": "(100.000000, 100.000000, 100.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-3586128152048068762-1152021784",
+      "position": "(-0.001966, 0.459916, 0.001957)",
+      "rotation": "(-0.707107, 0.000000, 0.000000, 0.707107)",
+      "scale": "(100.000000, 100.000000, 100.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-999151412-0",
+      "position": "(0.000000, 2.040000, 0.623000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(0.001000, 0.001000, 0.001000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1581911960-0",
+      "position": "(0.000000, 0.000000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-847382497-0",
+      "position": "(0.000000, 2.040000, 0.615000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(0.001000, 0.001000, 0.001000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-149890534-0",
+      "position": "(1.700000, 0.000000, 2.450000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-6336534747790411377-185136252",
+      "position": "(0.000000, 0.000000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.211075, 1.104430, 0.713480)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-2781895530049531081-185136252",
+      "position": "(-0.001878, 0.328068, 0.001775)",
+      "rotation": "(-0.707107, 0.000000, 0.000000, 0.707107)",
+      "scale": "(100.000000, 100.000000, 100.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-4437484504902518599-185136252",
+      "position": "(-0.001878, 0.328068, 0.001775)",
+      "rotation": "(-0.707107, 0.000000, 0.000000, 0.707107)",
+      "scale": "(100.000000, 100.000000, 100.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1645598738-0",
+      "position": "(0.000000, 0.680000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1467848912-0",
+      "position": "(-0.950000, 0.320000, -0.290000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1786265209-0",
+      "position": "(-0.950000, 0.320000, 0.290000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1012582728-0",
+      "position": "(0.950000, 0.320000, -0.290000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-820029351-0",
+      "position": "(0.950000, 0.320000, 0.290000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-298895130-0",
+      "position": "(0.000000, 1.300000, 0.590000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(0.001000, 0.001000, 0.001000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-785031808-0",
+      "position": "(0.000000, 0.000000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-458809864-0",
+      "position": "(0.650000, 2.720000, 0.600000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(0.001000, 0.001000, 0.001000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-533450306-0",
+      "position": "(0.000000, 0.000000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1432486495-0",
+      "position": "(-220.000000, 0.000000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-307080054493071742-19799860",
+      "position": "(-0.300000, 0.730000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-4840851301679508202-19799860",
+      "position": "(0.000000, 0.000000, 0.000000)",
+      "rotation": "(0.000000, 1.000000, 0.000000, 0.000000)",
+      "scale": "(0.336997, 0.336997, 0.336997)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-5839555597927609303-19799860",
+      "position": "(-0.001921, 0.651200, 0.001562)",
+      "rotation": "(-0.707107, 0.000000, 0.000000, 0.707107)",
+      "scale": "(100.000000, 100.000000, 100.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-691768940567469237-19799860",
+      "position": "(-0.001921, 0.651200, 0.001562)",
+      "rotation": "(-0.707107, 0.000000, 0.000000, 0.707107)",
+      "scale": "(100.000000, 100.000000, 100.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-5894779133804210652-19799860",
+      "position": "(0.000000, 0.215000, 0.130000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-5944535228666206435-19799860",
+      "position": "(0.000000, 0.025000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-2712693670124523239-19799860",
+      "position": "(-0.300000, 0.215000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-826064759676857837-19799860",
+      "position": "(0.300000, 0.215000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-7805873717587140178-19799860",
+      "position": "(-0.170000, 0.200000, -0.200000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-212710737473231977-19799860",
+      "position": "(0.000000, 0.000000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-2334935177650321629-19799860",
+      "position": "(0.000000, 0.000000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(0.150000, 0.018000, 0.150000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-4109390104664004313-19799860",
+      "position": "(0.170000, 0.140000, -0.240000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-4690286509268373087-19799860",
+      "position": "(0.170000, 0.140000, -0.240000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-2865262069895973704-19799860",
+      "position": "(0.000000, 0.000000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-6937249025370925082-19799860",
+      "position": "(0.000000, 0.000000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-3324208658754003855-19799860",
+      "position": "(0.000000, 0.620000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-5649380861018566830-19799860",
+      "position": "(0.000000, 0.550000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-792554580-0",
+      "position": "(0.530000, 0.730000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-8851004009357453117-1029902085",
+      "position": "(-0.000023, -0.007000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(0.293274, 0.246507, 0.115823)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-384082127407370844-1029902085",
+      "position": "(0.002182, 0.729508, -0.001307)",
+      "rotation": "(0.015307, -0.706941, -0.706941, -0.015307)",
+      "scale": "(100.000000, 100.000000, 100.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-3679282358538410519-1029902085",
+      "position": "(-0.001930, 0.729508, 0.001631)",
+      "rotation": "(-0.707107, 0.000000, 0.000000, 0.707107)",
+      "scale": "(100.000000, 100.000000, 100.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1523680433-0",
+      "position": "(0.000004, 0.690712, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(8.633901, 8.633901, 8.633901)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-310630068-0",
+      "position": "(0.007900, 0.230300, -0.140000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(0.000399, 0.000399, 0.000399)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-791908586-0",
+      "position": "(0.000000, 0.000000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1199189337-0",
+      "position": "(0.000000, 2.040000, 0.623000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(0.001000, 0.001000, 0.001000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1701081799-0",
+      "position": "(0.000000, 0.000000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1120029592-0",
+      "position": "(0.000000, 2.040000, 0.615000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(0.001000, 0.001000, 0.001000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-779030563-0",
+      "position": "(1.700000, 0.000000, -2.450000)",
+      "rotation": "(0.000000, 1.000000, 0.000000, 0.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-6336534747790411377-226077741",
+      "position": "(0.000000, 0.000000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.211075, 1.104430, 0.713480)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-2781895530049531081-226077741",
+      "position": "(-0.001878, 0.328068, 0.001775)",
+      "rotation": "(-0.707107, 0.000000, 0.000000, 0.707107)",
+      "scale": "(100.000000, 100.000000, 100.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-4437484504902518599-226077741",
+      "position": "(-0.001878, 0.328068, 0.001775)",
+      "rotation": "(-0.707107, 0.000000, 0.000000, 0.707107)",
+      "scale": "(100.000000, 100.000000, 100.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1544909399-0",
+      "position": "(0.000000, 0.680000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-927110467-0",
+      "position": "(-0.950000, 0.320000, -0.290000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1499721708-0",
+      "position": "(-0.950000, 0.320000, 0.290000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1346652552-0",
+      "position": "(0.950000, 0.320000, -0.290000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1091913010-0",
+      "position": "(0.950000, 0.320000, 0.290000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1375318480-0",
+      "position": "(0.000000, 1.300000, 0.590000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(0.001000, 0.001000, 0.001000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-641584279-0",
+      "position": "(0.000000, 0.000000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-9191204951515747289-2095045437",
+      "position": "(0.000000, 0.730000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-4595527684339729546-2095045437",
+      "position": "(0.000000, 0.000000, 0.000000)",
+      "rotation": "(0.000000, 1.000000, 0.000000, 0.000000)",
+      "scale": "(0.337030, 0.337030, 0.337030)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-6751233787232786121-2095045437",
+      "position": "(-0.001951, 0.449615, 0.002013)",
+      "rotation": "(-0.707107, 0.000000, 0.000000, 0.707107)",
+      "scale": "(100.000000, 100.000000, 100.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-6533091660555633933-2095045437",
+      "position": "(-0.001951, 0.449615, 0.002013)",
+      "rotation": "(-0.707107, 0.000000, 0.000000, 0.707107)",
+      "scale": "(100.000000, 100.000000, 100.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-8474516735905853394-2095045437",
+      "position": "(0.000000, 0.025000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-2660787601730661365-2095045437",
+      "position": "(-0.300000, 0.160000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-5580952382707855177-2095045437",
+      "position": "(0.000000, 0.160000, -0.230000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-9205323585547055881-2095045437",
+      "position": "(0.300000, 0.160000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-4123153424544160488-2095045437",
+      "position": "(0.000000, 0.160000, 0.230000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-8635447194367052516-2095045437",
+      "position": "(0.000000, 0.340000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-3767570370587376460-2095045437",
+      "position": "(0.000000, 0.000000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-7269781572177644505-2095045437",
+      "position": "(0.000000, 0.000000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(0.340000, 0.018000, 0.260000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-8159034957999834204-2095045437",
+      "position": "(0.000000, 0.140000, -0.240000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-4739103735231344701-2095045437",
+      "position": "(0.000000, 0.080000, -0.240000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-9212004591957519233-2095045437",
+      "position": "(0.000000, 0.000000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-9023489288990706358-2095045437",
+      "position": "(0.000000, 0.620000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-8200767293719617042-2095045437",
+      "position": "(0.000000, 0.550000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1614623335-0",
+      "position": "(-0.019200, 0.790000, -0.350000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(0.001000, 0.001000, 0.001000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-123917377-0",
+      "position": "(0.000000, 0.000000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1638480766-0",
+      "position": "(0.000000, 2.040000, 0.615000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(0.001000, 0.001000, 0.001000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-95365011-0",
+      "position": "(-1.700000, 0.000000, -2.450000)",
+      "rotation": "(0.000000, 1.000000, 0.000000, 0.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-6336534747790411377-584221172",
+      "position": "(0.000000, 0.000000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.211075, 1.104430, 0.713480)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-2781895530049531081-584221172",
+      "position": "(-0.001878, 0.328068, 0.001775)",
+      "rotation": "(-0.707107, 0.000000, 0.000000, 0.707107)",
+      "scale": "(100.000000, 100.000000, 100.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-4437484504902518599-584221172",
+      "position": "(-0.001878, 0.328068, 0.001775)",
+      "rotation": "(-0.707107, 0.000000, 0.000000, 0.707107)",
+      "scale": "(100.000000, 100.000000, 100.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-697209497-0",
+      "position": "(0.000000, 0.680000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-80506501-0",
+      "position": "(-0.950000, 0.320000, -0.290000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1231643868-0",
+      "position": "(-0.950000, 0.320000, 0.290000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-6659351-0",
+      "position": "(0.950000, 0.320000, -0.290000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-284668679-0",
+      "position": "(0.950000, 0.320000, 0.290000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-2137441390-0",
+      "position": "(0.000000, 1.300000, 0.590000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(0.001000, 0.001000, 0.001000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1259246955-0",
+      "position": "(0.000000, 0.000000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-9191204951515747289-1202643103",
+      "position": "(0.000000, 0.730000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-4595527684339729546-1202643103",
+      "position": "(0.000000, 0.000000, 0.000000)",
+      "rotation": "(0.000000, 1.000000, 0.000000, 0.000000)",
+      "scale": "(0.337030, 0.337030, 0.337030)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-6751233787232786121-1202643103",
+      "position": "(-0.001951, 0.449615, 0.002013)",
+      "rotation": "(-0.707107, 0.000000, 0.000000, 0.707107)",
+      "scale": "(100.000000, 100.000000, 100.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-6533091660555633933-1202643103",
+      "position": "(-0.001951, 0.449615, 0.002013)",
+      "rotation": "(-0.707107, 0.000000, 0.000000, 0.707107)",
+      "scale": "(100.000000, 100.000000, 100.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-8474516735905853394-1202643103",
+      "position": "(0.000000, 0.025000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-2660787601730661365-1202643103",
+      "position": "(-0.300000, 0.160000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-5580952382707855177-1202643103",
+      "position": "(0.000000, 0.160000, -0.230000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-9205323585547055881-1202643103",
+      "position": "(0.300000, 0.160000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-4123153424544160488-1202643103",
+      "position": "(0.000000, 0.160000, 0.230000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-8635447194367052516-1202643103",
+      "position": "(0.000000, 0.340000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-3767570370587376460-1202643103",
+      "position": "(0.000000, 0.000000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-7269781572177644505-1202643103",
+      "position": "(0.000000, 0.000000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(0.340000, 0.018000, 0.260000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-8159034957999834204-1202643103",
+      "position": "(0.000000, 0.140000, -0.240000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-4739103735231344701-1202643103",
+      "position": "(0.000000, 0.080000, -0.240000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-9212004591957519233-1202643103",
+      "position": "(0.000000, 0.000000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-9023489288990706358-1202643103",
+      "position": "(0.000000, 0.620000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-8200767293719617042-1202643103",
+      "position": "(0.000000, 0.550000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1782340836-0",
+      "position": "(-0.020000, 0.827000, -0.350000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(0.001000, 0.001000, 0.001000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1463603539-0",
+      "position": "(0.000000, 0.000000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-2032884864-0",
+      "position": "(0.000000, 2.040000, 0.615000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(0.001000, 0.001000, 0.001000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-3787936948130705706-87784734",
+      "position": "(2.967000, 0.000000, 1.386000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(0.535342, 0.535342, 0.535342)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-8064096752716427443-87784734",
+      "position": "(-0.006489, 0.000000, 0.032723)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-4192240419301162074-890900606",
+      "position": "(-2.950000, 0.000000, -1.550000)",
+      "rotation": "(0.000000, 0.707107, 0.000000, 0.707107)",
+      "scale": "(0.412500, 0.412500, 0.412500)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1191163465707125434-890900606",
+      "position": "(0.000000, 0.100000, -0.250000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-464266300-0",
+      "position": "(0.000000, 1.600000, -1.500000)",
+      "rotation": "(0.000000, 1.000000, 0.000000, 0.000000)",
+      "scale": "(0.001000, 0.001000, 0.001000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-649936032-0",
+      "position": "(0.000000, 0.000000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-65745359-0",
+      "position": "(1.900000, 0.060000, -1.700000)",
+      "rotation": "(0.707107, 0.000000, 0.000000, 0.707107)",
+      "scale": "(0.001000, 0.001000, 0.001000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-2094696429-0",
+      "position": "(0.000000, 0.000000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1954925206-0",
+      "position": "(-3.155000, 1.950000, 2.030000)",
+      "rotation": "(0.000000, -0.707107, 0.000000, 0.707107)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1884338701-0",
+      "position": "(0.000000, 0.000000, 0.008000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(0.001000, 0.001000, 0.001000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1470893292-0",
+      "position": "(0.000000, 0.000000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1085907794-0",
+      "position": "(0.000000, 0.000000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(0.001000, 0.001000, 0.001000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1109974829-0",
+      "position": "(0.000000, -0.620000, -0.020000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(0.001000, 0.001000, 0.001000)"
+    },
+    {
+      "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-622878566-0",
+      "position": "(0.000000, -4.000000, 0.000000)",
+      "rotation": "(0.000000, 0.000000, 0.000000, 1.000000)",
+      "scale": "(1.000000, 1.000000, 1.000000)"
+    }
+  ]
+}

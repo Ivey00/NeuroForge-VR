@@ -12,7 +12,7 @@ namespace NeuroForge.Laboratory
             var image=go.GetComponent<Image>();image.sprite=rounded;image.type=Image.Type.Sliced;image.pixelsPerUnitMultiplier=.3f;image.color=background;image.raycastTarget=false;
             var label=new GameObject("Padded bold label",typeof(RectTransform),typeof(TextMeshProUGUI));label.transform.SetParent(go.transform,false);
             var text=label.GetComponent<TextMeshProUGUI>();text.rectTransform.anchorMin=Vector2.zero;text.rectTransform.anchorMax=Vector2.one;text.rectTransform.offsetMin=new Vector2(14,10);text.rectTransform.offsetMax=new Vector2(-14,-10);
-            text.font=TMP_Settings.defaultFontAsset;text.text=value;text.fontSize=font*1000;text.fontStyle=FontStyles.Bold;text.fontWeight=FontWeight.Bold;text.color=new Color(.045f,.20f,.19f);text.alignment=TextAlignmentOptions.Center;text.raycastTarget=false;text.enableWordWrapping=true;text.overflowMode=TextOverflowModes.Truncate;return text;
+            text.font=TMP_Settings.defaultFontAsset;text.text=value;text.fontSize=font*1000;text.fontStyle=FontStyles.Bold;text.fontWeight=FontWeight.Bold;text.color=new Color(64/255f,36/255f,102/255f);text.alignment=TextAlignmentOptions.Center;text.raycastTarget=false;text.enableWordWrapping=true;text.overflowMode=TextOverflowModes.Truncate;return text;
         }
     }
 }

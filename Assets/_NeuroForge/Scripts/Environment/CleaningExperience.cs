@@ -18,6 +18,9 @@ namespace NeuroForge.Laboratory
         public GameObject rowTray;
         public Sprite rounded;
         public Material cubeMaterial,activeMaterial,quietMaterial;
+        [Header("Cleaning room palette")]
+        public Color lightPurple=new Color(233/255f,221/255f,1);
+        public Color purple=new Color(167/255f,139/255f,250/255f);
         public CleaningRowSettings rowInteraction=new CleaningRowSettings();
         public TMP_Text[] instructions,codes,checks;
         public Renderer[] stationLights;
@@ -33,7 +36,7 @@ namespace NeuroForge.Laboratory
         readonly Dictionary<int,Transform> rowHomes=new Dictionary<int,Transform>();
         readonly Queue<KeyValuePair<CleaningSocket,CleaningPiece>> pending=new Queue<KeyValuePair<CleaningSocket,CleaningPiece>>();
         CleaningPiece stationCube;CleaningSocket stationSocket;int shownStage=-2;
-        static readonly Color Cream=new Color(1,.961f,.894f),Mint=new Color(.835f,.949f,.89f),Coral=new Color(.937f,.588f,.486f);
+        static readonly Color Cream=new Color(1,.961f,.894f);
         public static readonly string[] Python={"df[\"Absences\"] = df[\"Absences\"].fillna(df[\"Absences\"].mean())","value = float(value.replace(\",\", \".\"))","df = df.drop_duplicates()","df = df[df[\"Heures d'étude\"].between(0, 24)]"};
         void Awake(){Practice=new CleaningPractice();BuildFrame();state.onImported.AddListener(Refresh);Refresh();}
         void OnDestroy(){if(state)state.onImported.RemoveListener(Refresh);}
@@ -54,7 +57,7 @@ namespace NeuroForge.Laboratory
         void BuildFrame()
         {
             string[] headers={"# / ROW","STUDY HOURS","ABSENCES","RESULT"};float[] x={-.45f,-.17f,.11f,.39f};
-            for(int c=0;c<4;c++)CleaningUI.Panel(frame,headers[c],headers[c],new Vector3(x[c],2.02f,-.18f),new Vector2(.27f,.14f),rounded,Mint,.026f);
+            for(int c=0;c<4;c++)CleaningUI.Panel(frame,headers[c],headers[c],new Vector3(x[c],2.02f,-.18f),new Vector2(.27f,.14f),rounded,lightPurple,.026f);
             for(int n=0;n<Practice.Records.Count;n++)
             {
                 int id=Practice.Records[n].Id;var home=Empty(frame,"Record home "+id,new Vector3(0,RowTop-n*RowStep,0));rowHomes.Add(id,home);
@@ -64,7 +67,7 @@ namespace NeuroForge.Laboratory
                 var attach=Empty(go.transform,"GrabAttachPoint",new Vector3(0,.04f,0));row.Grab.attachTransform=attach;row.Grab.useDynamicAttach=false;row.Grab.trackScale=true;row.Grab.addDefaultGrabTransformers=false;row.Grab.movementType=XRBaseInteractable.MovementType.Kinematic;row.Grab.attachEaseInTime=0;
                 row.rowCarry=go.AddComponent<CleaningRowCarry>();row.rowCarry.Configure();row.Grab.AddSingleGrabTransformer(row.rowCarry);
                 row.label=CleaningUI.Panel(go.transform,"Non-editable row index",id.ToString(),new Vector3(-.45f,.06f,-.15f),new Vector2(.22f,.10f),rounded,Cream,.045f);
-                CleaningUI.Panel(go.transform,"Grab row handle","ROW",new Vector3(-.67f,.03f,-.14f),new Vector2(.20f,.10f),rounded,Coral,.028f);
+                CleaningUI.Panel(go.transform,"Grab row handle","ROW",new Vector3(-.67f,.03f,-.14f),new Vector2(.20f,.10f),rounded,purple,.028f);
                 for(int c=0;c<3;c++)
                 {
                     var cell=Empty(go.transform,"Cell home "+c,new Vector3(x[c+1],.065f,-.015f));var cube=GameObject.CreatePrimitive(PrimitiveType.Cube);cube.name="Record "+id+" column "+c;cube.transform.SetParent(frame,false);cube.transform.SetPositionAndRotation(cell.position,cell.rotation);cube.transform.localScale=new Vector3(.235f,.091f,.14f);cube.GetComponent<Renderer>().sharedMaterial=cubeMaterial;
@@ -142,11 +145,11 @@ namespace NeuroForge.Laboratory
             for(int i=0;i<4;i++)
             {
                 var check=LabelAt(checks,i);
-                SetLabel(check,stage>i?"<color=#216D65>FIXED!</color>":stage==i?"LET'S FIX IT!":"UP NEXT");
+                SetLabel(check,stage>i?"<color=#402466>FIXED!</color>":stage==i?"LET'S FIX IT!":"UP NEXT");
                 if(completedIcons!=null && i<completedIcons.Length && completedIcons[i])completedIcons[i].enabled=stage>i;
                 // Decorative bulbs may be removed during authored layout edits.
                 if(stationLights!=null && i<stationLights.Length && stationLights[i])stationLights[i].sharedMaterial=stage==i?activeMaterial:quietMaterial;
-                var background=check && check.transform.parent?check.transform.parent.GetComponent<Image>():null;if(background)background.color=stage==i?new Color(1,.84f,.35f):stage>i?Mint:Cream;
+                var background=check && check.transform.parent?check.transform.parent.GetComponent<Image>():null;if(background)background.color=stage==i?new Color(1,.84f,.35f):stage>i?lightPurple:Cream;
             }
             foreach(var control in GetComponentsInChildren<CleaningControl>(true)){var button=control.GetComponent<Button>();if(button)button.interactable=CanOperate(control.action);}
             SetLabel(LabelAt(instructions,0),stage>0?"Gap fixed!":Practice.PendingRecord>=0?"New number ready! Pop it back in its empty cell.":stationCube && stationCube.Docked?"Pick MEAN or MEDIAN to fill the gap!":illustratedInstructions?"A number is missing! Bring None to REPAIR.\nOr recycle its whole ROW.":"A number is missing! Put the None cube in REPAIR.\nChoose MEAN or MEDIAN — or recycle its whole ROW.");

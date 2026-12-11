@@ -1754,8 +1754,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4281348875
-  m_fontColor: {r: 0.045, g: 0.2, b: 0.19, a: 1}
+    rgba: 4284884032
+  m_fontColor: {r: 0.2509804, g: 0.14117648, b: 0.4, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -2068,7 +2068,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 1622375f2eb0a684bb32bff8733c116a, type: 2}
+  - {fileID: 2100000, guid: b43ac707d1dd67c41b1af93a8179a20b, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -2494,7 +2494,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 0.8352941, g: 0.9490196, b: 0.8901961, a: 1}
+  m_Color: {r: 0.9137255, g: 0.8666667, b: 1, a: 1}
   m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -5698,7 +5698,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 0.8352941, g: 0.9490196, b: 0.8901961, a: 1}
+  m_Color: {r: 0.9137255, g: 0.8666667, b: 1, a: 1}
   m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -11565,7 +11565,7 @@ MonoBehaviour:
   m_fontColor32:
     serializedVersion: 2
     rgba: 4279044867
-  m_fontColor: {r: 0.012, g: 0.045, b: 0.05, a: 1}
+  m_fontColor: {r: 0.2509804, g: 0.14117648, b: 0.4, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -14081,7 +14081,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 96901237093eace4b91bfd28ce7b4ac7, type: 2}
+  - {fileID: 2100000, guid: 6a5855cabff4748469dc5cb347848be7, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -14779,7 +14779,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 96901237093eace4b91bfd28ce7b4ac7, type: 2}
+  - {fileID: 2100000, guid: 6a5855cabff4748469dc5cb347848be7, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -15782,7 +15782,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 0.1137255, g: 0.45882356, b: 0.44705886, a: 1}
+  m_Color: {r: 0.2509804, g: 0.14117648, b: 0.4, a: 1}
   m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -16635,7 +16635,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 96901237093eace4b91bfd28ce7b4ac7, type: 2}
+  - {fileID: 2100000, guid: 6a5855cabff4748469dc5cb347848be7, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -17552,7 +17552,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 0.8352941, g: 0.9490196, b: 0.8901961, a: 1}
+  m_Color: {r: 0.9137255, g: 0.8666667, b: 1, a: 1}
   m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -19943,7 +19943,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 0.9372549, g: 0.5882353, b: 0.4862745, a: 1}
+  m_Color: {r: 0.654902, g: 0.54509807, b: 0.98039216, a: 1}
   m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -20204,8 +20204,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4281348875
-  m_fontColor: {r: 0.045, g: 0.2, b: 0.19, a: 1}
+    rgba: 4284884032
+  m_fontColor: {r: 0.2509804, g: 0.14117648, b: 0.4, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -21171,7 +21171,7 @@ MonoBehaviour:
   m_fontColor32:
     serializedVersion: 2
     rgba: 4279044867
-  m_fontColor: {r: 0.012, g: 0.045, b: 0.05, a: 1}
+  m_fontColor: {r: 0.2509804, g: 0.14117648, b: 0.4, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -23397,8 +23397,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4281348875
-  m_fontColor: {r: 0.045, g: 0.2, b: 0.19, a: 1}
+    rgba: 4284884032
+  m_fontColor: {r: 0.2509804, g: 0.14117648, b: 0.4, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -23512,8 +23512,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4281348875
-  m_fontColor: {r: 0.045, g: 0.2, b: 0.19, a: 1}
+    rgba: 4284884032
+  m_fontColor: {r: 0.2509804, g: 0.14117648, b: 0.4, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -24167,7 +24167,7 @@ MonoBehaviour:
   m_fontColor32:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontColor: {r: 0.045, g: 0.2, b: 0.19, a: 1}
+  m_fontColor: {r: 0.2509804, g: 0.14117648, b: 0.4, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -24493,7 +24493,7 @@ MonoBehaviour:
   m_fontColor32:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontColor: {r: 0.045, g: 0.2, b: 0.19, a: 1}
+  m_fontColor: {r: 0.2509804, g: 0.14117648, b: 0.4, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -27824,7 +27824,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 1622375f2eb0a684bb32bff8733c116a, type: 2}
+  - {fileID: 2100000, guid: b43ac707d1dd67c41b1af93a8179a20b, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -27902,7 +27902,7 @@ MonoBehaviour:
   m_fontColor32:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontColor: {r: 0.045, g: 0.2, b: 0.19, a: 1}
+  m_fontColor: {r: 0.2509804, g: 0.14117648, b: 0.4, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -28392,7 +28392,7 @@ MonoBehaviour:
   m_fontColor32:
     serializedVersion: 2
     rgba: 4281348875
-  m_fontColor: {r: 0.045, g: 0.2, b: 0.19, a: 1}
+  m_fontColor: {r: 0.2509804, g: 0.14117648, b: 0.4, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -29797,7 +29797,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 5942ce030ee3fb74087d83c5f71592da, type: 2}
+  - {fileID: 2100000, guid: 6a5855cabff4748469dc5cb347848be7, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -31805,7 +31805,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 0.13, g: 0.43, b: 0.4, a: 1}
+  m_Color: {r: 0.2509804, g: 0.14117648, b: 0.4, a: 1}
   m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -32609,9 +32609,11 @@ MonoBehaviour:
   formatOutput: {fileID: 19799861}
   rowTray: {fileID: 7992944462743143312, guid: 414fd46ed90ec574281a36a13dd71c05, type: 3}
   rounded: {fileID: 21300000, guid: affa059594145a843b81788037b4ee21, type: 3}
-  cubeMaterial: {fileID: 2100000, guid: 3561fd9b9c3dbe0469742bf1dbb74ecb, type: 2}
+  cubeMaterial: {fileID: 2100000, guid: b43ac707d1dd67c41b1af93a8179a20b, type: 2}
   activeMaterial: {fileID: 2100000, guid: 98c6dca2a2647074789c962ec22c4ef3, type: 2}
-  quietMaterial: {fileID: 2100000, guid: 5e8b6a317753ecc4999d354ae7e3dd56, type: 2}
+  quietMaterial: {fileID: 2100000, guid: c0366e6157ccc2e4dafb27a63158188e, type: 2}
+  lightPurple: {r: 0.9137255, g: 0.8666667, b: 1, a: 1}
+  purple: {r: 0.654902, g: 0.54509807, b: 0.98039216, a: 1}
   rowInteraction:
     controllerDistance: 0.45
     heldScale: 0.6
@@ -34985,7 +34987,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 1622375f2eb0a684bb32bff8733c116a, type: 2}
+  - {fileID: 2100000, guid: b43ac707d1dd67c41b1af93a8179a20b, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -37887,7 +37889,7 @@ MonoBehaviour:
   m_fontColor32:
     serializedVersion: 2
     rgba: 4279044867
-  m_fontColor: {r: 0.012, g: 0.045, b: 0.05, a: 1}
+  m_fontColor: {r: 0.2509804, g: 0.14117648, b: 0.4, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -41047,7 +41049,7 @@ MonoBehaviour:
   m_fontColor32:
     serializedVersion: 2
     rgba: 4279044867
-  m_fontColor: {r: 0.012, g: 0.045, b: 0.05, a: 1}
+  m_fontColor: {r: 0.2509804, g: 0.14117648, b: 0.4, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -47218,7 +47220,7 @@ MonoBehaviour:
   m_fontColor32:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontColor: {r: 0.045, g: 0.2, b: 0.19, a: 1}
+  m_fontColor: {r: 0.2509804, g: 0.14117648, b: 0.4, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -49050,8 +49052,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4281348875
-  m_fontColor: {r: 0.045, g: 0.2, b: 0.19, a: 1}
+    rgba: 4284884032
+  m_fontColor: {r: 0.2509804, g: 0.14117648, b: 0.4, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -51117,7 +51119,7 @@ MonoBehaviour:
   m_fontColor32:
     serializedVersion: 2
     rgba: 4279044867
-  m_fontColor: {r: 0.012, g: 0.045, b: 0.05, a: 1}
+  m_fontColor: {r: 0.2509804, g: 0.14117648, b: 0.4, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -52389,7 +52391,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 96901237093eace4b91bfd28ce7b4ac7, type: 2}
+  - {fileID: 2100000, guid: 6a5855cabff4748469dc5cb347848be7, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -52488,7 +52490,7 @@ MonoBehaviour:
   m_fontColor32:
     serializedVersion: 2
     rgba: 4281348875
-  m_fontColor: {r: 0.045, g: 0.2, b: 0.19, a: 1}
+  m_fontColor: {r: 0.2509804, g: 0.14117648, b: 0.4, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -52626,7 +52628,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 0.13, g: 0.43, b: 0.4, a: 1}
+  m_Color: {r: 0.2509804, g: 0.14117648, b: 0.4, a: 1}
   m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -53029,7 +53031,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 1622375f2eb0a684bb32bff8733c116a, type: 2}
+  - {fileID: 2100000, guid: b43ac707d1dd67c41b1af93a8179a20b, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -53978,7 +53980,7 @@ MonoBehaviour:
   m_fontColor32:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontColor: {r: 0.045, g: 0.2, b: 0.19, a: 1}
+  m_fontColor: {r: 0.2509804, g: 0.14117648, b: 0.4, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -54896,7 +54898,7 @@ MonoBehaviour:
   m_fontColor32:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontColor: {r: 0.045, g: 0.2, b: 0.19, a: 1}
+  m_fontColor: {r: 0.2509804, g: 0.14117648, b: 0.4, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -57358,7 +57360,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 1622375f2eb0a684bb32bff8733c116a, type: 2}
+  - {fileID: 2100000, guid: b43ac707d1dd67c41b1af93a8179a20b, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -58019,7 +58021,7 @@ MonoBehaviour:
   m_fontColor32:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontColor: {r: 0.045, g: 0.2, b: 0.19, a: 1}
+  m_fontColor: {r: 0.2509804, g: 0.14117648, b: 0.4, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -58236,7 +58238,7 @@ MonoBehaviour:
   m_fontColor32:
     serializedVersion: 2
     rgba: 4279044867
-  m_fontColor: {r: 0.012, g: 0.045, b: 0.05, a: 1}
+  m_fontColor: {r: 0.2509804, g: 0.14117648, b: 0.4, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -59333,7 +59335,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 0.54901963, g: 0.24313727, b: 0.19607845, a: 1}
+  m_Color: {r: 0.2509804, g: 0.14117648, b: 0.4, a: 1}
   m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -61016,7 +61018,7 @@ MonoBehaviour:
   m_fontColor32:
     serializedVersion: 2
     rgba: 4279044867
-  m_fontColor: {r: 0.012, g: 0.045, b: 0.05, a: 1}
+  m_fontColor: {r: 0.2509804, g: 0.14117648, b: 0.4, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -62149,7 +62151,7 @@ MonoBehaviour:
   m_fontColor32:
     serializedVersion: 2
     rgba: 4281348875
-  m_fontColor: {r: 0.045, g: 0.2, b: 0.19, a: 1}
+  m_fontColor: {r: 0.2509804, g: 0.14117648, b: 0.4, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -63438,7 +63440,7 @@ MonoBehaviour:
   m_fontColor32:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontColor: {r: 0.045, g: 0.2, b: 0.19, a: 1}
+  m_fontColor: {r: 0.2509804, g: 0.14117648, b: 0.4, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -64068,7 +64070,7 @@ MonoBehaviour:
   m_fontColor32:
     serializedVersion: 2
     rgba: 4279044867
-  m_fontColor: {r: 0.012, g: 0.045, b: 0.05, a: 1}
+  m_fontColor: {r: 0.2509804, g: 0.14117648, b: 0.4, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -65967,7 +65969,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 0.54901963, g: 0.24705884, b: 0.19607845, a: 1}
+  m_Color: {r: 0.2509804, g: 0.14117648, b: 0.4, a: 1}
   m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -66196,7 +66198,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 1622375f2eb0a684bb32bff8733c116a, type: 2}
+  - {fileID: 2100000, guid: b43ac707d1dd67c41b1af93a8179a20b, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -68470,7 +68472,7 @@ MonoBehaviour:
   m_fontColor32:
     serializedVersion: 2
     rgba: 4279044867
-  m_fontColor: {r: 0.012, g: 0.045, b: 0.05, a: 1}
+  m_fontColor: {r: 0.2509804, g: 0.14117648, b: 0.4, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -70265,7 +70267,7 @@ MonoBehaviour:
   m_fontColor32:
     serializedVersion: 2
     rgba: 4279044867
-  m_fontColor: {r: 0.012, g: 0.045, b: 0.05, a: 1}
+  m_fontColor: {r: 0.2509804, g: 0.14117648, b: 0.4, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -72713,7 +72715,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 5942ce030ee3fb74087d83c5f71592da, type: 2}
+  - {fileID: 2100000, guid: 6a5855cabff4748469dc5cb347848be7, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -76862,7 +76864,7 @@ MonoBehaviour:
   m_fontColor32:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontColor: {r: 0.045, g: 0.2, b: 0.19, a: 1}
+  m_fontColor: {r: 0.2509804, g: 0.14117648, b: 0.4, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -78464,8 +78466,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4281348875
-  m_fontColor: {r: 0.045, g: 0.2, b: 0.19, a: 1}
+    rgba: 4284884032
+  m_fontColor: {r: 0.2509804, g: 0.14117648, b: 0.4, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -78678,7 +78680,7 @@ MonoBehaviour:
   m_fontColor32:
     serializedVersion: 2
     rgba: 4281348875
-  m_fontColor: {r: 0.045, g: 0.2, b: 0.19, a: 1}
+  m_fontColor: {r: 0.2509804, g: 0.14117648, b: 0.4, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
