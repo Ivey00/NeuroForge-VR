@@ -111,9 +111,9 @@ namespace NeuroForge.Laboratory
         {
             if(!Ready || Busy || !stationCube || !stationCube.Docked || stationCube.Held || !stationSocket)return false;
             bool ok=action==2?Practice.ConvertFormat(stationCube.recordId,stationCube.column):Practice.Impute(stationCube.recordId,stationCube.column,action==1);
-            if(!ok)return false;stationCube.label.text=CleaningPractice.Display(Practice.Find(stationCube.recordId).Value(stationCube.column));
+            if(!ok)return false;SetLabel(stationCube.label,CleaningPractice.Display(Practice.Find(stationCube.recordId).Value(stationCube.column)));
             if(action==2)stationCube.Snap(formatOutput,false,.62f);
-            else codes[0].text=action==1?"df[\"Absences\"] = df[\"Absences\"].fillna(df[\"Absences\"].median())":Python[0];
+            else SetLabel(LabelAt(codes,0),action==1?"df[\"Absences\"] = df[\"Absences\"].fillna(df[\"Absences\"].median())":Python[0]);
             Refresh();return true;
         }
         IEnumerator Recycle(CleaningPiece row,CleaningSocket socket)
@@ -130,41 +130,44 @@ namespace NeuroForge.Laboratory
             for(int n=0;n<Practice.Records.Count;n++)rowHomes[Practice.Records[n].Id].localPosition=new Vector3(0,RowTop-n*RowStep,0);
             Busy=false;Refresh();
         }
+        // Authored instruction/status panels are optional: deleting a panel must not
+        // disable the dataset, station controls, completion or the next-room door.
+        static TMP_Text LabelAt(TMP_Text[] labels,int index)=>labels!=null && index<labels.Length?labels[index]:null;
+        static void SetLabel(TMP_Text label,string value){if(label)label.text=value;}
         public void Refresh()
         {
-            if(Practice==null || instructions==null || instructions.Length!=4)return;
+            if(Practice==null)return;
             int stage=Ready?Practice.Stage:-1;shownStage=stage;
-            progress.text=stage<0?"Complete DATA IMPORT first.":stage==4?"CLEANING COMPLETE — EDA is ready!":"STEP "+(stage+1)+" / 4 — follow the yellow station";
+            SetLabel(progress,stage<0?"Bring your data from the Import room!":stage==4?"All clean! Time to explore your data.":"MISSION "+(stage+1)+" / 4 — find the glowing station!");
             for(int i=0;i<4;i++)
             {
-                checks[i].text=stage>i?"<color=#216D65>DONE</color>":stage==i?"YOUR TURN":"NEXT";
+                var check=LabelAt(checks,i);
+                SetLabel(check,stage>i?"<color=#216D65>FIXED!</color>":stage==i?"LET'S FIX IT!":"UP NEXT");
                 if(completedIcons!=null && i<completedIcons.Length && completedIcons[i])completedIcons[i].enabled=stage>i;
                 // Decorative bulbs may be removed during authored layout edits.
                 if(stationLights!=null && i<stationLights.Length && stationLights[i])stationLights[i].sharedMaterial=stage==i?activeMaterial:quietMaterial;
-                var background=checks[i].transform.parent.GetComponent<Image>();if(background)background.color=stage==i?new Color(1,.84f,.35f):stage>i?Mint:Cream;
+                var background=check && check.transform.parent?check.transform.parent.GetComponent<Image>():null;if(background)background.color=stage==i?new Color(1,.84f,.35f):stage>i?Mint:Cream;
             }
             foreach(var control in GetComponentsInChildren<CleaningControl>(true)){var button=control.GetComponent<Button>();if(button)button.interactable=CanOperate(control.action);}
-            instructions[0].text=stage>0?"Missing values fixed!":Practice.PendingRecord>=0?"Return the corrected cube to its original cell.":stationCube && stationCube.Docked?"Press MEAN or MEDIAN.":"Grab the None cube. Place it in the repair slot.\nOr recycle its whole incomplete row.";
-            instructions[1].text=stage>1?"Numbers ready!":Practice.Stage==1 && Practice.PendingRecord>=0?"Collect the corrected cube from OUTPUT.\nReturn it to its original cell.":Practice.Stage==1 && stationCube && stationCube.Docked?"Press COMMA → DOT.":Practice.Stage==1 && Pieces.Any(p=>p.recordId==5 && p.column==0 && p.Held)?"Place the cube in the INPUT slot.":"Grab the \"8,0\" cube.\nPlace it in the INPUT slot.";
-            instructions[2].text=stage>2?"One copy of each record kept!":"Find matching records. Recycle ONE row\nfrom EACH matching pair using ROW.\n"+Practice.DuplicateExtras+" extra record(s) left.";
-            instructions[3].text=stage>3?"Invalid hours removed!":"60 hours in one day is impossible!\nRecycle that whole row.\nAn unusual value is not always an error.";
-            if(illustratedInstructions)
-            {
-                instructions[0].text=stage>0?"DONE — missing values fixed!":Practice.PendingRecord>=0?"Return the corrected cube to its cell.":stationCube && stationCube.Docked?"Choose MEAN or MEDIAN.":"Bring None to REPAIR — or recycle its ROW.";
-                instructions[1].text=stage>1?"DONE — numeric format fixed!":Practice.Stage==1 && Practice.PendingRecord>=0?"Collect OUTPUT and return it to its cell.":Practice.Stage==1 && stationCube && stationCube.Docked?"Press COMMA → DOT.":"Bring \"8,0\" to INPUT.";
-                instructions[2].text=stage>2?"DONE — one copy of each record kept!":Practice.DuplicateExtras+" extra record(s) — recycle a matching ROW.";
-                instructions[3].text=stage>3?"DONE — impossible hours removed!":"Recycle the ROW with 60 hours in one day.";
-            }
+            SetLabel(LabelAt(instructions,0),stage>0?"Gap fixed!":Practice.PendingRecord>=0?"New number ready! Pop it back in its empty cell.":stationCube && stationCube.Docked?"Pick MEAN or MEDIAN to fill the gap!":illustratedInstructions?"A number is missing! Bring None to REPAIR.\nOr recycle its whole ROW.":"A number is missing! Put the None cube in REPAIR.\nChoose MEAN or MEDIAN — or recycle its whole ROW.");
+            SetLabel(LabelAt(instructions,1),stage>1?"That's a number now!":Practice.Stage==1 && Practice.PendingRecord>=0?"Take your number from OUTPUT. Pop it back in its cell!":Practice.Stage==1 && stationCube && stationCube.Docked?"Swap the comma! Press COMMA → DOT.":Practice.Stage==1 && Pieces.Any(p=>p.recordId==5 && p.column==0 && p.Held)?"Slide it into INPUT!":"Spot the comma! Bring \"8,0\" to INPUT.");
+            int extras=Practice.DuplicateExtras;
+            SetLabel(LabelAt(instructions,2),stage>2?"No more double trouble!":(extras==1?"1 extra copy left!":extras+" extra copies left!")+"\nFind matching rows. Recycle one copy of each.");
+            SetLabel(LabelAt(instructions,3),stage>3?"Back to planet Earth: 24 hours a day!":illustratedInstructions?"60 hours in ONE day? No way!\nRecycle that whole ROW.":"60 hours in ONE day? No way! Recycle that ROW.\nUnusual numbers aren't always wrong — this one is!");
             foreach(var p in Pieces.Where(p=>p.column>=0 && p.gameObject.activeInHierarchy))
             {
                 bool relevant=stage==0?Practice.Find(p.recordId)?.Value(p.column)==null:stage==1?Practice.Find(p.recordId)?.Value(p.column) is string:stage==2?Practice.IsDuplicate(p.recordId):stage==3?p.recordId==11:false;
-                var image=p.label.transform.parent.GetComponent<Image>();image.color=relevant?new Color(1,.84f,.35f):Cream;
+                var image=p.label && p.label.transform.parent?p.label.transform.parent.GetComponent<Image>():null;if(image)image.color=relevant?new Color(1,.84f,.35f):Cream;
             }
             if(stage==4 && Practice.Complete)
             {
                 if(!state.CleaningComplete)state.PublishCleaned(Practice);
                 if(state.CleaningComplete)edaDoor.SetLocked(false);
-                summary.transform.parent.gameObject.SetActive(true);summary.text="GREAT CLEANING!\n"+Practice.Records.Count+" rows ready for EDA\nMissing values: "+Practice.MissingStrategy+(Practice.Replacement.HasValue?" ("+Practice.Replacement.Value.ToString("0.##",System.Globalization.CultureInfo.InvariantCulture)+")":"")+"\nFormat fixed · duplicates removed · invalid hours removed\nYour choices travel with your data!";
+                if(summary)
+                {
+                    if(summary.transform.parent)summary.transform.parent.gameObject.SetActive(true);
+                    summary.text="DATA RESCUE COMPLETE!\n"+Practice.Records.Count+" rows ready to explore\nYour gap fix: "+Practice.MissingStrategy+(Practice.Replacement.HasValue?" ("+Practice.Replacement.Value.ToString("0.##",System.Globalization.CultureInfo.InvariantCulture)+")":"")+"\nNumbers fixed. Extra copies gone. Impossible hours gone.\nNext stop: discover your data's secrets!";
+                }
             }
         }
     }

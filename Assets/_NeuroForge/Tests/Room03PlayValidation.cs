@@ -16,7 +16,7 @@ using NeuroForge.XR;
 public class Room03PlayValidation : MonoBehaviour
 {
     [InitializeOnLoadMethod] static void Register(){EditorApplication.playModeStateChanged+=s=>{if(s==PlayModeStateChange.EnteredPlayMode && SessionState.GetInt("NF.Room03Test",-1)>=0)new GameObject("Room03 validation").AddComponent<Room03PlayValidation>();};}
-    public static void Begin(int strategy=0){if(EditorApplication.isPlaying)throw new Exception("Stop Play first");SessionState.SetInt("NF.Room03Test",strategy);EditorApplication.isPlaying=true;}
+    public static void Begin(int strategy=0,bool omitOptionalPanels=false){if(EditorApplication.isPlaying)throw new Exception("Stop Play first");SessionState.SetBool("NF.Room03OmitPanels",omitOptionalPanels);SessionState.SetInt("NF.Room03Test",strategy);EditorApplication.isPlaying=true;}
     Phase02MainPlayValidation.Report report=new Phase02MainPlayValidation.Report{mode="Room 03 actual XRI/physics in Editor; synthetic input and pose fixtures. Not human or physical Quest validation."};
     Keyboard keyboard;Mouse mouse;bool owns;InputSettings.EditorInputBehaviorInPlayMode policy;readonly List<InputDevice> suspended=new List<InputDevice>();int strategy;
     CleaningExperience e;XRDirectInteractor hand;
@@ -62,6 +62,12 @@ public class Room03PlayValidation : MonoBehaviour
         yield return new WaitForSeconds(.6f);e=FindObjectOfType<CleaningExperience>();var doors=FindObjectsOfType<LabDoor>().OrderBy(d=>d.name).ToArray();
         Check("Locked until import",!e.Ready && doors[2].IsLocked,"No premature cleaning or EDA unlock");
         Check("Dynamic DataFrame generated",e.Pieces.Count==48 && e.Pieces.Count(p=>p.column<0)==12 && e.Pieces.Count(p=>p.column>=0)==36,"12 original trays, 36 independent cubes and stable IDs");
+        if(SessionState.GetBool("NF.Room03OmitPanels",false))
+        {
+            // Play-only fixture: preserve authored objects, simulate deleted references.
+            e.instructions=null;e.codes=null;e.checks=new TMPro.TMP_Text[]{null};e.progress=null;e.summary=null;
+            e.Refresh();Check("Deleted and short UI arrays do not stop missions",e.Pieces.Count==48 && !e.Ready,"No replacement panels created; no early return from mission state updates");
+        }
         e.state.Import(FindObjectOfType<DataImportExperience>().dataset);e.Refresh();
         if(strategy==0){Capture("North-Stations",new Vector3(0,2.1f,-.8f),new Vector3(0,1.3f,2.45f));Capture("South-Stations",new Vector3(0,2.0f,.1f),new Vector3(0,1.3f,-2.45f));Capture("Practice-DataFrame",new Vector3(0,1.30f,-.9f),new Vector3(0,1.3f,.8f));Capture("Missing-Station",new Vector3(-1.7f,1.65f,.80f),new Vector3(-1.7f,1.55f,2.45f));Capture("Format-Station",new Vector3(1.7f,1.65f,.80f),new Vector3(1.7f,1.55f,2.45f));}
         var safety=e.safety;var body=safety.GetComponent<CharacterController>();var origin=safety.GetComponent<XROrigin>();origin.Camera.GetComponent<UnityEngine.InputSystem.XR.TrackedPoseDriver>().enabled=false;
@@ -109,6 +115,7 @@ public class Room03PlayValidation : MonoBehaviour
         var bad=e.Pieces.Single(p=>p.recordId==11 && p.column<0);yield return Drop(bad,machineSockets.Single(s=>s.operation==CleaningOperation.Outlier));yield return new WaitForSeconds(.8f);
         Check("Final validation and actual EDA transfer",e.Practice.Complete && e.state.CleaningComplete && e.state.CleanedRows.Count==(strategy==0?10:9),"Clean numeric snapshot, user's actual strategy; stage="+e.Practice.Stage+" valid="+e.Practice.Valid());
         Check("Only EDA newly unlocked",!doors[2].IsLocked && doors.Skip(3).All(d=>d.IsLocked),"Later rooms remain locked");
+        if(SessionState.GetBool("NF.Room03OmitPanels",false))Check("Completion works without optional UI",e.state.CleaningComplete && !e.edaDoor.IsLocked,"Mean/median code display and completion panel are not gameplay dependencies");
         if(strategy==0){Capture("Cleaned-DataFrame",new Vector3(0,1.30f,-.9f),new Vector3(0,1.3f,.8f));Capture("Success",new Vector3(0,1.6f,-.25f),new Vector3(0,1.6f,-1.5f));}
         Check("Original imported rows preserved",e.state.Rows.Count==10 && e.state.Rows[9].Absences==4,"Practice never overwrites original data");
         Check("Completed operations rejected",!e.Apply(0) && !e.Apply(2) && !e.state.PublishCleaned(e.Practice),"No double publication or repeated operation");

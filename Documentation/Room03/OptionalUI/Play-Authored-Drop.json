@@ -1,0 +1,125 @@
+{
+    "mode": "Room 03 actual XRI/physics in Editor; synthetic input and pose fixtures. Not human or physical Quest validation.",
+    "results": [
+        {
+            "check": "Locked until import",
+            "passed": true,
+            "evidence": "No premature cleaning or EDA unlock"
+        },
+        {
+            "check": "Dynamic DataFrame generated",
+            "passed": true,
+            "evidence": "12 original trays, 36 independent cubes and stable IDs"
+        },
+        {
+            "check": "Import activates only missing mission",
+            "passed": true,
+            "evidence": "Future stations visible, operations gated"
+        },
+        {
+            "check": "Direct cube grab using simulator grip",
+            "passed": true,
+            "evidence": "Space+G synthetic keyboard, real XRI direct overlap"
+        },
+        {
+            "check": "Whole row blocked while cube held",
+            "passed": true,
+            "evidence": "Nested selection guard"
+        },
+        {
+            "check": "Ray cube grab using simulator grip",
+            "passed": true,
+            "evidence": "Real raycast on independently grabbable cube"
+        },
+        {
+            "check": "Whole tray grab using simulator grip",
+            "passed": true,
+            "evidence": "Dedicated ROW handle collider"
+        },
+        {
+            "check": "Cube blocked while tray held",
+            "passed": true,
+            "evidence": "No simultaneous parent/child grabbing"
+        },
+        {
+            "check": "Wrong cell cannot change data",
+            "passed": true,
+            "evidence": "Cell identifiers protect return targets"
+        },
+        {
+            "check": "Dropped cube recovery",
+            "passed": true,
+            "evidence": "Outside-room loss restores original cell"
+        },
+        {
+            "check": "Incomplete tray recycled",
+            "passed": true,
+            "evidence": "Entire row removed, not one cell"
+        },
+        {
+            "check": "Wrong object rejected by converter",
+            "passed": true,
+            "evidence": "No mutation"
+        },
+        {
+            "check": "Converter input snapped",
+            "passed": true,
+            "evidence": "Actual input socket"
+        },
+        {
+            "check": "Output tray contains corrected numeric cube",
+            "passed": true,
+            "evidence": "Physical output; no early completion"
+        },
+        {
+            "check": "Output socket accepts corrected cube",
+            "passed": true,
+            "evidence": "Output can be picked up and re-docked without completing the mission"
+        },
+        {
+            "check": "Format return completes mission",
+            "passed": true,
+            "evidence": "Stable record 5 column 0"
+        },
+        {
+            "check": "Either duplicate row can be removed",
+            "passed": true,
+            "evidence": "Exactly one record survives; stage=3 busy=False row home=False"
+        },
+        {
+            "check": "Rows reorganized with stable IDs",
+            "passed": true,
+            "evidence": "Visual homes match current record order"
+        },
+        {
+            "check": "Final validation and actual EDA transfer",
+            "passed": true,
+            "evidence": "Clean numeric snapshot, user's actual strategy; stage=4 valid=True"
+        },
+        {
+            "check": "Only EDA newly unlocked",
+            "passed": true,
+            "evidence": "Later rooms remain locked"
+        },
+        {
+            "check": "Original imported rows preserved",
+            "passed": true,
+            "evidence": "Practice never overwrites original data"
+        },
+        {
+            "check": "Completed operations rejected",
+            "passed": true,
+            "evidence": "No double publication or repeated operation"
+        },
+        {
+            "check": "Bold rounded labels on all values",
+            "passed": true,
+            "evidence": "Dynamic TMP values have backgrounds"
+        },
+        {
+            "check": "Text fits panels",
+            "passed": true,
+            "evidence": ""
+        }
+    ]
+}
