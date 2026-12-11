@@ -1,0 +1,17 @@
+﻿{
+    "date":  "2026-12-11",
+    "status":  "PASS desktop; physical Quest deferred",
+    "editorPixelChecks":  12,
+    "playPixelChecks":  6,
+    "staticChecks":  8,
+    "circulationChecks":  23,
+    "rowRegressionChecks":  57,
+    "totalPassed":  106,
+    "protectedSceneBlocks":  3019,
+    "unchangedOriginalFiles":  2573,
+    "physicalQuestTested":  false,
+    "androidBuildPerformed":  false,
+    "consoleErrors":  0,
+    "remainingWarning":  "Pre-existing XR StopSubsystems without initialized manager",
+    "finalBackup":  "C:\\Users\\pc dell\\Documents\\MTI\\Base TI\\NFBackups\\WhiteWalls-1211"
+}

@@ -1,0 +1,38 @@
+{
+  "playing": false,
+  "scene": "Assets/_NeuroForge/Scenes/NeuroForge_Main.unity",
+  "dirty": false,
+  "walls": 48,
+  "wallColor": "RGBA(1.000, 1.000, 1.000, 1.000)",
+  "ambient": "RGBA(0.617926, 0.617926, 0.617926, 1.000000)",
+  "ambientIntensity": 1.0,
+  "light": [
+    {
+      "name": "Soft laboratory daylight",
+      "intensity": 0.85,
+      "color": "RGBA(1.000, 1.000, 1.000, 1.000)",
+      "shadows": "None"
+    }
+  ],
+  "colorSpace": "Linear",
+  "hdr": false,
+  "msaa": 4,
+  "hasCameraOverrides": false,
+  "allowXR": null,
+  "stereo": "Both",
+  "allowHDR": true,
+  "allowMSAA": true,
+  "post": false,
+  "nativeInputs": [
+    {
+      "name": "Keyboard",
+      "enabled": true
+    },
+    {
+      "name": "Mouse",
+      "enabled": true
+    }
+  ],
+  "validationDevices": [],
+  "missingScripts": 0
+}

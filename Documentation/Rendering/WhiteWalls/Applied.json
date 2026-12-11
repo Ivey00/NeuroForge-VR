@@ -1,0 +1,10 @@
+{
+  "walls": 48,
+  "material": "Assets/_NeuroForge/Materials/Architecture/SharedWallColor.mat",
+  "shader": "Universal Render Pipeline/Unlit",
+  "color": "#FFFFFF",
+  "ambientBefore": "RGBA(0.58000, 0.63000, 0.61000, 1.00000)",
+  "ambientAfter": "RGBA(0.61793, 0.61793, 0.61793, 1.00000)",
+  "luminance": 0.617926,
+  "directionalIntensityUnchanged": true
+}

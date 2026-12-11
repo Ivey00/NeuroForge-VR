@@ -1,0 +1,3791 @@
+[
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1209491986102931126-1152021784",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 03 - DATA CLEANING/Data Cleaning Experience/Workstation 1 — Missing/MEDIAN functional button/Correct supplied median visual/Distant LOD",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Room03CorrectMedianVisual_0.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-4558926808878454991-1152021784",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 03 - DATA CLEANING/Data Cleaning Experience/Workstation 1 — Missing/MEDIAN functional button/Correct supplied median visual/Visual",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Room03CorrectMedianVisual_0.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-4253578284048261331-2095045437",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 03 - DATA CLEANING/Data Cleaning Experience/Workstation 3 — Duplicate/Row recycler/RowInsertionZone/Compatible socket glow",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Room03/YourTurn.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-5323212335258484767-2095045437",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 03 - DATA CLEANING/Data Cleaning Experience/Workstation 3 — Duplicate/Row recycler/Preserved visual child/Distant LOD",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Room03RecyclerVisual_0.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-7750102456435890583-2095045437",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 03 - DATA CLEANING/Data Cleaning Experience/Workstation 3 — Duplicate/Row recycler/Preserved visual child/Visual",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Room03RecyclerVisual_0.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-8163058660842968739-1889171285",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Data Import Experience/Room02Bookshelf/Visual",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Room02Bookshelf_0.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-4958089573938085395-1402035137",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 07 - EVALUATION/PlantTall/Visual",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/PlantTall_0.mat",
+      "Assets/_NeuroForge/Materials/Laboratory/PlantTall_1.mat",
+      "Assets/_NeuroForge/Materials/Laboratory/PlantTall_2.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-4958089573938085395-1201609920",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/PlantTall/Visual",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/PlantTall_0.mat",
+      "Assets/_NeuroForge/Materials/Laboratory/PlantTall_1.mat",
+      "Assets/_NeuroForge/Materials/Laboratory/PlantTall_2.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-4268974926275815557-1333554933",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/Welcome experience/Learning brain hologram/Distant LOD",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Welcome/Violet.mat",
+      "Assets/_NeuroForge/Materials/Laboratory/Brain_1.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-3779648456277723075-1333554933",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/Welcome experience/Learning brain hologram/Visual",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Welcome/Violet.mat",
+      "Assets/_NeuroForge/Materials/Laboratory/Brain_1.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-7223324383218630689-1337115292",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/Station/NOVA procedural greeting/NOVA/Distant LOD",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/NOVA_0.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-999771517195487608-1337115292",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/Station/NOVA procedural greeting/NOVA/Visual",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/NOVA_0.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-5546906791159381458-87784734",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 03 - DATA CLEANING/Data Cleaning Experience/Room02CozyPlant/Visual",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Room02CozyPlant_0.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-4958089573938085395-1268524984",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 05 - DATA SPLIT/PlantTall/Visual",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/PlantTall_0.mat",
+      "Assets/_NeuroForge/Materials/Laboratory/PlantTall_1.mat",
+      "Assets/_NeuroForge/Materials/Laboratory/PlantTall_2.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-979582549396270721-1230249435",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 03 - DATA CLEANING/Data Cleaning Experience/Workstation 1 — Missing/MEAN functional button/MEAN supplied button visual/Distant LOD",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Room03MeanVisual_0.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-2627966944042465164-1230249435",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 03 - DATA CLEANING/Data Cleaning Experience/Workstation 1 — Missing/MEAN functional button/MEAN supplied button visual/Visual",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Room03MeanVisual_0.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-5970085159638908611-2099374599",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/Station/ReceptionDesk/Visual/default",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/ReceptionDesk_0.mat",
+      "Assets/_NeuroForge/Materials/Laboratory/ReceptionDesk_1.mat",
+      "Assets/_NeuroForge/Materials/Laboratory/ReceptionDesk_2.mat",
+      "Assets/_NeuroForge/Materials/Laboratory/ReceptionDesk_3.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-5256011265832479332-84894829",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Data Import Experience/Room02Box/Distant LOD",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Room02Box_0.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-8684334554446545699-84894829",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Data Import Experience/Room02Box/Visual",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Room02Box_0.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-5182084803736666015-1391625152",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 04 - EDA LAB/Station/EDATable/Distant LOD",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/EDATable_0.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-2864949920156239542-1391625152",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 04 - EDA LAB/Station/EDATable/Visual",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/EDATable_0.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-8084408724266448643-1695588841",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Data Import Experience/Room02Holder/Distant LOD",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Room02Holder_0.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-7146385949736914294-1695588841",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Data Import Experience/Room02Holder/Visual",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Room02Holder_0.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-3527472401122892456-891862347",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 06 - MODEL TRAINING/PlantSmall/Visual",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/PlantSmall_0.mat",
+      "Assets/_NeuroForge/Materials/Laboratory/PlantSmall_1.mat",
+      "Assets/_NeuroForge/Materials/Laboratory/PlantSmall_2.mat",
+      "Assets/_NeuroForge/Materials/Laboratory/PlantSmall_3.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-5558926224001400044-618489832",
+    "path": "Validated XR Player/XR Origin (XR Rig)/Camera Offset/Right Controller/Teleport Interactor",
+    "materials": [
+      "Resources/unity_builtin_extra"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-7046811648331695931-618489832",
+    "path": "Validated XR Player/XR Origin (XR Rig)/Camera Offset/Right Controller/Ray Interactor",
+    "materials": [
+      "Resources/unity_builtin_extra"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-2904516110793444804-618489832",
+    "path": "Validated XR Player/XR Origin (XR Rig)/Camera Offset/Right Controller/Poke Interactor/Poke Point/Cylinder",
+    "materials": [
+      "Assets/ThirdParty/XRI/Starter Assets/Models/Primitive_Cylinder.fbx"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-5356774533987768721-618489832",
+    "path": "Validated XR Player/XR Origin (XR Rig)/Camera Offset/Right Controller/Poke Interactor/Poke Point",
+    "materials": [
+      "Assets/ThirdParty/XRI/Starter Assets/Models/XRControllerRight.fbx"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-7843618644674844917-618489832",
+    "path": "Validated XR Player/XR Origin (XR Rig)/Camera Offset/Left Controller/Teleport Interactor",
+    "materials": [
+      "Resources/unity_builtin_extra"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-7096862296611904432-618489832",
+    "path": "Validated XR Player/XR Origin (XR Rig)/Camera Offset/Left Controller/Ray Interactor",
+    "materials": [
+      "Resources/unity_builtin_extra"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-698495997960219101-618489832",
+    "path": "Validated XR Player/XR Origin (XR Rig)/Camera Offset/Left Controller/Poke Interactor/Poke Point/Cylinder",
+    "materials": [
+      "Assets/ThirdParty/XRI/Starter Assets/Models/Primitive_Cylinder.fbx"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-7757576140415204744-618489832",
+    "path": "Validated XR Player/XR Origin (XR Rig)/Camera Offset/Left Controller/Poke Interactor/Poke Point",
+    "materials": [
+      "Assets/ThirdParty/XRI/Starter Assets/Models/XRControllerRight.fbx"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-8897497078309114006-618489832",
+    "path": "Validated XR Player/XR Origin (XR Rig)/Camera Offset/Main Camera/TunnelingVignette",
+    "materials": [
+      "Assets/ThirdParty/XRI/Starter Assets/Tunneling Vignette/TunnelingVignette.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-7823387430114370549-19799860",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 03 - DATA CLEANING/Data Cleaning Experience/Workstation 2 — Format/Format converter/InputSocket/Compatible socket glow",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Room03/YourTurn.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-3807798441765343957-19799860",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 03 - DATA CLEANING/Data Cleaning Experience/Workstation 2 — Format/Format converter/Preserved visual child/Distant LOD",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Room03FormatVisual_0.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-5143993155294665912-19799860",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 03 - DATA CLEANING/Data Cleaning Experience/Workstation 2 — Format/Format converter/Preserved visual child/Visual",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Room03FormatVisual_0.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-4958089573938085395-2021253057",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 03 - DATA CLEANING/PlantTall/Visual",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/PlantTall_0.mat",
+      "Assets/_NeuroForge/Materials/Laboratory/PlantTall_1.mat",
+      "Assets/_NeuroForge/Materials/Laboratory/PlantTall_2.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-3405973253109883376-1203752880",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Data Import Experience/Room02Table/Distant LOD",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Room02Table_0.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-7787966905850461388-1203752880",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Data Import Experience/Room02Table/Visual",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Room02Table_0.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-4268974926275815557-507321436",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 06 - MODEL TRAINING/Station/Brain/Distant LOD",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Brain_0.mat",
+      "Assets/_NeuroForge/Materials/Laboratory/Brain_1.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-3779648456277723075-507321436",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 06 - MODEL TRAINING/Station/Brain/Visual",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Brain_0.mat",
+      "Assets/_NeuroForge/Materials/Laboratory/Brain_1.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-3527472401122892456-618374395",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 04 - EDA LAB/PlantSmall/Visual",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/PlantSmall_0.mat",
+      "Assets/_NeuroForge/Materials/Laboratory/PlantSmall_1.mat",
+      "Assets/_NeuroForge/Materials/Laboratory/PlantSmall_2.mat",
+      "Assets/_NeuroForge/Materials/Laboratory/PlantSmall_3.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-3405973253109883376-226077741",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 03 - DATA CLEANING/Data Cleaning Experience/Workstation 3 — Duplicate/Room02Table/Distant LOD",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Room02Table_0.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-7787966905850461388-226077741",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 03 - DATA CLEANING/Data Cleaning Experience/Workstation 3 — Duplicate/Room02Table/Visual",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Room02Table_0.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-3527472401122892456-217638014",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/PlantSmall/Visual",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/PlantSmall_0.mat",
+      "Assets/_NeuroForge/Materials/Laboratory/PlantSmall_1.mat",
+      "Assets/_NeuroForge/Materials/Laboratory/PlantSmall_2.mat",
+      "Assets/_NeuroForge/Materials/Laboratory/PlantSmall_3.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-3584300190275881064-1246925431",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 03 - DATA CLEANING/Station/DataScanner/Distant LOD",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/DataScanner_0.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-6910549741481727348-1246925431",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 03 - DATA CLEANING/Station/DataScanner/Visual",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/DataScanner_0.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-3405973253109883376-1332632172",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 03 - DATA CLEANING/Data Cleaning Experience/Workstation 1 — Missing/Room02Table/Distant LOD",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Room02Table_0.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-7787966905850461388-1332632172",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 03 - DATA CLEANING/Data Cleaning Experience/Workstation 1 — Missing/Room02Table/Visual",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Room02Table_0.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-4253578284048261331-1202643103",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 03 - DATA CLEANING/Data Cleaning Experience/Workstation 4 — Outlier/Row recycler/RowInsertionZone/Compatible socket glow",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Room03/YourTurn.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-5323212335258484767-1202643103",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 03 - DATA CLEANING/Data Cleaning Experience/Workstation 4 — Outlier/Row recycler/Preserved visual child/Distant LOD",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Room03RecyclerVisual_0.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-7750102456435890583-1202643103",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 03 - DATA CLEANING/Data Cleaning Experience/Workstation 4 — Outlier/Row recycler/Preserved visual child/Visual",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Room03RecyclerVisual_0.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-5546906791159381458-150294292",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Data Import Experience/Room02CozyPlant/Visual",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Room02CozyPlant_0.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-6487340789204644953-825329120",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Station/DataReader/Distant LOD",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/DataReader_0.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-7763897806135337666-825329120",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Station/DataReader/Visual",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/DataReader_0.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1296038634484157082-977905143",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Station/DataCartridge/Distant LOD",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/DataCartridge_0.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-3049290355525764762-977905143",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Station/DataCartridge/Visual",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/DataCartridge_0.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-6517427297857683175-537762358",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 03 - DATA CLEANING/Data Cleaning Experience/Workstation 1 — Missing/Missing value repair/InputSocket/Compatible socket glow",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Room03/YourTurn.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-2185036516951917991-537762358",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 03 - DATA CLEANING/Data Cleaning Experience/Workstation 1 — Missing/Missing value repair/Preserved visual child/Distant LOD",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Room03MissingVisual_0.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-951561258395241567-537762358",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 03 - DATA CLEANING/Data Cleaning Experience/Workstation 1 — Missing/Missing value repair/Preserved visual child/Visual",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Room03MissingVisual_0.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-3405973253109883376-185136252",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 03 - DATA CLEANING/Data Cleaning Experience/Workstation 2 — Format/Room02Table/Distant LOD",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Room02Table_0.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-7787966905850461388-185136252",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 03 - DATA CLEANING/Data Cleaning Experience/Workstation 2 — Format/Room02Table/Visual",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Room02Table_0.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-3405973253109883376-584221172",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 03 - DATA CLEANING/Data Cleaning Experience/Workstation 4 — Outlier/Room02Table/Distant LOD",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Room02Table_0.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-7787966905850461388-584221172",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 03 - DATA CLEANING/Data Cleaning Experience/Workstation 4 — Outlier/Room02Table/Visual",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Room02Table_0.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-2092028198493437439-992876901",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 05 - DATA SPLIT/Station/SortingMachine/Distant LOD",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/SortingMachine_0.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-2863976936398529482-992876901",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 05 - DATA SPLIT/Station/SortingMachine/Visual",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/SortingMachine_0.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-6050149330761422447-861344922",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 03 - DATA CLEANING/Station/Recycler/Visual",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Recycler_0.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-4253578284048261331-1818900691",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 03 - DATA CLEANING/Data Cleaning Experience/Workstation 1 — Missing/Optional incomplete row recycler/RowInsertionZone/Compatible socket glow",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Room03/YourTurn.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-5323212335258484767-1818900691",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 03 - DATA CLEANING/Data Cleaning Experience/Workstation 1 — Missing/Optional incomplete row recycler/Preserved visual child/Distant LOD",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Room03RecyclerVisual_0.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-7750102456435890583-1818900691",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 03 - DATA CLEANING/Data Cleaning Experience/Workstation 1 — Missing/Optional incomplete row recycler/Preserved visual child/Visual",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Room03RecyclerVisual_0.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-8163058660842968739-890900606",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 03 - DATA CLEANING/Data Cleaning Experience/Room02Bookshelf/Visual",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Room02Bookshelf_0.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-2411655057252386532-151834643",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 03 - DATA CLEANING/Data Cleaning Experience/Workstation 1 — Missing/MEDIAN functional button/MEDIAN supplied button visual/Distant LOD",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Room03CommaVisual_0.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-8518931416935878100-151834643",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 03 - DATA CLEANING/Data Cleaning Experience/Workstation 1 — Missing/MEDIAN functional button/MEDIAN supplied button visual/Visual",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Room03CommaVisual_0.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-8365032313591386691-1202395195",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 06 - MODEL TRAINING/Station/Console/Visual",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Console_0.mat",
+      "Assets/_NeuroForge/Materials/Laboratory/Console_1.mat",
+      "Assets/_NeuroForge/Materials/Laboratory/Console_2.mat",
+      "Assets/_NeuroForge/Materials/Laboratory/Console_3.mat",
+      "Assets/_NeuroForge/Materials/Laboratory/Console_4.mat",
+      "Assets/_NeuroForge/Materials/Laboratory/Console_5.mat",
+      "Assets/_NeuroForge/Materials/Laboratory/Console_6.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-3494893799631549712-1826042991",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 07 - EVALUATION/Station/Trophy/Visual",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Yellow.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-2411655057252386532-1029902085",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 03 - DATA CLEANING/Data Cleaning Experience/Workstation 2 — Format/COMMA → DOT functional button/COMMA → DOT supplied button visual/Distant LOD",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Room03CommaVisual_0.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-8518931416935878100-1029902085",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 03 - DATA CLEANING/Data Cleaning Experience/Workstation 2 — Format/COMMA → DOT functional button/COMMA → DOT supplied button visual/Visual",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Room03CommaVisual_0.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1409538-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 07 - EVALUATION/Color identity rail",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Sky.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-7712449-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 05 - DATA SPLIT/Station/TEST 30%/Bin side",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Violet.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-8156622-0",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 2 (0.00, 0.00, 1.00)/Low wall trim",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Sky.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-9247611-0",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 6 (-1.00, 0.00, 0.00)/Door 06 - 06 to 07/Rounded door post",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-13631302-0",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 6 (-1.00, 0.00, 0.00)/Door 06 - 06 to 07/Locked slab",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Sky.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-16435566-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/Welcome experience/Roadmap overlay 5/Highlight pointer",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Welcome/Gold.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-18599722-0",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 1 (1.00, 0.00, 0.00)/Ceiling edge",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-26955922-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Data Import Experience/Imported DataFrame/Cell 1 0",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-31185583-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 04 - EDA LAB/Optional teleport pad",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Violet.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-32996471-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 06 - MODEL TRAINING/Follow this route/Arrow stem",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Yellow.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-38754025-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/Station/NOVA name",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-47416049-0",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 6 (-1.00, 0.00, 0.00)/Ceiling edge",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-58939587-0",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 1 (1.00, 0.00, 0.00)/Door 01 - 01 to 02/Door state",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-60619791-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 03 - DATA CLEANING/Station/Rounded table leg",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-64013344-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 03 - DATA CLEANING/Floor",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Room03/Cream.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-64045178-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 05 - DATA SPLIT/Station/TRAIN 70%/Bin side",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-67530873-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 05 - DATA SPLIT/Station/Data block - B",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Violet.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-78600711-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 05 - DATA SPLIT/Station/TRAIN 70%/Bin name",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-78829136-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 05 - DATA SPLIT/Station/TEST 30%/Bin side",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Violet.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-84232556-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Data Import Experience/Import box bottom",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Room02/Cream.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-87166686-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Data Import Experience/Imported DataFrame/Cell 5 3",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-87659135-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 05 - DATA SPLIT/Station/Future button - START SPLIT/Control face",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Yellow.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-91490030-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 04 - EDA LAB/Station/Editable Bar Chart/Bar 2",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-97457446-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/Welcome experience/Roadmap overlay 2/Highlight underline",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Welcome/Gold.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-102435315-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 05 - DATA SPLIT/Station/Data block - A/Value",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-108627153-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Station/Data display",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-109021092-0",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 2 (0.00, 0.00, -1.00)/Ceiling edge",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-110483351-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/Welcome experience/Workflow preview 3/Chart bar",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Welcome/Violet.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-112722284-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Data Import Experience/Imported DataFrame/Cell 3 0",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-115112917-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Data Import Experience/Imported DataFrame/Cell 1 3",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-121366079-0",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 2 (1.00, 0.00, 0.00)/Door 02 - 02 to 03/Door frame crown",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-122494232-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 06 - MODEL TRAINING/Rounded corner column",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Yellow.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-129465179-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Station/Reader slot rim",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-133078821-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/Station/Adventure stage 2",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Sky.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-140851653-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 04 - EDA LAB/Ceiling",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/CeilingWarm.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-142102809-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Rounded corner column",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Room02/Cerulean.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-144734380-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Data Import Experience/Stationary holder backing collider",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Room02/Cream.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-146744573-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Data Import Experience/Imported DataFrame/Cell 6 3",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-161187699-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/Welcome experience/Roadmap overlay 4/Highlight pointer",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Welcome/Gold.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-163998244-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Data Import Experience/Imported DataFrame/Cell 2 3",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-167650402-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/Station/Stage name",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-170926766-0",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 4 (0.00, 0.00, 1.00)/Door 04 - 04 to 05/Locked slab",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-172033901-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Rounded corner column",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Room02/Cerulean.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-177031320-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 03 - DATA CLEANING/Station/Recycler solid side",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-181050251-0",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 5 (-1.00, 0.00, 0.00)/Door 05 - 05 to 06/Locked slab",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Yellow.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-188739969-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Ceiling light strip",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/SoftLight.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-202731006-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 05 - DATA SPLIT/Station/TEST 30%/Bin side",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Violet.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-215190145-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 04 - EDA LAB/Color identity rail",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Violet.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-218240648-0",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 5 (0.00, 0.00, 1.00)/Low wall trim",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-234507946-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/Welcome experience/Workflow preview 4/Test data",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Welcome/Violet.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-234530739-0",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 4 (0.00, 0.00, 1.00)/Door 04 - 04 to 05/Door frame crown",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-234775807-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 06 - MODEL TRAINING/Station/Chamber rounded support",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-244234243-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Data Import Experience/Imported DataFrame/Cell 3 2",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-249552418-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 05 - DATA SPLIT/Station/TEST 30%/Bin bottom",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Violet.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-250373345-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/Ceiling",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/CeilingWarm.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-254447023-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 07 - EVALUATION/Station/PREDICTION location",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-254695187-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Data Import Experience/Imported DataFrame/Header 2",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-254712931-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Rounded corner column",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Room02/Cerulean.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-260117119-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Data Import Experience/Imported DataFrame/Cell 8 1",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-260870656-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 06 - MODEL TRAINING/Station/Future progress indicator/Unfilled progress segment 3",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-260938343-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/Follow this route/Arrow head",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-261889880-0",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 1 (0.00, 0.00, -1.00)/Low wall trim",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-269717479-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 05 - DATA SPLIT/Station/TEST 30%/Bin name",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-271533099-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/Station/Welcome invitation",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-274593494-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 03 - DATA CLEANING/Station/Recycler label",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-275445325-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Data Import Experience/Imported DataFrame/Header 3",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-276087119-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Follow this route/Arrow head",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Sky.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-279346501-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 04 - EDA LAB/Station/Placeholder legend",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-279679193-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/Rounded corner column",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-289631574-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 05 - DATA SPLIT/Station/Data block - B/Value",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-291300479-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/Station/Adventure stage 4",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Violet.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-291472710-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 04 - EDA LAB/Station/Editable Scatter Plot/Point 6",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Violet.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-297380821-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 04 - EDA LAB/Station/Editable Scatter Plot/Plot backdrop",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-298165924-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 04 - EDA LAB/Follow this route/Arrow stem",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Violet.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-299615608-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Data Import Experience/Imported DataFrame/Cell 0 0",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-304887587-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 05 - DATA SPLIT/Floor room number",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-308357994-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 04 - EDA LAB/Station/Editable Bar Chart/Bar 0",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-337004576-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/Station/Stage number",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-346713027-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 03 - DATA CLEANING/Rounded corner column",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Room03/Coral.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-360278470-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Data Import Experience/Slot rim collider",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Room02/Cerulean.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-360603110-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 07 - EVALUATION/Station/CLASSIFICATION\nREPORT location",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-370885404-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/Station/Stage name",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-376976516-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 03 - DATA CLEANING/Rounded corner column",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Room03/Coral.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-383117370-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/Station/NeuroForge title",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-387845800-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 03 - DATA CLEANING/Station/Recycler solid side",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-388936177-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/Station/Adventure stage 7",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Sky.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-390703170-0",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 3 (1.00, 0.00, 0.00)/Ceiling edge",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-393100392-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 05 - DATA SPLIT/Station/Split prompt",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-409358424-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Follow this route/Arrow head",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Sky.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-413760139-0",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 3 (1.00, 0.00, 0.00)/Door 03 - 03 to 04/Next room number",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-417824958-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 04 - EDA LAB/Station/Editable Scatter Plot/Point 0",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Violet.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-430521459-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/Station/Stage number",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-432559876-0",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 3 (1.00, 0.00, 0.00)/Door 03 - 03 to 04/Rounded door post",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-432644447-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 03 - DATA CLEANING/Rounded corner column",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Room03/Coral.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-442973619-0",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 2 (1.00, 0.00, 0.00)/Ceiling edge",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-443722990-0",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 3 (1.00, 0.00, 0.00)/Door 03 - 03 to 04/Locked slab",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Violet.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-444227838-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 03 - DATA CLEANING/Follow this route/Arrow stem",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Orange.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-447855752-0",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 6 (-1.00, 0.00, 0.00)/Door 06 - 06 to 07/Rounded door post",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-451810366-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Data Import Experience/Imported DataFrame/Index explanation",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-462302981-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 07 - EVALUATION/Rounded corner column",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Sky.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-465169988-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Data Import Experience/Imported DataFrame/Cell 7 0",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-467368466-0",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 1 (0.00, 0.00, 1.00)/Ceiling edge",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-470349210-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 04 - EDA LAB/Station/Bars label",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-481078498-0",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 5 (-1.00, 0.00, 0.00)/Door 05 - 05 to 06/Rounded door post",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-481111122-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 06 - MODEL TRAINING/Ceiling light strip",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/SoftLight.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-483222392-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 05 - DATA SPLIT/Station/TEST 30%/Bin side",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Violet.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-487702987-0",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 5 (-1.00, 0.00, 0.00)/Door 05 - 05 to 06/Rounded door post",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-487821255-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Follow this route/Arrow stem",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Sky.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-489701923-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Data Import Experience/Slot rim collider",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Room02/Cerulean.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-493476267-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 06 - MODEL TRAINING/Station/Upper chamber ring",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Violet.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-494776494-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 06 - MODEL TRAINING/Station/Future button - TRAIN MODEL/Control label",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-502140280-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/Station/NOVA procedural greeting/Eye illumination 0",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Welcome/Mint.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-507356070-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 07 - EVALUATION/Floor",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-515502213-0",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 6 (-1.00, 0.00, 0.00)/Door 06 - 06 to 07/Door frame crown",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-515928120-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 03 - DATA CLEANING/Station/Data block - 12",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Violet.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-524100414-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/Welcome experience/Roadmap overlay 3/Highlight pointer",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Welcome/Gold.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-533498192-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Ceiling",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Room02/Cream.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-537602986-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/Station/Start Adventure/Control label",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-541345252-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Data Import Experience/Imported DataFrame/Cell 6 1",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-544521423-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/Welcome experience/Start interaction instruction/Instruction",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-545937952-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 04 - EDA LAB/Rounded corner column",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Violet.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-546435088-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 03 - DATA CLEANING/Teleport pad marking",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-552790658-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 07 - EVALUATION/Station/Evaluation monitor 2",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Sky.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-555490103-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 04 - EDA LAB/Follow this route/Arrow stem",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Violet.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-560035488-0",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 1 (1.00, 0.00, 0.00)/Door 01 - 01 to 02/Locked slab",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Sky.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-570817502-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 05 - DATA SPLIT/Room title",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-575923899-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/Welcome experience/Workflow preview 1/Data",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Welcome/Gold.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-577086104-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Data Import Experience/Imported DataFrame/Cell 3 3",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-591784260-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/Ceiling light strip",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/SoftLight.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-601979758-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/Welcome experience/Roadmap overlay 1/Highlight pointer",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Welcome/Gold.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-603451602-0",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 4 (0.00, 0.00, 1.00)/Door 04 - 04 to 05/Rounded door post",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-608086535-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/Teleport pad marking",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-615359626-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 06 - MODEL TRAINING/Teleport pad marking",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-625695844-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Data Import Experience/Imported DataFrame/Cell 8 2",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-632845563-0",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 3 (0.00, 0.00, -1.00)/Low wall trim",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Orange.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-636165367-0",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 1 (1.00, 0.00, 0.00)/Door 01 - 01 to 02/Rounded door post",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-636442989-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 04 - EDA LAB/Station/Editable Scatter Plot/Point 4",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Violet.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-641632858-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 04 - EDA LAB/Room title",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-652342136-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 05 - DATA SPLIT/Rounded corner column",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-667531812-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 06 - MODEL TRAINING/Station/Brain metaphor explanation",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-669877917-0",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 6 (-1.00, 0.00, 0.00)/Door 06 - 06 to 07/Next room number",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-671614072-0",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 6 (-1.00, 0.00, 0.00)/Door 06 - 06 to 07/Door state",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-677989207-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 06 - MODEL TRAINING/Station/Model status location",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-690023509-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/Welcome experience/Intro controls housing",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Welcome/Cream.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-693211248-0",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 4 (0.00, 0.00, -1.00)/Ceiling edge",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-701269989-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 07 - EVALUATION/Rounded corner column",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Sky.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-704767382-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Data Import Experience/Slot rim collider",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Room02/Cerulean.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-709250921-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 03 - DATA CLEANING/Follow this route/Arrow head",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Orange.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-715030660-0",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 6 (0.00, 0.00, 1.00)/Low wall trim",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Yellow.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-715833313-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/Station/Stage number",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-720034913-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 07 - EVALUATION/Floor room number",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-725028586-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 05 - DATA SPLIT/Rounded corner column",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-736956504-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 05 - DATA SPLIT/Station/Independent sorting ramp",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-737068965-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Floor room number",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-747161887-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/Station/Start Adventure/Control face",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Yellow.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-749783569-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Data Import Experience/Imported DataFrame/Cell 9 1",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-767092182-0",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 1 (-1.00, 0.00, 0.00)/Low wall trim",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-776943466-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/Follow this route/Arrow stem",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-780682182-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 03 - DATA CLEANING/Station/Rounded table leg",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-786305490-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Data Import Experience/Imported DataFrame/Cell 8 0",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-789640306-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/Color identity rail",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-791302817-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 03 - DATA CLEANING/Follow this route/Arrow stem",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Orange.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-802942471-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 04 - EDA LAB/Station/EDA prompt",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-805887162-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/Station/Stage number",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-806137888-0",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 2 (1.00, 0.00, 0.00)/Door 02 - 02 to 03/Rounded door post",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-807389803-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 04 - EDA LAB/Floor room number",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-809102675-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Station/Worktop edge",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-809420092-0",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 5 (-1.00, 0.00, 0.00)/Door 05 - 05 to 06/Next room number",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-815447044-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 04 - EDA LAB/Rounded corner column",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Violet.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-819270071-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 04 - EDA LAB/Station/Editable Scatter Plot/Point 7",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Violet.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-822508655-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 03 - DATA CLEANING/Optional teleport pad",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Orange.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-827186851-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 03 - DATA CLEANING/Follow this route/Arrow head",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Orange.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-831659590-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Data Import Experience/Imported DataFrame/Cell 1 1",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-835221293-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Station/Rounded worktop",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-846732439-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Data Import Experience/Imported DataFrame/DataFrame heading",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-850740103-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 04 - EDA LAB/Follow this route/Arrow head",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Violet.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-862903696-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 04 - EDA LAB/Station/Editable Scatter Plot/X axis",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Ink.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-866695805-0",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 3 (0.00, 0.00, 1.00)/Low wall trim",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Orange.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-871227307-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 06 - MODEL TRAINING/Follow this route/Arrow stem",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Yellow.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-877454243-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/Room title",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-882464091-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 05 - DATA SPLIT/Station/Independent sorting ramp",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Violet.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-882739851-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 05 - DATA SPLIT/Station/TRAIN 70%/Bin side",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-896679727-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 06 - MODEL TRAINING/Room title",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-898392940-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/Welcome experience/Workflow preview 3/Chart bar",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Welcome/Gold.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-898657929-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 06 - MODEL TRAINING/Station/Future button - TRAIN MODEL/Control housing",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-913510928-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 03 - DATA CLEANING/Station/Recycler solid side",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-915820291-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 07 - EVALUATION/Teleport pad marking",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-917585632-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Data Import Experience/Student dataset sheet/Thin paper backing",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Room02/Cream.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-925718249-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 07 - EVALUATION/Station/Trophy podium",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Yellow.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-928006187-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 06 - MODEL TRAINING/Rounded corner column",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Yellow.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-928563920-0",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 5 (-1.00, 0.00, 0.00)/Ceiling edge",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-933735410-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 07 - EVALUATION/Rounded corner column",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Sky.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-934801311-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 03 - DATA CLEANING/Station/Data block - 7.2",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Sky.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-936593145-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Data Import Experience/Import box side",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Room02/Cream.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-936658207-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 07 - EVALUATION/Station/Evaluation prompt",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-937286167-0",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 3 (1.00, 0.00, 0.00)/Door 03 - 03 to 04/Door state",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-938913174-0",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 2 (1.00, 0.00, 0.00)/Door 02 - 02 to 03/Locked slab/Vertical door seam",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-940302423-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/Station/Stage name",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-941264322-0",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 7 (0.00, 0.00, 1.00)/Ceiling edge",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-942686423-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/Rounded corner column",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-943439909-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 07 - EVALUATION/Station/Evaluation monitor 0",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Sky.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-958907417-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 03 - DATA CLEANING/Station/Rounded table leg",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-964181489-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 04 - EDA LAB/Follow this route/Arrow head",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Violet.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-965322921-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 06 - MODEL TRAINING/Station/Future progress indicator/Unfilled progress segment 0",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-975279130-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/Station/Stage number",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-976076431-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 06 - MODEL TRAINING/Station/Brain chamber base",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-978921561-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Station/Rounded table leg",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-987293322-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Data Import Experience/Imported DataFrame/Header 1",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-994583772-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 04 - EDA LAB/Ceiling light strip",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/SoftLight.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-994657035-0",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 3 (1.00, 0.00, 0.00)/Door 03 - 03 to 04/Door state",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-995029795-0",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 1 (1.00, 0.00, 0.00)/Door 01 - 01 to 02/Next room number",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-995637878-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Data Import Experience/Imported DataFrame/Cell 4 1",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1007299955-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Station/Reader slot",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Ink.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1012065907-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 05 - DATA SPLIT/Rounded corner column",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1012407639-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 03 - DATA CLEANING/Station/Clean tray label",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1017187085-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 07 - EVALUATION/Station/Rounded table leg",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1022462226-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Data Import Experience/Imported DataFrame/Cell 2 0",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1029668244-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Data Import Experience/Slot rim collider",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Room02/Cerulean.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1031130115-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Data Import Experience/Imported DataFrame/Cell 7 3",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1034923228-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 04 - EDA LAB/Station/Editable Scatter Plot/Point 3",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Violet.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1065728918-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/Welcome experience/Roadmap overlay 1/Highlight underline",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Welcome/Gold.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1069775999-0",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 4 (0.00, 0.00, 1.00)/Door 04 - 04 to 05/Next room number",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1072304252-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 06 - MODEL TRAINING/Follow this route/Arrow stem",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Yellow.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1073759973-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/Station/Stage name",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1075510560-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 05 - DATA SPLIT/Color identity rail",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1077822158-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 06 - MODEL TRAINING/Follow this route/Arrow head",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Yellow.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1083973752-0",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 3 (1.00, 0.00, 0.00)/Door 03 - 03 to 04/Rounded door post",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1090195424-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Floor",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Room02/Cream.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1093636808-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/Station/Start Adventure/Control housing",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1108243171-0",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 1 (1.00, 0.00, 0.00)/Door 01 - 01 to 02/Next room number",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1109534622-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Data Import Experience/Imported DataFrame/Cell 7 2",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1111086993-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/Station/NOVA procedural greeting/Eye illumination 1",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Welcome/Mint.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1114749919-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 05 - DATA SPLIT/Station/TRAIN 70%/Bin bottom",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1115165972-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 03 - DATA CLEANING/Floor room number",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1120015577-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 05 - DATA SPLIT/Follow this route/Arrow stem",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1126772867-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/Rounded corner column",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1131049950-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Data Import Experience/Imported DataFrame/Cell 9 3",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1137934043-0",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 7 (-1.00, 0.00, 0.00)/Low wall trim",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Sky.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1141568382-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 06 - MODEL TRAINING/Station/Lower chamber ring",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1143477075-0",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 4 (0.00, 0.00, -1.00)/Low wall trim",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Violet.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1146143408-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/Floor",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1149708080-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 03 - DATA CLEANING/Ceiling light strip",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/SoftLight.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1160252692-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/Welcome experience/Workflow preview 5/Learning",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Welcome/Violet.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1164667936-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/Welcome experience/Workflow preview 6/Trophy cup",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Welcome/Gold.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1165302060-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Station/Rounded table leg",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1169674068-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Data Import Experience/Imported DataFrame/Cell 7 1",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1172241896-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/Welcome experience/Reception desk textured front",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Welcome/DeskFascia.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1175803193-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 05 - DATA SPLIT/Station/Future button - START SPLIT/Control housing",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1179240081-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/Station/Stage number",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1182303344-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 06 - MODEL TRAINING/Station/Future progress indicator/Unfilled progress segment 5",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1184190766-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Data Import Experience/Imported DataFrame/Cell 9 2",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1184560336-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/Follow this route/Arrow head",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1185578824-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 05 - DATA SPLIT/Ceiling light strip",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/SoftLight.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1187333606-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Follow this route/Arrow stem",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Sky.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1193061687-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 04 - EDA LAB/Station/Editable Scatter Plot/Point 1",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Violet.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1206033312-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/Welcome experience/Welcome status",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1207390758-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Station/Cartridge tray",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1210700907-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Data Import Experience/Imported DataFrame/Cell 5 2",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1211271262-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/Floor room number",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1217331319-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 04 - EDA LAB/Floor",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1227589012-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Data Import Experience/Room02Box/Dataset insertion slot/Slot guidance outline/Outline",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Room02/Success.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1228623975-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Data Import Experience/Imported DataFrame/Cell 8 3",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1230095052-0",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 1 (1.00, 0.00, 0.00)/Door 01 - 01 to 02/Locked slab/Vertical door seam",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1235147651-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 04 - EDA LAB/Station/Editable Bar Chart/Bar 1",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Orange.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1246269351-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/Welcome experience/Roadmap overlay 3/Highlight underline",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Welcome/Gold.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1248203659-0",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 3 (1.00, 0.00, 0.00)/Door 03 - 03 to 04/Locked slab/Vertical door seam",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1251776872-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 05 - DATA SPLIT/Station/TRAIN 70%/Bin side",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1251998596-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Data Import Experience/Imported DataFrame/Cell 0 1",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1254157252-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Data Import Experience/Imported DataFrame/Cell 5 1",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1254200006-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 04 - EDA LAB/Station/Scatter label",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1269467177-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 05 - DATA SPLIT/Station/TRAIN 70%/Bin side",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1272214250-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 05 - DATA SPLIT/Floor",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1276058361-0",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 1 (-1.00, 0.00, 0.00)/Ceiling edge",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1278366734-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Data Import Experience/Import box side",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Room02/Cream.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1285993045-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 06 - MODEL TRAINING/Ceiling",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/CeilingWarm.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1294129311-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Station/Import instruction",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1318673233-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 05 - DATA SPLIT/Station/Training count location",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1325750275-0",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 2 (1.00, 0.00, 0.00)/Door 02 - 02 to 03/Next room number",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1334593201-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 03 - DATA CLEANING/Station/Data block - NaN",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Orange.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1335057182-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Data Import Experience/Imported DataFrame/Cream panel",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Room02/Cream.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1337220498-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 05 - DATA SPLIT/Rounded corner column",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1350652020-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Color identity rail",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Sky.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1354197904-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 04 - EDA LAB/Station/Editable Scatter Plot/Point 2",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Violet.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1365866993-0",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 6 (-1.00, 0.00, 0.00)/Door 06 - 06 to 07/Door state",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1369645086-0",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 6 (-1.00, 0.00, 0.00)/Door 06 - 06 to 07/Locked slab/Vertical door seam",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1378865266-0",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 4 (0.00, 0.00, 1.00)/Door 04 - 04 to 05/Locked slab/Vertical door seam",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1381037356-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 03 - DATA CLEANING/Station/Data block - NaN/Value",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1383137816-0",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 7 (-1.00, 0.00, 0.00)/Ceiling edge",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1392658876-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Ceiling light strip",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/SoftLight.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1393306891-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Data Import Experience/Import box side",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Room02/Cream.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1397102334-0",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 5 (0.00, 0.00, 1.00)/Ceiling edge",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1398432870-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 07 - EVALUATION/Ceiling",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/CeilingWarm.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1407571447-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/Welcome experience/NOVA subtitles/Subtitle cream backing",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Welcome/Cream.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1408871042-0",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 6 (-1.00, 0.00, 0.00)/Door 06 - 06 to 07/Next room number",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1415263794-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 03 - DATA CLEANING/Rounded corner column",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Room03/Coral.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1433215976-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 06 - MODEL TRAINING/Ceiling light strip",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/SoftLight.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1439761286-0",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 3 (0.00, 0.00, 1.00)/Ceiling edge",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1442202735-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Rounded corner column",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Room02/Cerulean.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1454420560-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 03 - DATA CLEANING/Station/Worktop edge",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1457730424-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/Station/Stage name",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1460276976-0",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 2 (1.00, 0.00, 0.00)/Door 02 - 02 to 03/Next room number",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1460932121-0",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 4 (0.00, 0.00, 1.00)/Ceiling edge",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1463074033-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 04 - EDA LAB/Station/Dataset statistics location",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1474096678-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 06 - MODEL TRAINING/Floor room number",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1475829252-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Optional teleport pad",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Sky.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1492002312-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 04 - EDA LAB/Station/Editable Scatter Plot/Y axis",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Ink.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1505788400-0",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 1 (1.00, 0.00, 0.00)/Door 01 - 01 to 02/Door state",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1506106637-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/Welcome experience/Workflow preview 3/Chart bar",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Welcome/Gold.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1506793783-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 04 - EDA LAB/Station/Editable Bar Chart/Bar 3",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Orange.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1507791922-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Data Import Experience/Imported DataFrame/Cell 9 0",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1511936365-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 04 - EDA LAB/Follow this route/Arrow stem",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Violet.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1518903227-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 07 - EVALUATION/Room title",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1526572355-0",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 5 (-1.00, 0.00, 0.00)/Door 05 - 05 to 06/Locked slab/Vertical door seam",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1526591080-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 07 - EVALUATION/Station/Rounded table leg",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1530750400-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Data Import Experience/Objective",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1531412507-0",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 4 (1.00, 0.00, 0.00)/Ceiling edge",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1539950544-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Data Import Experience/Cerulean wall border",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Room02/Cerulean.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1540643760-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 03 - DATA CLEANING/Station/Recycler bottom",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Orange.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1542640780-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Data Import Experience/Imported DataFrame/Cell 6 2",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1555755230-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 06 - MODEL TRAINING/Follow this route/Arrow head",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Yellow.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1559307180-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 03 - DATA CLEANING/Station/Clean-data tray",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1560257441-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/Follow this route/Arrow head",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1564418981-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 03 - DATA CLEANING/Station/Rounded worktop",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1572159365-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Station/Rounded table leg",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1577557302-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/Follow this route/Arrow stem",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1579294221-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/Welcome experience/Workflow preview 2/Scan arch",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Welcome/Mint.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1584112976-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/Welcome experience/Roadmap overlay 7/Highlight pointer",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Welcome/Gold.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1584618810-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 03 - DATA CLEANING/Station/Cleaning instruction",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1586364050-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 05 - DATA SPLIT/Station/Sorter plinth",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1605908541-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 03 - DATA CLEANING/Follow this route/Arrow head",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Orange.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1607264190-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 05 - DATA SPLIT/Follow this route/Arrow stem",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1607433079-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 06 - MODEL TRAINING/Rounded corner column",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Yellow.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1609675453-0",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 4 (1.00, 0.00, 0.00)/Low wall trim",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Violet.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1610391177-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/Welcome experience/Roadmap overlay 4/Highlight underline",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Welcome/Gold.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1612083663-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 05 - DATA SPLIT/Follow this route/Arrow stem",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1613514342-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 05 - DATA SPLIT/Ceiling light strip",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/SoftLight.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1613809232-0",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 5 (-1.00, 0.00, 0.00)/Door 05 - 05 to 06/Next room number",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1617395825-0",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 2 (1.00, 0.00, 0.00)/Door 02 - 02 to 03/Door state",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1620196476-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/Station/Adventure stage 3",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Orange.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1622747388-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/Station/Adventure stage 5",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1624638030-0",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 3 (1.00, 0.00, 0.00)/Door 03 - 03 to 04/Door frame crown",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1626630375-0",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 4 (0.00, 0.00, 1.00)/Door 04 - 04 to 05/Door state",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1626823528-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 07 - EVALUATION/Ceiling light strip",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/SoftLight.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1630758287-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 06 - MODEL TRAINING/Station/Learning model identity",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1631749252-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 05 - DATA SPLIT/Ceiling",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/CeilingWarm.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1634003681-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Station/Rounded table leg",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1636643013-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/Station/Stage name",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1645112323-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 03 - DATA CLEANING/Station/Data block - 7.2/Value",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1645964164-0",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 2 (1.00, 0.00, 0.00)/Door 02 - 02 to 03/Rounded door post",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1646332115-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Data Import Experience/Cerulean wall border",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Room02/Cerulean.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1646584950-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 04 - EDA LAB/Rounded corner column",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Violet.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1659932396-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/Welcome experience/Workflow preview 5/Model",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Welcome/Mint.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1669236815-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 04 - EDA LAB/Station/Editable Scatter Plot/Point 5",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Violet.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1674299639-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/Station/Adventure stage 1",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1678631346-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 05 - DATA SPLIT/Station/Dataset insertion tray",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Sky.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1679410711-0",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 2 (0.00, 0.00, 1.00)/Ceiling edge",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1685471206-0",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 4 (0.00, 0.00, 1.00)/Door 04 - 04 to 05/Door state",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1687972943-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/Rounded corner column",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1688069820-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 07 - EVALUATION/Ceiling light strip",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/SoftLight.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1690056912-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Data Import Experience/Imported DataFrame/Python instruction",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1694280072-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Data Import Experience/Imported DataFrame/Cell 0 3",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1708578782-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Data Import Experience/Imported DataFrame/Cell 5 0",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1709144118-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 07 - EVALUATION/Station/Rounded worktop",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1724970923-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Data Import Experience/Room02Box/Dataset insertion slot/Slot guidance outline/Outline",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Room02/Success.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1731216972-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 03 - DATA CLEANING/Station/Data block - 12/Value",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1733485683-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 05 - DATA SPLIT/Optional teleport pad",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1736054688-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 07 - EVALUATION/Rounded corner column",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Sky.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1737281491-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 06 - MODEL TRAINING/Station/Chamber rounded support",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1740484031-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 07 - EVALUATION/Station/Rounded table leg",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1747775536-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Data Import Experience/Imported DataFrame/Cell 1 2",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1749068425-0",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 5 (1.00, 0.00, 0.00)/Low wall trim",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1759269907-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 07 - EVALUATION/Station/Evaluation monitor 1",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Sky.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1759726287-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Data Import Experience/Imported DataFrame/Cell 4 0",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1765416294-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Data Import Experience/Import box side",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Room02/Cream.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1766194997-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 06 - MODEL TRAINING/Station/Future button - TRAIN MODEL/Control face",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Yellow.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1768961290-0",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 1 (1.00, 0.00, 0.00)/Door 01 - 01 to 02/Door frame crown",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1781217712-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 06 - MODEL TRAINING/Floor",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1792424387-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 03 - DATA CLEANING/Station/Rounded table leg",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1793896880-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/Welcome experience/Roadmap overlay 7/Highlight underline",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Welcome/Gold.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1796937253-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/Welcome experience/Workflow preview 4/Training data",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Welcome/Mint.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1798940205-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 03 - DATA CLEANING/Ceiling light strip",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/SoftLight.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1799971943-0",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 3 (1.00, 0.00, 0.00)/Door 03 - 03 to 04/Next room number",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1801355442-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Data Import Experience/Imported DataFrame/Cell 0 2",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1807569168-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/Station/Adventure stage 6",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Yellow.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1813597115-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 05 - DATA SPLIT/Follow this route/Arrow head",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1823331612-0",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 1 (0.00, 0.00, -1.00)/Ceiling edge",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1825533807-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/Welcome experience/Workflow preview 1/Record",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Welcome/Mint.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1828804767-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/Follow this route/Arrow stem",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1833636058-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 07 - EVALUATION/Station/Worktop edge",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1834211079-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/Welcome experience/Roadmap overlay 6/Highlight pointer",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Welcome/Gold.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1836196987-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 06 - MODEL TRAINING/Color identity rail",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Yellow.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1836667080-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/Welcome experience/Workflow preview 6/Trophy stem",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Welcome/Gold.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1837546609-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Teleport pad marking",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1838676559-0",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 2 (1.00, 0.00, 0.00)/Door 02 - 02 to 03/Door state",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1839071772-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 03 - DATA CLEANING/Station/Demo values label",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1843076179-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 07 - EVALUATION/Station/Completion location label",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1846055231-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 04 - EDA LAB/Rounded corner column",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Violet.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1846301822-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/Optional teleport pad",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1846627894-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/Welcome experience/Roadmap overlay 6/Highlight underline",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Welcome/Gold.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1847198493-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Data Import Experience/Room02Box/Dataset insertion slot/Slot guidance outline/Outline",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Room02/Success.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1857982648-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/Welcome experience/NOVA subtitles/Synchronized subtitle",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1871050805-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 07 - EVALUATION/Station/Rounded table leg",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1873067868-0",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 2 (1.00, 0.00, 0.00)/Door 02 - 02 to 03/Locked slab",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Orange.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1874157197-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 04 - EDA LAB/Teleport pad marking",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1878640291-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 03 - DATA CLEANING/Ceiling",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Room03/Cream.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1883747106-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 03 - DATA CLEANING/Room title",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1887914351-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Data Import Experience/Imported DataFrame/Cell 4 3",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1888328410-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Follow this route/Arrow head",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Sky.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1894944374-0",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 2 (0.00, 0.00, -1.00)/Low wall trim",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Sky.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1902206637-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Follow this route/Arrow stem",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Sky.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1906874353-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 07 - EVALUATION/Optional teleport pad",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Sky.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1907263650-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Room title",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1911888081-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/Station/Stage number",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1920175524-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Data Import Experience/Imported DataFrame/Cell 2 2",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1927486899-0",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 6 (0.00, 0.00, 1.00)/Ceiling edge",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1928987541-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/Ceiling light strip",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/SoftLight.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1929962309-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 05 - DATA SPLIT/Station/Data block - A",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1931345082-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/Welcome experience/Roadmap overlay 2/Highlight pointer",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Welcome/Gold.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1934456377-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 04 - EDA LAB/Follow this route/Arrow head",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Violet.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1939852865-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 03 - DATA CLEANING/Color identity rail",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Orange.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1944247691-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/Welcome experience/Roadmap overlay 5/Highlight underline",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Welcome/Gold.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1947739967-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 06 - MODEL TRAINING/Station/Future progress indicator/Unfilled progress segment 1",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1954512899-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Data Import Experience/Imported DataFrame/Cell 3 1",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1959960724-0",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 1 (0.00, 0.00, 1.00)/Low wall trim",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1960541265-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Data Import Experience/Imported DataFrame/Cell 6 0",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1964625020-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 03 - DATA CLEANING/Station/Recycler solid side",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1969955980-0",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 5 (1.00, 0.00, 0.00)/Ceiling edge",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1978100935-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Data Import Experience/Imported DataFrame/Header 0",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1978567243-0",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 5 (-1.00, 0.00, 0.00)/Door 05 - 05 to 06/Door state",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1982022439-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/Welcome experience/Workflow preview 2/Scanner",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Welcome/Cream.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1982558807-0",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 4 (0.00, 0.00, 1.00)/Door 04 - 04 to 05/Rounded door post",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1986925131-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/Station/Stage name",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1988843907-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Data Import Experience/Imported DataFrame/Cell 4 2",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-1992394369-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 06 - MODEL TRAINING/Station/Future progress indicator/Unfilled progress segment 2",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-2000139980-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/Editor Preview Controls/Preview mode label",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-2005820635-0",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 3 (0.00, 0.00, -1.00)/Ceiling edge",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-2021205593-0",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 1 (1.00, 0.00, 0.00)/Door 01 - 01 to 02/Rounded door post",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-2029598198-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 03 - DATA CLEANING/Follow this route/Arrow stem",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Orange.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-2032873980-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 05 - DATA SPLIT/Station/Testing count location",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-2039154581-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Data Import Experience/Room02Box/Dataset insertion slot/Slot guidance outline/Outline",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Room02/Success.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-2040347886-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 01 - WELCOME/Welcome experience/Hologram projector",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Welcome/Mint.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-2047114354-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Data Import Experience/Imported DataFrame/Cell 2 1",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-2047992169-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Data Import Experience/Imported DataFrame/Dataset summary",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-2048635320-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Data Import Experience/Import meaning",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-2048746950-0",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 7 (0.00, 0.00, 1.00)/Low wall trim",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Sky.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-2055994687-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 05 - DATA SPLIT/Follow this route/Arrow head",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-2058808662-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 06 - MODEL TRAINING/Station/Future progress indicator/Unfilled progress segment 4",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-2069934188-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 06 - MODEL TRAINING/Rounded corner column",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Yellow.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-2071210977-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 05 - DATA SPLIT/Station/Future button - START SPLIT/Control label",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-2071736183-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 05 - DATA SPLIT/Follow this route/Arrow head",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-2074845545-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 05 - DATA SPLIT/Teleport pad marking",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-2076880174-0",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 4 (0.00, 0.00, 1.00)/Door 04 - 04 to 05/Next room number",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-2079679062-0",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 5 (-1.00, 0.00, 0.00)/Door 05 - 05 to 06/Door frame crown",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Mint.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-2093523692-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Data Import Experience/Stationary holder base collider",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Room02/Cream.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-2093853569-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Data Import Experience/Room02Box/Green import success",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Room02/Success.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-2102326088-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 06 - MODEL TRAINING/Optional teleport pad",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Yellow.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-2109018657-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 07 - EVALUATION/Station/RECALL location",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-2119416865-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 06 - MODEL TRAINING/Follow this route/Arrow head",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/Yellow.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-2127328393-0",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 04 - EDA LAB/Ceiling light strip",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/SoftLight.mat"
+    ]
+  },
+  {
+    "id": "GlobalObjectId_V1-2-7dd45f6846106914ea8c4296aeb70dbc-2142482150-0",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 5 (-1.00, 0.00, 0.00)/Door 05 - 05 to 06/Door state",
+    "materials": [
+      "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+    ]
+  }
+]

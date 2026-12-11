@@ -1,0 +1,9 @@
+{
+    "baseline":  "ea0e467",
+    "checked":  2573,
+    "changed":  [
+
+                ],
+    "passed":  true,
+    "note":  "Every original asset except the edited Main scene, including materials, runtime scripts, prefabs, textures, URP/XR assets, packages and project settings"
+}

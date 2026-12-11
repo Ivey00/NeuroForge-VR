@@ -1,0 +1,28 @@
+{
+  "asset": "Assets/_NeuroForge/Materials/Room03/Illustrations/Missing.png",
+  "pixelX": 410,
+  "pixelY": 100,
+  "measurement": {
+    "view": "Game/XR camera",
+    "hex": "Actual supplied artwork white",
+    "expected": [
+      255,
+      255,
+      255
+    ],
+    "wall": [
+      255,
+      255,
+      255
+    ],
+    "image": [
+      255,
+      255,
+      255
+    ],
+    "wallError": 0,
+    "imageError": 0,
+    "wallImageError": 0,
+    "passed": true
+  }
+}

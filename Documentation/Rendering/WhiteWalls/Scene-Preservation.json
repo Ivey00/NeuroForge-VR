@@ -1,0 +1,9 @@
+{
+    "baseline":  "ea0e467",
+    "checked":  3019,
+    "changed":  [
+
+                ],
+    "passed":  true,
+    "note":  "All existing GameObjects/components except the explicitly selected wall renderers"
+}

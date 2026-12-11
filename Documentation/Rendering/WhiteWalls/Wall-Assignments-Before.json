@@ -1,0 +1,338 @@
+[
+  {
+    "id": "108908177",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 1 (-1.00, 0.00, 0.00)/Solid wall",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+    ]
+  },
+  {
+    "id": "157079977",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 4 (0.00, 0.00, 1.00)/Door lintel",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+    ]
+  },
+  {
+    "id": "271914053",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Data Import Experience/Door-side warm skin",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Room02/LightYellow.mat"
+    ]
+  },
+  {
+    "id": "318223758",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 3 (1.00, 0.00, 0.00)/Door side wall",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+    ]
+  },
+  {
+    "id": "340628440",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 6 (-1.00, 0.00, 0.00)/Door lintel",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+    ]
+  },
+  {
+    "id": "368959461",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 2 (1.00, 0.00, 0.00)/Door lintel",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+    ]
+  },
+  {
+    "id": "389258357",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Data Import Experience/Warm wall skin",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Room02/LightYellow.mat"
+    ]
+  },
+  {
+    "id": "399879775",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 2 (1.00, 0.00, 0.00)/Door side wall",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+    ]
+  },
+  {
+    "id": "484963707",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 3 (1.00, 0.00, 0.00)/Door lintel",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+    ]
+  },
+  {
+    "id": "526841238",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Data Import Experience/Above doorway warm skin",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Room02/LightYellow.mat"
+    ]
+  },
+  {
+    "id": "551022235",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 4 (0.00, 0.00, 1.00)/Door side wall",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+    ]
+  },
+  {
+    "id": "611348880",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 03 - DATA CLEANING/Data Cleaning Experience/Mint door-side skin",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Room03/Mint.mat"
+    ]
+  },
+  {
+    "id": "657525596",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 03 - DATA CLEANING/Data Cleaning Experience/Mint door crown skin",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Room03/Mint.mat"
+    ]
+  },
+  {
+    "id": "731200971",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 1 (0.00, 0.00, -1.00)/Solid wall",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+    ]
+  },
+  {
+    "id": "735560588",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 5 (-1.00, 0.00, 0.00)/Door side wall",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+    ]
+  },
+  {
+    "id": "855402528",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 3 (0.00, 0.00, -1.00)/Solid wall",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+    ]
+  },
+  {
+    "id": "898133842",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 6 (-1.00, 0.00, 0.00)/Door side wall",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+    ]
+  },
+  {
+    "id": "974540695",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Data Import Experience/Door-side warm skin",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Room02/LightYellow.mat"
+    ]
+  },
+  {
+    "id": "1000421824",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 5 (0.00, 0.00, 1.00)/Solid wall",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+    ]
+  },
+  {
+    "id": "1056819700",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 2 (0.00, 0.00, -1.00)/Solid wall",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+    ]
+  },
+  {
+    "id": "1062273366",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Data Import Experience/Warm wall skin",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Room02/LightYellow.mat"
+    ]
+  },
+  {
+    "id": "1209144964",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 5 (-1.00, 0.00, 0.00)/Door lintel",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+    ]
+  },
+  {
+    "id": "1235577153",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 1 (1.00, 0.00, 0.00)/Door side wall",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+    ]
+  },
+  {
+    "id": "1240571036",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 5 (-1.00, 0.00, 0.00)/Door side wall",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+    ]
+  },
+  {
+    "id": "1265449897",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 2 (1.00, 0.00, 0.00)/Door side wall",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+    ]
+  },
+  {
+    "id": "1267721768",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 1 (1.00, 0.00, 0.00)/Door lintel",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+    ]
+  },
+  {
+    "id": "1323543140",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 03 - DATA CLEANING/Data Cleaning Experience/Mint door crown skin",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Room03/Mint.mat"
+    ]
+  },
+  {
+    "id": "1332217495",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Data Import Experience/Above doorway warm skin",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Room02/LightYellow.mat"
+    ]
+  },
+  {
+    "id": "1344177782",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 2 (0.00, 0.00, 1.00)/Solid wall",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+    ]
+  },
+  {
+    "id": "1358525854",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 1 (1.00, 0.00, 0.00)/Door side wall",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+    ]
+  },
+  {
+    "id": "1372773435",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 03 - DATA CLEANING/Data Cleaning Experience/Mint interior skin",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Room03/Mint.mat"
+    ]
+  },
+  {
+    "id": "1393161843",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 03 - DATA CLEANING/Data Cleaning Experience/Mint door-side skin",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Room03/Mint.mat"
+    ]
+  },
+  {
+    "id": "1472998195",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 6 (0.00, 0.00, 1.00)/Solid wall",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+    ]
+  },
+  {
+    "id": "1495564643",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 7 (-1.00, 0.00, 0.00)/Solid wall",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+    ]
+  },
+  {
+    "id": "1520311014",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 5 (1.00, 0.00, 0.00)/Solid wall",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+    ]
+  },
+  {
+    "id": "1565256487",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 6 (-1.00, 0.00, 0.00)/Door side wall",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+    ]
+  },
+  {
+    "id": "1619607570",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Data Import Experience/Door-side warm skin",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Room02/LightYellow.mat"
+    ]
+  },
+  {
+    "id": "1657114774",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 3 (0.00, 0.00, 1.00)/Solid wall",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+    ]
+  },
+  {
+    "id": "1663502634",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 4 (0.00, 0.00, 1.00)/Door side wall",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+    ]
+  },
+  {
+    "id": "1666704358",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 3 (1.00, 0.00, 0.00)/Door side wall",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+    ]
+  },
+  {
+    "id": "1686094412",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 7 (0.00, 0.00, 1.00)/Solid wall",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+    ]
+  },
+  {
+    "id": "1771603289",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 03 - DATA CLEANING/Data Cleaning Experience/Mint door-side skin",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Room03/Mint.mat"
+    ]
+  },
+  {
+    "id": "1796184971",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 4 (1.00, 0.00, 0.00)/Solid wall",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+    ]
+  },
+  {
+    "id": "1850429496",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 4 (0.00, 0.00, -1.00)/Solid wall",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+    ]
+  },
+  {
+    "id": "1959920998",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 03 - DATA CLEANING/Data Cleaning Experience/Mint door-side skin",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Mint.mat"
+    ]
+  },
+  {
+    "id": "1978342522",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 02 - DATA IMPORT/Data Import Experience/Door-side warm skin",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Room02/LightYellow.mat"
+    ]
+  },
+  {
+    "id": "1990965440",
+    "path": "NeuroForge Laboratory/Architecture/Boundary 1 (0.00, 0.00, 1.00)/Solid wall",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Laboratory/WarmWhite.mat"
+    ]
+  },
+  {
+    "id": "2115400572",
+    "path": "NeuroForge Laboratory/Seven Rooms/Room 03 - DATA CLEANING/Data Cleaning Experience/Mint interior skin",
+    "materials": [
+      "Assets/_NeuroForge/Materials/Mint.mat"
+    ]
+  }
+]

@@ -1,0 +1,278 @@
+[
+  {
+    "view": "Game/XR camera",
+    "hex": "#FFFFFF",
+    "expected": [
+      255,
+      255,
+      255
+    ],
+    "wall": [
+      255,
+      255,
+      255
+    ],
+    "image": [
+      255,
+      255,
+      255
+    ],
+    "wallError": 0,
+    "imageError": 0,
+    "wallImageError": 0,
+    "passed": true
+  },
+  {
+    "view": "Game/XR camera",
+    "hex": "#B5D8C8",
+    "expected": [
+      181,
+      216,
+      200
+    ],
+    "wall": [
+      181,
+      216,
+      200
+    ],
+    "image": [
+      181,
+      216,
+      200
+    ],
+    "wallError": 0,
+    "imageError": 0,
+    "wallImageError": 0,
+    "passed": true
+  },
+  {
+    "view": "Game/XR camera",
+    "hex": "#F5B8CC",
+    "expected": [
+      245,
+      184,
+      204
+    ],
+    "wall": [
+      245,
+      184,
+      204
+    ],
+    "image": [
+      245,
+      184,
+      204
+    ],
+    "wallError": 0,
+    "imageError": 0,
+    "wallImageError": 0,
+    "passed": true
+  },
+  {
+    "view": "Game/XR camera",
+    "hex": "#FFD54F",
+    "expected": [
+      255,
+      213,
+      79
+    ],
+    "wall": [
+      255,
+      213,
+      79
+    ],
+    "image": [
+      255,
+      213,
+      79
+    ],
+    "wallError": 0,
+    "imageError": 0,
+    "wallImageError": 0,
+    "passed": true
+  },
+  {
+    "view": "Game/XR camera",
+    "hex": "#4285F4",
+    "expected": [
+      66,
+      133,
+      244
+    ],
+    "wall": [
+      66,
+      133,
+      244
+    ],
+    "image": [
+      66,
+      133,
+      244
+    ],
+    "wallError": 0,
+    "imageError": 0,
+    "wallImageError": 0,
+    "passed": true
+  },
+  {
+    "view": "Game/XR camera",
+    "hex": "Actual supplied artwork white",
+    "expected": [
+      255,
+      255,
+      255
+    ],
+    "wall": [
+      255,
+      255,
+      255
+    ],
+    "image": [
+      255,
+      255,
+      255
+    ],
+    "wallError": 0,
+    "imageError": 0,
+    "wallImageError": 0,
+    "passed": true
+  },
+  {
+    "view": "Scene View camera",
+    "hex": "#FFFFFF",
+    "expected": [
+      255,
+      255,
+      255
+    ],
+    "wall": [
+      254,
+      254,
+      254
+    ],
+    "image": [
+      254,
+      254,
+      254
+    ],
+    "wallError": 1,
+    "imageError": 1,
+    "wallImageError": 0,
+    "passed": true
+  },
+  {
+    "view": "Scene View camera",
+    "hex": "#B5D8C8",
+    "expected": [
+      181,
+      216,
+      200
+    ],
+    "wall": [
+      181,
+      216,
+      200
+    ],
+    "image": [
+      181,
+      216,
+      200
+    ],
+    "wallError": 0,
+    "imageError": 0,
+    "wallImageError": 0,
+    "passed": true
+  },
+  {
+    "view": "Scene View camera",
+    "hex": "#F5B8CC",
+    "expected": [
+      245,
+      184,
+      204
+    ],
+    "wall": [
+      245,
+      184,
+      204
+    ],
+    "image": [
+      245,
+      184,
+      204
+    ],
+    "wallError": 0,
+    "imageError": 0,
+    "wallImageError": 0,
+    "passed": true
+  },
+  {
+    "view": "Scene View camera",
+    "hex": "#FFD54F",
+    "expected": [
+      255,
+      213,
+      79
+    ],
+    "wall": [
+      254,
+      213,
+      79
+    ],
+    "image": [
+      254,
+      213,
+      79
+    ],
+    "wallError": 1,
+    "imageError": 1,
+    "wallImageError": 0,
+    "passed": true
+  },
+  {
+    "view": "Scene View camera",
+    "hex": "#4285F4",
+    "expected": [
+      66,
+      133,
+      244
+    ],
+    "wall": [
+      66,
+      134,
+      244
+    ],
+    "image": [
+      66,
+      134,
+      244
+    ],
+    "wallError": 1,
+    "imageError": 1,
+    "wallImageError": 0,
+    "passed": true
+  },
+  {
+    "view": "Scene View camera",
+    "hex": "Actual supplied artwork white",
+    "expected": [
+      255,
+      255,
+      255
+    ],
+    "wall": [
+      254,
+      254,
+      254
+    ],
+    "image": [
+      254,
+      254,
+      254
+    ],
+    "wallError": 1,
+    "imageError": 1,
+    "wallImageError": 0,
+    "passed": true
+  }
+]

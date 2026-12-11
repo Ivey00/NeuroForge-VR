@@ -1,36 +1,38 @@
-{
-  "unity": "2022.3.62f2",
-  "colorSpace": "Linear",
-  "activePipeline": "Assets/_NeuroForge/Settings/NeuroForge_Quest.asset",
-  "supportsHDR": false,
-  "msaa": 4,
-  "ambientMode": "Flat",
-  "ambientColor": "RGBA(0.5800, 0.6300, 0.6100, 1.0000)",
-  "ambientIntensity": 1.0,
-  "skybox": "Resources/unity_builtin_extra",
-  "fog": false,
-  "volumes": 0,
-  "lights": [
-    {
-      "name": "Soft laboratory daylight",
-      "active": true,
-      "type": "Directional",
-      "color": "RGBA(1.0000, 1.0000, 1.0000, 1.0000)",
-      "intensity": 0.85,
-      "shadows": "None",
-      "bake": "Realtime",
-      "rotation": "(55.00, 335.00, 0.00)"
-    }
-  ],
-  "bakedLightmaps": 0,
-  "realtimeGI": false,
-  "bakedGI": true,
-  "camera": {
-    "name": "Main Camera",
-    "allowHDR": true,
-    "allowMSAA": true,
-    "stereoTargetEye": 3,
-    "post": false,
-    "allowXR": false
-  }
+﻿{
+    "unity":  "2022.3.62f2",
+    "colorSpace":  "Linear",
+    "activePipeline":  "Assets/_NeuroForge/Settings/NeuroForge_Quest.asset",
+    "supportsHDR":  false,
+    "msaa":  4,
+    "ambientMode":  "Flat",
+    "ambientColor":  "RGBA(0.5800, 0.6300, 0.6100, 1.0000)",
+    "ambientIntensity":  1.0,
+    "skybox":  "Resources/unity_builtin_extra",
+    "fog":  false,
+    "volumes":  0,
+    "lights":  [
+                   {
+                       "name":  "Soft laboratory daylight",
+                       "active":  true,
+                       "type":  "Directional",
+                       "color":  "RGBA(1.0000, 1.0000, 1.0000, 1.0000)",
+                       "intensity":  0.85,
+                       "shadows":  "None",
+                       "bake":  "Realtime",
+                       "rotation":  "(55.00, 335.00, 0.00)"
+                   }
+               ],
+    "bakedLightmaps":  0,
+    "realtimeGI":  false,
+    "bakedGI":  true,
+    "camera":  {
+                   "name":  "Main Camera",
+                   "allowHDR":  true,
+                   "allowMSAA":  true,
+                   "stereoTargetEye":  3,
+                   "post":  false,
+                   "allowXR":  null,
+                   "hasAdditionalData":  false,
+                   "note":  "No per-camera URP override component; pipeline defaults apply. This does not disable XR."
+               }
 }

@@ -1,0 +1,45 @@
+{
+  "mode": "Saved wall material, UI color path and preserved lit assets",
+  "results": [
+    {
+      "check": "All architectural walls share one white material",
+      "passed": true,
+      "evidence": "48 wall faces/skins/lintels; decorative trims and columns excluded"
+    },
+    {
+      "check": "Installed opaque URP Unlit",
+      "passed": true,
+      "evidence": "Predictable Base Map color, no light tint or shading"
+    },
+    {
+      "check": "Non-wall material assignments unchanged",
+      "passed": true,
+      "evidence": "Floors, ceilings, furniture, machines, doors, props and decorative trims"
+    },
+    {
+      "check": "Neutral ambient hue",
+      "passed": true,
+      "evidence": "Original luminance retained; no intensity boost"
+    },
+    {
+      "check": "No new grading, AO or fog",
+      "passed": true,
+      "evidence": "No new post-processing or lighting features"
+    },
+    {
+      "check": "Linear color space retained",
+      "passed": true,
+      "evidence": "Correct linear-light rendering; no Gamma workaround"
+    },
+    {
+      "check": "Educational images keep sRGB, white tint and UI Unlit",
+      "passed": true,
+      "evidence": "Original pixels/proportions preserved, lit independently of room lights"
+    },
+    {
+      "check": "Furniture keeps URP Lit shading",
+      "passed": true,
+      "evidence": "33 mesh renderers in the furnished cleaning room retain Lit shading"
+    }
+  ]
+}
