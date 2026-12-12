@@ -1,0 +1,129 @@
+[
+  {
+    "name": "Console",
+    "source": "Assets/_NeuroForge/Models/Training-Control-Consol/Meshy_AI_Training_Control_Console_20261212_texture_fbx/Meshy_AI_Training_Control_Console_20261212_texture.fbx",
+    "originalRootRotation": "(270.000, 0.000, 0.000)",
+    "originalRootScale": "(100.000, 100.000, 100.000)",
+    "normalizedSize": "(1.4500, 0.8839, 1.3239)",
+    "center": "(0.0000, 0.4420, 0.0000)",
+    "triangles": 226988,
+    "meshNames": [
+      "Preserved source visual"
+    ],
+    "materials": [
+      {
+        "name": "Console-0",
+        "texture": "Assets/_NeuroForge/Models/Training-Control-Consol/Meshy_AI_Training_Control_Console_20261212_texture_fbx/Meshy_AI_Training_Control_Console_20261212_texture.png",
+        "shader": "Universal Render Pipeline/Lit"
+      }
+    ]
+  },
+  {
+    "name": "CompleteBrainJar",
+    "source": "Assets/_NeuroForge/Models/brain-in-a-jar/source/brain.fbx",
+    "originalRootRotation": "(0.000, 0.000, 0.000)",
+    "originalRootScale": "(1.000, 1.000, 1.000)",
+    "normalizedSize": "(0.8500, 0.9684, 0.8311)",
+    "center": "(0.0000, 0.4842, 0.0000)",
+    "triangles": 65484,
+    "meshNames": [
+      "BezierCurve",
+      "BezierCurve.001",
+      "cerveau",
+      "Circle",
+      "Circle.001",
+      "Cube.001",
+      "Cylinder"
+    ],
+    "materials": [
+      {
+        "name": "CompleteBrainJar-0",
+        "texture": "",
+        "shader": "Universal Render Pipeline/Lit"
+      },
+      {
+        "name": "CompleteBrainJar-1",
+        "texture": "",
+        "shader": "Universal Render Pipeline/Lit"
+      },
+      {
+        "name": "CompleteBrainJar-2",
+        "texture": "",
+        "shader": "Universal Render Pipeline/Lit"
+      },
+      {
+        "name": "CompleteBrainJar-3",
+        "texture": "",
+        "shader": "Universal Render Pipeline/Lit"
+      }
+    ]
+  },
+  {
+    "name": "JarBrain",
+    "source": "Assets/_NeuroForge/Models/jar-brain/source/JARBRAIN.fbx",
+    "originalRootRotation": "(0.000, 0.000, 0.000)",
+    "originalRootScale": "(1.000, 1.000, 1.000)",
+    "normalizedSize": "(0.8500, 0.8348, 0.7245)",
+    "center": "(0.0000, 0.4174, 0.0000)",
+    "triangles": 18003,
+    "meshNames": [
+      "brainlowest",
+      "Cylinder073_Cylinder073",
+      "Group40060",
+      "Group40061",
+      "Object001",
+      "Plane001"
+    ],
+    "materials": [
+      {
+        "name": "JarBrain-0",
+        "texture": "Assets/_NeuroForge/Models/jar-brain/textures/brainlowestDiffuseMap.jpg",
+        "shader": "Universal Render Pipeline/Lit"
+      },
+      {
+        "name": "JarBrain-1",
+        "texture": "Assets/_NeuroForge/Models/jar-brain/textures/jarbrain.jpg",
+        "shader": "Universal Render Pipeline/Lit"
+      },
+      {
+        "name": "JarBrain-2",
+        "texture": "",
+        "shader": "Universal Render Pipeline/Lit"
+      },
+      {
+        "name": "JarBrain-3",
+        "texture": "",
+        "shader": "Universal Render Pipeline/Lit"
+      },
+      {
+        "name": "JarBrain-4",
+        "texture": "",
+        "shader": "Universal Render Pipeline/Lit"
+      }
+    ]
+  },
+  {
+    "name": "Brain",
+    "source": "Assets/_NeuroForge/Models/brain/source/BRAIN.fbx",
+    "originalRootRotation": "(0.000, 0.000, 0.000)",
+    "originalRootScale": "(1.000, 1.000, 1.000)",
+    "normalizedSize": "(0.8500, 0.7128, 1.0778)",
+    "center": "(0.0000, 0.3564, 0.0000)",
+    "triangles": 87000,
+    "meshNames": [
+      "Preserved source visual"
+    ],
+    "materials": [
+      {
+        "name": "Brain-0",
+        "texture": "",
+        "shader": "Universal Render Pipeline/Lit"
+      },
+      {
+        "name": "Brain-1",
+        "texture": "",
+        "shader": "Universal Render Pipeline/Lit"
+      }
+    ]
+  }
+]

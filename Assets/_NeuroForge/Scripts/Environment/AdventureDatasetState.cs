@@ -15,6 +15,16 @@ namespace NeuroForge.Laboratory
         public IReadOnlyList<CleanedStudentRow> TrainRows {get;private set;}
         public IReadOnlyList<CleanedStudentRow> TestRows {get;private set;}
         public bool SplitComplete=>TrainRows!=null && TestRows!=null;
+        public TrainedLogisticModel TrainedModel {get;private set;}
+        public bool TrainingComplete {get;private set;}
+        public void InvalidateTraining(){TrainedModel=null;TrainingComplete=false;}
+        public bool PublishTrainedModel(TrainedLogisticModel model)
+        {
+            if(!SplitComplete || model==null || model.TrainingSignature!=LogisticTraining.Signature(TrainRows))return false;
+            TrainedModel=model;TrainingComplete=false;return true;
+        }
+        public bool CompleteTraining(){if(TrainedModel==null || TrainingComplete)return false;TrainingComplete=true;return true;}
+        public void ReopenSplitForCorrection(){InvalidateTraining();TrainRows=null;TestRows=null;}
         public bool PublishSplit(DataSplitAssignment split)
         {
             if(!EDAComplete || SplitComplete || split==null || !ReferenceEquals(split.Source,CleanedRows) || !split.Valid || split.Finalized)return false;

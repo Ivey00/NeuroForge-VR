@@ -107,5 +107,11 @@ namespace NeuroForge.Laboratory
             if(!state.PublishSplit(assignment))return false;
             trainingDoor.SetLocked(false);if(status)status.text="Split ready! Model Training is open.";return true;
         }
+        public bool ReopenForCorrection()
+        {
+            if(!Ready)return false;state.ReopenSplitForCorrection();assignment.ReopenForCorrection();
+            // Keep the return route open; the user's memberships are retained for editing.
+            trainingDoor.SetLocked(false);Reflow();if(status)status.text="Correct your choices, then press Split Data again.";return true;
+        }
     }
 }

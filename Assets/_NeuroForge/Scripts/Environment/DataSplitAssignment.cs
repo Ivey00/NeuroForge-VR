@@ -32,5 +32,6 @@ namespace NeuroForge.Laboratory
         }
         public bool Valid=>Count(SplitDestination.Tray)==0 && Count(SplitDestination.Train)==TrainCapacity && Count(SplitDestination.Test)==TestCapacity && membership.Count==Source.Count;
         public bool FinalizeAssignment(){if(Finalized || !Valid)return false;Finalized=true;return true;}
+        public void ReopenForCorrection(){Finalized=false;}
     }
 }

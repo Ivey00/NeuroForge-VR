@@ -1,0 +1,19 @@
+{
+    "baselineCommit":  "b734f4f",
+    "snapshotMatchesBaseline":  true,
+    "outsideRoom06Blocks":  3132,
+    "outsideRoom06Changed":  [
+
+                             ],
+    "globalSettingsCompared":  4,
+    "globalSettingsChanged":  [
+
+                              ],
+    "originalModelDataXRPackageSettingsChanges":  [
+
+                                                  ],
+    "passed":  true,
+    "originalMaterialPrefabChanges":  [
+
+                                      ]
+}

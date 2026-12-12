@@ -1,0 +1,180 @@
+{
+    "mode": "Pure C# mathematics plus isolated Editor session fixture. All fixtures use explicit test data; the user's live adventure is untouched. No final interaction or physical headset tests.",
+    "results": [
+        {
+            "check": "Stable sigmoid extremes",
+            "evidence": "Overflow-safe positive/negative branches",
+            "passed": true
+        },
+        {
+            "check": "Stable binary cross entropy",
+            "evidence": "Log-sum-exp identity; no log(0)",
+            "passed": true
+        },
+        {
+            "check": "Mean: 7 Train (120 manual memberships): real learning is finite and decreases objective",
+            "evidence": "Actual gradient steps on every possible 3-record held-out selection; no Test probabilities calculated",
+            "passed": true
+        },
+        {
+            "check": "Mean: 7 Train (120 manual memberships): Train-only normalization and original-unit equation",
+            "evidence": "Means and original-space scores checked independently",
+            "passed": true
+        },
+        {
+            "check": "Mean: 7 Train (120 manual memberships): no Test leakage or source mutation",
+            "evidence": "Exact full-precision row signatures and disjoint original IDs",
+            "passed": true
+        },
+        {
+            "check": "Mean: 7 Train (120 manual memberships): inference metadata is complete",
+            "evidence": "Weights/bias, means/scales, feature order, threshold, settings, training IDs and signature",
+            "passed": true
+        },
+        {
+            "check": "Mean: 7 Train (120 manual memberships): clipped learned line has zero score",
+            "evidence": "Every visible endpoint satisfies the actual learned equation",
+            "passed": true
+        },
+        {
+            "check": "Median: 6 Train (84 manual memberships): real learning is finite and decreases objective",
+            "evidence": "Actual gradient steps on every possible 3-record held-out selection; no Test probabilities calculated",
+            "passed": true
+        },
+        {
+            "check": "Median: 6 Train (84 manual memberships): Train-only normalization and original-unit equation",
+            "evidence": "Means and original-space scores checked independently",
+            "passed": true
+        },
+        {
+            "check": "Median: 6 Train (84 manual memberships): no Test leakage or source mutation",
+            "evidence": "Exact full-precision row signatures and disjoint original IDs",
+            "passed": true
+        },
+        {
+            "check": "Median: 6 Train (84 manual memberships): inference metadata is complete",
+            "evidence": "Weights/bias, means/scales, feature order, threshold, settings, training IDs and signature",
+            "passed": true
+        },
+        {
+            "check": "Median: 6 Train (84 manual memberships): clipped learned line has zero score",
+            "evidence": "Every visible endpoint satisfies the actual learned equation",
+            "passed": true
+        },
+        {
+            "check": "Drop: 6 Train (84 manual memberships): real learning is finite and decreases objective",
+            "evidence": "Actual gradient steps on every possible 3-record held-out selection; no Test probabilities calculated",
+            "passed": true
+        },
+        {
+            "check": "Drop: 6 Train (84 manual memberships): Train-only normalization and original-unit equation",
+            "evidence": "Means and original-space scores checked independently",
+            "passed": true
+        },
+        {
+            "check": "Drop: 6 Train (84 manual memberships): no Test leakage or source mutation",
+            "evidence": "Exact full-precision row signatures and disjoint original IDs",
+            "passed": true
+        },
+        {
+            "check": "Drop: 6 Train (84 manual memberships): inference metadata is complete",
+            "evidence": "Weights/bias, means/scales, feature order, threshold, settings, training IDs and signature",
+            "passed": true
+        },
+        {
+            "check": "Drop: 6 Train (84 manual memberships): clipped learned line has zero score",
+            "evidence": "Every visible endpoint satisfies the actual learned equation",
+            "passed": true
+        },
+        {
+            "check": "All manual 9/10-row paths covered",
+            "evidence": "120 mean + 84 median + 84 drop memberships; pure fixtures, not the user's current split",
+            "passed": true
+        },
+        {
+            "check": "Deterministic optimization",
+            "evidence": "Same actual fixture and zero initialization, no reshuffle",
+            "passed": true
+        },
+        {
+            "check": "Independent first-step gradient",
+            "evidence": "Expected derivative of BCE at zero weights; regularizer gradient initially zero",
+            "passed": true
+        },
+        {
+            "check": "Single-class training rejected",
+            "evidence": "No artificial negative records and no Test fallback",
+            "passed": true
+        },
+        {
+            "check": "Null and empty inputs rejected",
+            "evidence": "Unavailable Train Set never replaced with reference Excel data",
+            "passed": true
+        },
+        {
+            "check": "Invalid features, labels and duplicate IDs rejected",
+            "evidence": "Explicit finite numerical validation and stable record IDs",
+            "passed": true
+        },
+        {
+            "check": "Unsafe configuration rejected",
+            "evidence": "No invalid loop or optimizer state",
+            "passed": true
+        },
+        {
+            "check": "Zero-variance feature safe",
+            "evidence": "No normalization divide by zero",
+            "passed": true
+        },
+        {
+            "check": "Early completion is honest",
+            "evidence": "Actual 2/500 iterations, not a fake 100 percent",
+            "passed": true
+        },
+        {
+            "check": "Running settings are copied",
+            "evidence": "Inspector/source edits cannot alter an in-flight configuration",
+            "passed": true
+        },
+        {
+            "check": "Vertical boundary",
+            "evidence": "No division by weight 2",
+            "passed": true
+        },
+        {
+            "check": "Horizontal boundary",
+            "evidence": "No division by weight 1",
+            "passed": true
+        },
+        {
+            "check": "Degenerate and out-of-view boundary safe",
+            "evidence": "No invented separator for undefined, invisible or corner-only cases",
+            "passed": true
+        },
+        {
+            "check": "Non-finite inference input rejected",
+            "evidence": "Invalid input does not produce a stored NaN prediction",
+            "passed": true
+        },
+        {
+            "check": "Session publishes actual trained model",
+            "evidence": "Isolated state uses its real Train snapshot",
+            "passed": true
+        },
+        {
+            "check": "Completion is one-time",
+            "evidence": "No repeated progression increment",
+            "passed": true
+        },
+        {
+            "check": "Reset clears obsolete model, preserves split",
+            "evidence": "No retraining or Test evaluation during reset",
+            "passed": true
+        },
+        {
+            "check": "Explicit correction keeps records and membership",
+            "evidence": "Only publication/finalization reset; no automatic transfers or source mutation",
+            "passed": true
+        }
+    ]
+}

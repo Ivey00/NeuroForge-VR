@@ -1,0 +1,14 @@
+[
+    {
+        "suite":  "Mathematics",
+        "passed":  35,
+        "total":  35,
+        "mode":  "Pure C# mathematics plus isolated Editor session fixture. All fixtures use explicit test data; the user\u0027s live adventure is untouched. No final interaction or physical headset tests."
+    },
+    {
+        "suite":  "Static",
+        "passed":  13,
+        "total":  13,
+        "mode":  "Saved Editor integration only; no interactive Play Mode or physical headset claim"
+    }
+]
