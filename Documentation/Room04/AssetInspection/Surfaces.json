@@ -1,0 +1,226 @@
+[
+  {
+    "machine": "StatisticsAnalyzer",
+    "label": "Hours",
+    "position": [
+      -0.217350155,
+      0.337676942,
+      -0.215122148
+    ],
+    "normal": [
+      0.00335531752,
+      0.7992897,
+      -0.600936353
+    ]
+  },
+  {
+    "machine": "StatisticsAnalyzer",
+    "label": "Absences",
+    "position": [
+      8.14907253E-10,
+      0.337879777,
+      -0.217657685
+    ],
+    "normal": [
+      -0.00223225774,
+      0.821931362,
+      -0.569582045
+    ]
+  },
+  {
+    "machine": "StatisticsAnalyzer",
+    "label": "Analyze",
+    "position": [
+      0.22491017,
+      0.346224725,
+      -0.227101564
+    ],
+    "normal": [
+      -0.00509255845,
+      0.8053764,
+      -0.5927418
+    ]
+  },
+  {
+    "machine": "StatisticsAnalyzer",
+    "label": "Minimum",
+    "position": [
+      -0.200340152,
+      0.46350652,
+      -0.08158931
+    ],
+    "normal": [
+      -0.014996184,
+      0.00166539813,
+      -0.999886155
+    ]
+  },
+  {
+    "machine": "StatisticsAnalyzer",
+    "label": "Average",
+    "position": [
+      1.36205927E-08,
+      0.4635074,
+      -0.0816007257
+    ],
+    "normal": [
+      0.009350402,
+      0.024583878,
+      -0.999654055
+    ]
+  },
+  {
+    "machine": "StatisticsAnalyzer",
+    "label": "Maximum",
+    "position": [
+      0.200340152,
+      0.463497818,
+      -0.08148107
+    ],
+    "normal": [
+      -0.004869336,
+      -0.0159617364,
+      -0.9998607
+    ]
+  },
+  {
+    "machine": "StatisticsAnalyzer",
+    "label": "Feature",
+    "position": [
+      6.600749E-08,
+      0.402698338,
+      -0.05616377
+    ],
+    "normal": [
+      0.00123082276,
+      -0.000856628,
+      -0.9999989
+    ]
+  },
+  {
+    "machine": "StatisticsAnalyzer",
+    "label": "Feedback",
+    "position": [
+      -1.03609636E-08,
+      0.1654369,
+      -0.266273171
+    ],
+    "normal": [
+      0.0133086517,
+      -0.004865956,
+      -0.9998996
+    ]
+  },
+  {
+    "machine": "DistributionVisualizer",
+    "label": "Hours",
+    "position": [
+      -0.1622881,
+      0.26351735,
+      -0.512191534
+    ],
+    "normal": [
+      -0.03806142,
+      0.8901372,
+      -0.4541004
+    ]
+  },
+  {
+    "machine": "DistributionVisualizer",
+    "label": "Absences",
+    "position": [
+      2.10711733E-08,
+      0.263303071,
+      -0.5095128
+    ],
+    "normal": [
+      -0.00153792254,
+      0.869210243,
+      -0.4944402
+    ]
+  },
+  {
+    "machine": "DistributionVisualizer",
+    "label": "Results",
+    "position": [
+      0.160524115,
+      0.263517052,
+      -0.512187243
+    ],
+    "normal": [
+      0.03963893,
+      0.8843723,
+      -0.465096265
+    ]
+  },
+  {
+    "machine": "DistributionVisualizer",
+    "label": "Platform",
+    "position": [
+      1.83470547E-07,
+      0.484000862,
+      -0.0829154253
+    ],
+    "normal": [
+      0.0009506638,
+      0.999999344,
+      0.0006468408
+    ]
+  },
+  {
+    "machine": "DistributionVisualizer",
+    "label": "Feedback",
+    "position": [
+      9.19681E-09,
+      0.134254515,
+      -0.489099324
+    ],
+    "normal": [
+      0.019871356,
+      -0.0297174975,
+      -0.9993608
+    ]
+  },
+  {
+    "machine": "RelationshipExplorer",
+    "label": "Start",
+    "position": [
+      0.26082015,
+      0.26560697,
+      -0.3864638
+    ],
+    "normal": [
+      0.00116451352,
+      0.860038936,
+      -0.510227263
+    ]
+  },
+  {
+    "machine": "RelationshipExplorer",
+    "label": "Information",
+    "position": [
+      -0.103950053,
+      0.231702209,
+      -0.34189263
+    ],
+    "normal": [
+      -0.000784655,
+      0.7268195,
+      -0.686828
+    ]
+  },
+  {
+    "machine": "RelationshipExplorer",
+    "label": "Projection",
+    "position": [
+      3.22470441E-08,
+      0.5368582,
+      -0.222015128
+    ],
+    "normal": [
+      -0.07586231,
+      -0.38680172,
+      -0.919037163
+    ]
+  }
+]

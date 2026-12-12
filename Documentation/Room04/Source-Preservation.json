@@ -1,0 +1,17 @@
+﻿{
+    "baseline":  "bd2bfcc",
+    "originalPaths":  2568,
+    "unchangedOriginalPaths":  2562,
+    "intentionalExistingChanges":  [
+                                       "Assets/_NeuroForge/Scenes/NeuroForge_Main.unity",
+                                       "Assets/_NeuroForge/Scripts/Environment/AdventureDatasetState.cs",
+                                       "Assets/_NeuroForge/Tests/ValidationInputRecovery.cs",
+                                       "Assets/_NeuroForge/UI/Data-Distribution.png.meta",
+                                       "Assets/_NeuroForge/UI/Descriptive-Statistics.png.meta",
+                                       "Assets/_NeuroForge/UI/Explore-Relationship.png.meta"
+                                   ],
+    "unexpectedExistingChanges":  [
+
+                                  ],
+    "passed":  true
+}

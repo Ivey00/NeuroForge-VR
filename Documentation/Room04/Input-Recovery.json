@@ -1,0 +1,20 @@
+{
+  "mode": "Editor device-state recovery, not a human native-input test",
+  "results": [
+    {
+      "check": "Normal validation teardown",
+      "passed": true,
+      "evidence": "Native devices enabled; no suite devices remain"
+    },
+    {
+      "check": "Room04 orphan names recognized",
+      "passed": true,
+      "evidence": "New suite participates in existing interrupted-test recovery"
+    },
+    {
+      "check": "Interrupted validation recovery",
+      "passed": true,
+      "evidence": "Owned virtual devices removed and native keyboard/mouse reenabled"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "name": "StatisticsAnalyzer",
+    "size": "(1.2000, 0.8267, 0.5579)",
+    "center": "(0.0000, 0.4134, 0.0000)",
+    "triangles": 143452
+  },
+  {
+    "name": "DistributionVisualizer",
+    "size": "(1.1200, 0.6928, 1.0598)",
+    "center": "(0.0000, 0.3464, 0.0000)",
+    "triangles": 270170
+  },
+  {
+    "name": "RelationshipExplorer",
+    "size": "(1.2000, 0.9244, 0.8688)",
+    "center": "(0.0000, 0.4622, 0.0000)",
+    "triangles": 153558
+  }
+]

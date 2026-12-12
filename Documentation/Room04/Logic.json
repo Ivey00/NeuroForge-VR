@@ -1,0 +1,135 @@
+{
+    "mode": "Pure C# calculations using all three existing CleaningPractice paths",
+    "results": [
+        {
+            "check": "Mean: snapshot and precise statistics",
+            "evidence": "No rounded values enter calculations",
+            "passed": true
+        },
+        {
+            "check": "Mean: hours bins",
+            "evidence": "Contiguous [1,3), [3,5), [5,7), [7,9)",
+            "passed": true
+        },
+        {
+            "check": "Mean: absence bins",
+            "evidence": "Fractional replacement belongs to [3,6)",
+            "passed": true
+        },
+        {
+            "check": "Mean: categories",
+            "evidence": "Pass then Fail",
+            "passed": true
+        },
+        {
+            "check": "Mean: every view totals actual rows",
+            "evidence": "No record dropped from charts",
+            "passed": true
+        },
+        {
+            "check": "Mean: common scale",
+            "evidence": "Data-derived scale shared across views",
+            "passed": true
+        },
+        {
+            "check": "Mean: culture-safe display",
+            "evidence": "Invariant decimal point",
+            "passed": true
+        },
+        {
+            "check": "Median: snapshot and precise statistics",
+            "evidence": "No rounded values enter calculations",
+            "passed": true
+        },
+        {
+            "check": "Median: hours bins",
+            "evidence": "Contiguous [1,3), [3,5), [5,7), [7,9)",
+            "passed": true
+        },
+        {
+            "check": "Median: absence bins",
+            "evidence": "Fractional replacement belongs to [3,6)",
+            "passed": true
+        },
+        {
+            "check": "Median: categories",
+            "evidence": "Pass then Fail",
+            "passed": true
+        },
+        {
+            "check": "Median: every view totals actual rows",
+            "evidence": "No record dropped from charts",
+            "passed": true
+        },
+        {
+            "check": "Median: common scale",
+            "evidence": "Data-derived scale shared across views",
+            "passed": true
+        },
+        {
+            "check": "Median: culture-safe display",
+            "evidence": "Invariant decimal point",
+            "passed": true
+        },
+        {
+            "check": "Drop row: snapshot and precise statistics",
+            "evidence": "No rounded values enter calculations",
+            "passed": true
+        },
+        {
+            "check": "Drop row: hours bins",
+            "evidence": "Contiguous [1,3), [3,5), [5,7), [7,9)",
+            "passed": true
+        },
+        {
+            "check": "Drop row: absence bins",
+            "evidence": "Fractional replacement belongs to [3,6)",
+            "passed": true
+        },
+        {
+            "check": "Drop row: categories",
+            "evidence": "Pass then Fail",
+            "passed": true
+        },
+        {
+            "check": "Drop row: every view totals actual rows",
+            "evidence": "No record dropped from charts",
+            "passed": true
+        },
+        {
+            "check": "Drop row: common scale",
+            "evidence": "Data-derived scale shared across views",
+            "passed": true
+        },
+        {
+            "check": "Drop row: culture-safe display",
+            "evidence": "Invariant decimal point",
+            "passed": true
+        },
+        {
+            "check": "Empty intervals retained",
+            "evidence": "Actual source subset, no invented records",
+            "passed": true
+        },
+        {
+            "check": "Empty snapshot rejected",
+            "evidence": "No divide-by-zero or fake fallback",
+            "passed": true
+        },
+        {
+            "check": "Zero range has safe positive extent",
+            "evidence": "No scatter division by zero",
+            "passed": true
+        },
+        {
+            "check": "Small datasets use all available students",
+            "evidence": "Threshold adapts without inventing records",
+            "passed": true
+        },
+        {
+            "check": "Honest fractional interval labels",
+            "evidence": "No gaps implied by integer-only labels",
+            "passed": true
+        }
+    ]
+}

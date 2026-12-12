@@ -1,0 +1,26 @@
+{
+  "playing": false,
+  "scene": "Assets/_NeuroForge/Scenes/NeuroForge_Main.unity",
+  "dirty": false,
+  "missingScripts": 0,
+  "nativeDevices": [
+    {
+      "name": "Keyboard",
+      "enabled": true
+    },
+    {
+      "name": "Mouse",
+      "enabled": true
+    }
+  ],
+  "validationDevices": [],
+  "fontPreset": "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Drop Shadow.mat",
+  "sourceTriangles": 567180,
+  "ambient": "RGBA(0.617926, 0.617926, 0.617926, 1.000000)",
+  "lights": [
+    {
+      "name": "Soft laboratory daylight",
+      "intensity": 0.85
+    }
+  ]
+}

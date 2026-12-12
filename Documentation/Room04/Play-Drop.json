@@ -1,0 +1,335 @@
+{
+    "mode": "Editor Play Mode: actual XR UI raycasts with synthetic mouse/keyboard and pose fixtures. No physical headset claim.",
+    "results": [
+        {
+            "check": "No dataset fallback or premature station access",
+            "evidence": "Import and clean the actual data before EDA",
+            "passed": true
+        },
+        {
+            "check": "StatisticsAnalyzer machine (move this root) collision-aware furniture stop",
+            "evidence": "Actual CharacterController.Move progress=0.2700024; no locomotion provider disabled",
+            "passed": true
+        },
+        {
+            "check": "DistributionVisualizer machine (move this root) collision-aware furniture stop",
+            "evidence": "Actual CharacterController.Move progress=0.2700001; no locomotion provider disabled",
+            "passed": true
+        },
+        {
+            "check": "RelationshipExplorer machine (move this root) collision-aware furniture stop",
+            "evidence": "Actual CharacterController.Move progress=0.2700024; no locomotion provider disabled",
+            "passed": true
+        },
+        {
+            "check": "Actual cleaning snapshot received",
+            "evidence": "Existing CleaningPractice and PublishCleaned; no replacement dataset",
+            "passed": true
+        },
+        {
+            "check": "Sequential station guards",
+            "evidence": "No completion before the required interactions",
+            "passed": true
+        },
+        {
+            "check": "Initial statistics placeholders",
+            "evidence": "No fabricated initial values",
+            "passed": true
+        },
+        {
+            "check": "Action 0 actual UI ray hit",
+            "evidence": "Expected=Invisible button - Hours hit=Invisible button - Hours enabled=True",
+            "passed": true
+        },
+        {
+            "check": "Action 0 XR click dispatch",
+            "evidence": "click events=1 held UI press=1 UI enabled=True simulator trigger=True:1 mouse=True:1 mode=Controller selected=True/False",
+            "passed": true
+        },
+        {
+            "check": "Clock selects Study Hours",
+            "evidence": "Actual left-controller UI click",
+            "passed": true
+        },
+        {
+            "check": "Action 2 actual UI ray hit",
+            "evidence": "Expected=Invisible button - Analyze hit=Invisible button - Analyze enabled=True",
+            "passed": true
+        },
+        {
+            "check": "Action 2 XR click dispatch",
+            "evidence": "click events=1 held UI press=1 UI enabled=True simulator trigger=True:1 mouse=True:1 mode=Controller selected=False/True",
+            "passed": true
+        },
+        {
+            "check": "Hours statistics correct",
+            "evidence": "Min/mean/max derived from current cleaned rows",
+            "passed": true
+        },
+        {
+            "check": "One feature does not advance",
+            "evidence": "Independent analyzed-feature flags",
+            "passed": true
+        },
+        {
+            "check": "Action 1 actual UI ray hit",
+            "evidence": "Expected=Invisible button - Absences hit=Invisible button - Absences enabled=True",
+            "passed": true
+        },
+        {
+            "check": "Action 1 XR click dispatch",
+            "evidence": "click events=1 held UI press=1 UI enabled=True simulator trigger=True:1 mouse=True:1 mode=Controller selected=False/True",
+            "passed": true
+        },
+        {
+            "check": "Feature switch clears stale values",
+            "evidence": "People icon selects Absences",
+            "passed": true
+        },
+        {
+            "check": "Action 2 actual UI ray hit",
+            "evidence": "Expected=Invisible button - Analyze hit=Invisible button - Analyze enabled=True",
+            "passed": true
+        },
+        {
+            "check": "Action 2 XR click dispatch",
+            "evidence": "click events=1 held UI press=1 UI enabled=True simulator trigger=True:1 mouse=True:1 mode=Controller selected=False/True",
+            "passed": true
+        },
+        {
+            "check": "Fractional absences retained",
+            "evidence": "Full precision internally; invariant two-decimal display",
+            "passed": true
+        },
+        {
+            "check": "Both analyses advance exactly once",
+            "evidence": "Distribution is now enabled",
+            "passed": true
+        },
+        {
+            "check": "Action 3 actual UI ray hit",
+            "evidence": "Expected=Invisible button - Hours hit=Invisible button - Hours enabled=True",
+            "passed": true
+        },
+        {
+            "check": "Action 3 XR click dispatch",
+            "evidence": "click events=1 held UI press=1 UI enabled=True simulator trigger=True:1 mouse=True:1 mode=Controller selected=False/True",
+            "passed": true
+        },
+        {
+            "check": "View 0 exact frequencies and total",
+            "evidence": "3,2,2,2",
+            "passed": true
+        },
+        {
+            "check": "View 0 common scale and bar geometry",
+            "evidence": "Adjacent numeric bins; separated categorical bars",
+            "passed": true
+        },
+        {
+            "check": "View 0 no object accumulation",
+            "evidence": "Four pooled bars; labels and axes reused",
+            "passed": true
+        },
+        {
+            "check": "View 0 labels clear original mesh",
+            "evidence": "Actual supplied mesh ray test from the normal viewing position, not just text bounds",
+            "passed": true
+        },
+        {
+            "check": "Partial distributions do not advance 0",
+            "evidence": "Each view tracked independently",
+            "passed": true
+        },
+        {
+            "check": "Action 4 actual UI ray hit",
+            "evidence": "Expected=Invisible button - Absences hit=Invisible button - Absences enabled=True",
+            "passed": true
+        },
+        {
+            "check": "Action 4 XR click dispatch",
+            "evidence": "click events=1 held UI press=1 UI enabled=True simulator trigger=True:1 mouse=True:1 mode=Controller selected=False/True",
+            "passed": true
+        },
+        {
+            "check": "View 1 exact frequencies and total",
+            "evidence": "4,2,3",
+            "passed": true
+        },
+        {
+            "check": "View 1 common scale and bar geometry",
+            "evidence": "Adjacent numeric bins; separated categorical bars",
+            "passed": true
+        },
+        {
+            "check": "View 1 no object accumulation",
+            "evidence": "Four pooled bars; labels and axes reused",
+            "passed": true
+        },
+        {
+            "check": "View 1 labels clear original mesh",
+            "evidence": "Actual supplied mesh ray test from the normal viewing position, not just text bounds",
+            "passed": true
+        },
+        {
+            "check": "Partial distributions do not advance 1",
+            "evidence": "Each view tracked independently",
+            "passed": true
+        },
+        {
+            "check": "Action 5 actual UI ray hit",
+            "evidence": "Expected=Invisible button - Results hit=Invisible button - Results enabled=True",
+            "passed": true
+        },
+        {
+            "check": "Action 5 XR click dispatch",
+            "evidence": "click events=1 held UI press=1 UI enabled=True simulator trigger=True:1 mouse=True:1 mode=Controller selected=False/True",
+            "passed": true
+        },
+        {
+            "check": "View 2 exact frequencies and total",
+            "evidence": "5,4",
+            "passed": true
+        },
+        {
+            "check": "View 2 common scale and bar geometry",
+            "evidence": "Adjacent numeric bins; separated categorical bars",
+            "passed": true
+        },
+        {
+            "check": "View 2 no object accumulation",
+            "evidence": "Four pooled bars; labels and axes reused",
+            "passed": true
+        },
+        {
+            "check": "View 2 labels clear original mesh",
+            "evidence": "Actual supplied mesh ray test from the normal viewing position, not just text bounds",
+            "passed": true
+        },
+        {
+            "check": "Three views enable Relationships",
+            "evidence": "No NOVA dependency",
+            "passed": true
+        },
+        {
+            "check": "Rapid switching cancels safely",
+            "evidence": "No overlapping charts or duplicate objects",
+            "passed": true
+        },
+        {
+            "check": "Action 6 actual UI ray hit",
+            "evidence": "Expected=Invisible button - Start hit=Invisible button - Start enabled=True",
+            "passed": true
+        },
+        {
+            "check": "Action 6 XR click dispatch",
+            "evidence": "click events=1 held UI press=1 UI enabled=True simulator trigger=True:1 mouse=True:1 mode=Controller selected=False/True",
+            "passed": true
+        },
+        {
+            "check": "One sphere per real student",
+            "evidence": "Stable source IDs; no extra data dimension",
+            "passed": true
+        },
+        {
+            "check": "Exact positions and outcome colors",
+            "evidence": "Actual hours/absences mapped into the chart plane",
+            "passed": true
+        },
+        {
+            "check": "Independent known coordinate anchors",
+            "evidence": "Known (1,8), (8,0), and imputed coordinates checked independently of Project()",
+            "passed": true
+        },
+        {
+            "check": "Student 1 actual UI ray hit",
+            "evidence": "Expected=Scatter selection surface hit=Scatter selection surface enabled=True",
+            "passed": true
+        },
+        {
+            "check": "Student 1 selected data correct",
+            "evidence": "Actual controller trigger updates the integrated display",
+            "passed": true
+        },
+        {
+            "check": "Repeat student actual UI ray hit",
+            "evidence": "Expected=Scatter selection surface hit=Scatter selection surface enabled=True",
+            "passed": true
+        },
+        {
+            "check": "Repeat selection does not count twice",
+            "evidence": "Distinct RecordId set",
+            "passed": true
+        },
+        {
+            "check": "Inspection threshold enforced 0",
+            "evidence": "Start plus fewer than three distinct records is insufficient",
+            "passed": true
+        },
+        {
+            "check": "Student 5 actual UI ray hit",
+            "evidence": "Expected=Scatter selection surface hit=Scatter selection surface enabled=True",
+            "passed": true
+        },
+        {
+            "check": "Student 5 selected data correct",
+            "evidence": "Actual controller trigger updates the integrated display",
+            "passed": true
+        },
+        {
+            "check": "Inspection threshold enforced 1",
+            "evidence": "Start plus fewer than three distinct records is insufficient",
+            "passed": true
+        },
+        {
+            "check": "Student 9 actual UI ray hit",
+            "evidence": "Expected=Scatter selection surface hit=Scatter selection surface enabled=True",
+            "passed": true
+        },
+        {
+            "check": "Student 9 selected data correct",
+            "evidence": "Actual controller trigger updates the integrated display",
+            "passed": true
+        },
+        {
+            "check": "EDA completion and Data Split transition",
+            "evidence": "Three distinct records; no voice/dialogue gate",
+            "passed": true
+        },
+        {
+            "check": "Completed stations remain revisitable",
+            "evidence": "No duplicate points, progress reset or repeated completion",
+            "passed": true
+        },
+        {
+            "check": "Cleaned dataset unchanged",
+            "evidence": "IDs, full-precision values, ordering and shared snapshot retained",
+            "passed": true
+        },
+        {
+            "check": "Every real record has accurate information",
+            "evidence": "Includes the fractional imputed student, stable IDs and either retained duplicate",
+            "passed": true
+        },
+        {
+            "check": "Coincident original records cycle without jitter",
+            "evidence": "Uncleaned source duplicate pair used only in this test; true feature coordinates preserved",
+            "passed": true
+        },
+        {
+            "check": "Overlap fixture does not alter adventure data",
+            "evidence": "No test records published",
+            "passed": true
+        },
+        {
+            "check": "Original imported dataset unchanged",
+            "evidence": "Official reference preserved",
+            "passed": true
+        },
+        {
+            "check": "Dynamic typography and fitting",
+            "evidence": "",
+            "passed": true
+        }
+    ]
+}

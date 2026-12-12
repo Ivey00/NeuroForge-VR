@@ -1,0 +1,35 @@
+[
+  {
+    "name": "StatisticsAnalyzer",
+    "source": "Assets/_NeuroForge/Models/Statistics-Machine/Meshy_AI_Analytics_Control_Console_20261212_texture_fbx/Meshy_AI_Analytics_Control_Console_20261212_texture.fbx",
+    "baseColor": "Assets/_NeuroForge/Models/Statistics-Machine/Meshy_AI_Analytics_Control_Console_20261212_texture_fbx/Meshy_AI_Analytics_Control_Console_20261212_texture.png",
+    "prefab": "Assets/_NeuroForge/Prefabs/EDA/StatisticsAnalyzer.prefab",
+    "material": "Assets/_NeuroForge/Materials/EDA/StatisticsAnalyzer.mat",
+    "sourceSize": "(1.89711, 1.30700, 0.88202)",
+    "preparedSize": "(1.20000, 0.82673, 0.55791)",
+    "triangles": 143452,
+    "uniformScale": "(0.632540, 0.632540, 0.632540)"
+  },
+  {
+    "name": "DistributionVisualizer",
+    "source": "Assets/_NeuroForge/Models/Data-Distribution/Meshy_AI_Hologram_Command_Console_20261212_texture_fbx/Meshy_AI_Hologram_Command_Console_20261212_texture.fbx",
+    "baseColor": "Assets/_NeuroForge/Models/Data-Distribution/Meshy_AI_Hologram_Command_Console_20261212_texture_fbx/Meshy_AI_Hologram_Command_Console_20261212_texture.png",
+    "prefab": "Assets/_NeuroForge/Prefabs/EDA/DistributionVisualizer.prefab",
+    "material": "Assets/_NeuroForge/Materials/EDA/DistributionVisualizer.mat",
+    "sourceSize": "(1.88330, 1.16499, 1.78202)",
+    "preparedSize": "(1.12000, 0.69282, 1.05977)",
+    "triangles": 270170,
+    "uniformScale": "(0.594700, 0.594700, 0.594700)"
+  },
+  {
+    "name": "RelationshipExplorer",
+    "source": "Assets/_NeuroForge/Models/Data-relationship/Meshy_AI_Holo_Data_Pod_20261212_texture_fbx/Meshy_AI_Holo_Data_Pod_20261212_texture.fbx",
+    "baseColor": "Assets/_NeuroForge/Models/Data-relationship/Meshy_AI_Holo_Data_Pod_20261212_texture_fbx/Meshy_AI_Holo_Data_Pod_20261212_texture.png",
+    "prefab": "Assets/_NeuroForge/Prefabs/EDA/RelationshipExplorer.prefab",
+    "material": "Assets/_NeuroForge/Materials/EDA/RelationshipExplorer.mat",
+    "sourceSize": "(1.89904, 1.46296, 1.37495)",
+    "preparedSize": "(1.20000, 0.92444, 0.86883)",
+    "triangles": 153558,
+    "uniformScale": "(0.631898, 0.631898, 0.631898)"
+  }
+]

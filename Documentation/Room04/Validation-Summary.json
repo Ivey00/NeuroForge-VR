@@ -1,0 +1,52 @@
+﻿{
+    "date":  "2026-12-12",
+    "status":  "PASS - Editor; physical Quest deferred",
+    "passed":  290,
+    "failed":  0,
+    "suites":  [
+                   {
+                       "suite":  "Logic",
+                       "passed":  26,
+                       "failed":  0
+                   },
+                   {
+                       "suite":  "Static",
+                       "passed":  11,
+                       "failed":  0
+                   },
+                   {
+                       "suite":  "Play-Mean",
+                       "passed":  66,
+                       "failed":  0
+                   },
+                   {
+                       "suite":  "Play-Median",
+                       "passed":  66,
+                       "failed":  0
+                   },
+                   {
+                       "suite":  "Play-Drop",
+                       "passed":  66,
+                       "failed":  0
+                   },
+                   {
+                       "suite":  "Circulation",
+                       "passed":  23,
+                       "failed":  0
+                   },
+                   {
+                       "suite":  "Room03-Regression",
+                       "passed":  29,
+                       "failed":  0
+                   },
+                   {
+                       "suite":  "Input-Recovery",
+                       "passed":  3,
+                       "failed":  0
+                   }
+               ],
+    "sourceBaseline":  "bd2bfcc",
+    "physicalQuestTested":  false,
+    "newAndroidBuild":  false,
+    "backup":  "C:\\Users\\pc dell\\Documents\\MTI\\Base TI\\NFBackups\\EDA-1212"
+}
