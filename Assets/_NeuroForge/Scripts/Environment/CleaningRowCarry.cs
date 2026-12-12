@@ -22,7 +22,7 @@ namespace NeuroForge.Laboratory
     public sealed class CleaningRowCarry : XRBaseGrabTransformer
     {
         protected override RegistrationMode registrationMode=>RegistrationMode.None;
-        CleaningPiece piece;Rigidbody body;Transform controller;
+        CleaningPiece piece;DataSplitRow splitRow;Rigidbody body;Transform controller;
         Vector3 originalScale,originalWorldScale,startPosition,startScale;Transform originalParent;Quaternion startRotation,handRotation;
         float selectedAt,releasedAt;bool carrying,waiting,returning,initialized,originalGravity;
         readonly Dictionary<Collider,bool> triggers=new Dictionary<Collider,bool>();
@@ -31,17 +31,20 @@ namespace NeuroForge.Laboratory
         public bool IsReturning=>returning;
         public bool WaitingForRelease=>waiting;
         public Vector3 OriginalScale=>originalScale;
-        CleaningRowSettings Settings=>piece.experience.rowInteraction;
+        CleaningRowSettings Settings=>piece?piece.experience.rowInteraction:splitRow.experience.rowInteraction;
+        bool Consumed=>piece?piece.Consumed:splitRow && splitRow.Consumed;
+        bool Held=>piece?piece.Held:splitRow && splitRow.Held;
+        Transform Home=>piece?piece.home:splitRow.home;
         void Initialize()
         {
-            if(initialized)return;piece=GetComponent<CleaningPiece>();body=GetComponent<Rigidbody>();originalParent=transform.parent;originalScale=transform.localScale;originalWorldScale=transform.lossyScale;originalGravity=body.useGravity;initialized=true;
+            if(initialized)return;piece=GetComponent<CleaningPiece>();splitRow=GetComponent<DataSplitRow>();body=GetComponent<Rigidbody>();originalParent=transform.parent;originalScale=transform.localScale;originalWorldScale=transform.lossyScale;originalGravity=body.useGravity;initialized=true;
         }
         public void Configure(){Initialize();}
         void OnEnable(){GetComponent<XRGrabInteractable>().selectExited.AddListener(Released);}
         void OnDisable()
         {
             var grab=GetComponent<XRGrabInteractable>();if(grab)grab.selectExited.RemoveListener(Released);
-            if(initialized && piece && !piece.Consumed)RestoreFamily();
+            if(initialized && !Consumed)RestoreFamily();
         }
         public override void OnGrab(XRGrabInteractable grab)
         {
@@ -49,18 +52,19 @@ namespace NeuroForge.Laboratory
             StopAllCoroutines();returning=waiting=false;carrying=true;
             var interactor=grab.interactorsSelecting[0];controller=interactor is XRRayInteractor ray?(ray.rayOriginTransform?ray.rayOriginTransform:ray.transform):interactor.GetAttachTransform(grab);
             selectedAt=Time.unscaledTime;startPosition=transform.position;startRotation=transform.rotation;startScale=transform.localScale;handRotation=Quaternion.Inverse(controller.rotation)*transform.rotation;
-            foreach(var cell in piece.experience.Pieces.Where(p=>p.recordId==piece.recordId && p.column>=0))
+            foreach(var cell in piece?piece.experience.Pieces.Where(p=>p.recordId==piece.recordId && p.column>=0):Enumerable.Empty<CleaningPiece>())
             {
                 if(!parents.ContainsKey(cell))parents.Add(cell,cell.transform.parent);
                 cell.transform.SetParent(transform,true);SetTriggers(cell.GetComponent<Collider>());
             }
             SetTriggers(GetComponent<Collider>());body.useGravity=false;body.isKinematic=true;body.constraints=RigidbodyConstraints.None;
+            if(splitRow)foreach(var collider in GetComponentsInChildren<Collider>())SetTriggers(collider);
         }
         void SetTriggers(Collider collider)
         {if(!collider)return;if(!triggers.ContainsKey(collider))triggers.Add(collider,collider.isTrigger);collider.isTrigger=true;}
         public override void Process(XRGrabInteractable grab,XRInteractionUpdateOrder.UpdatePhase phase,ref Pose pose,ref Vector3 scale)
         {
-            if(!carrying || !controller || !piece.Held)return;
+            if(!carrying || !controller || !Held)return;
             float t=Mathf.SmoothStep(0,1,Mathf.Clamp01((Time.unscaledTime-selectedAt)/Settings.approachDuration));
             bool ray=grab.interactorsSelecting[0] is XRRayInteractor;
             var target=controller.position+(ray?controller.forward*Settings.controllerDistance:Vector3.zero);
@@ -75,13 +79,13 @@ namespace NeuroForge.Laboratory
         }
         void LateUpdate()
         {
-            if(!initialized || piece.Consumed)return;
+            if(!initialized || Consumed)return;
             if(waiting)
             {
                 body.isKinematic=true;body.useGravity=false;
-                if(piece.Held){waiting=false;return;}
+                if(Held){waiting=false;return;}
                 if(Time.unscaledTime-releasedAt<Settings.releaseGrace)return;
-                waiting=false;if(!piece.experience.TryRecycleReleasedRow(piece))StartCoroutine(ReturnHome());
+                waiting=false;if(!(piece?piece.experience.TryRecycleReleasedRow(piece):splitRow.TryAssignOnRelease()))StartCoroutine(ReturnHome());
             }
         }
         IEnumerator ReturnHome()
@@ -90,10 +94,10 @@ namespace NeuroForge.Laboratory
             var from=transform.position;var rotation=transform.rotation;var scale=transform.localScale;
             for(float t=0;t<Settings.returnDuration;t+=Time.unscaledDeltaTime)
             {
-                float f=Mathf.SmoothStep(0,1,t/Settings.returnDuration);transform.SetPositionAndRotation(Vector3.Lerp(from,piece.home.position,f),Quaternion.Slerp(rotation,piece.home.rotation,f));transform.localScale=Vector3.Lerp(scale,originalScale,f);body.position=transform.position;body.rotation=transform.rotation;yield return null;
+                float f=Mathf.SmoothStep(0,1,t/Settings.returnDuration);transform.SetPositionAndRotation(Vector3.Lerp(from,Home.position,f),Quaternion.Slerp(rotation,Home.rotation,f));transform.localScale=Vector3.Lerp(scale,originalScale*(splitRow?splitRow.dockScale:1),f);body.position=transform.position;body.rotation=transform.rotation;yield return null;
             }
-            transform.SetPositionAndRotation(piece.home.position,piece.home.rotation);transform.localScale=originalScale;
-            RestoreFamily();returning=false;body.useGravity=originalGravity;piece.Recover();
+            transform.SetPositionAndRotation(Home.position,Home.rotation);transform.localScale=originalScale*(splitRow?splitRow.dockScale:1);
+            RestoreFamily();returning=false;body.useGravity=originalGravity;if(piece)piece.Recover();else splitRow.Recover();
         }
         void RestoreFamily()
         {
@@ -101,5 +105,6 @@ namespace NeuroForge.Laboratory
             parents.Clear();foreach(var entry in triggers)if(entry.Key)entry.Key.isTrigger=entry.Value;triggers.Clear();
         }
         public void BeginConsume(){carrying=waiting=returning=false;StopAllCoroutines();}
+        public void FinishDocking(){carrying=waiting=returning=false;StopAllCoroutines();RestoreFamily();}
     }
 }

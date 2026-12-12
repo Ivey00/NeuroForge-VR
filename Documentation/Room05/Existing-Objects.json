@@ -1,0 +1,668 @@
+[
+  {
+    "path": "",
+    "local": "(19.8000, 0.0000, 6.6000)",
+    "scale": "(1.0000, 1.0000, 1.0000)",
+    "rotation": "(0.00, 0.00, 0.00)",
+    "active": true,
+    "components": [
+      "Transform",
+      "LabRoom"
+    ],
+    "bounds": ""
+  },
+  {
+    "path": "Floor",
+    "local": "(0.0000, -0.1200, 0.0000)",
+    "scale": "(6.6000, 0.2400, 6.6000)",
+    "rotation": "(0.00, 0.00, 0.00)",
+    "active": true,
+    "components": [
+      "Transform",
+      "MeshFilter",
+      "MeshRenderer",
+      "BoxCollider"
+    ],
+    "bounds": "Center: (19.8000, -0.1200, 6.6000), Extents: (3.3000, 0.1200, 3.3000)"
+  },
+  {
+    "path": "Rounded corner column",
+    "local": "(-3.1500, 1.3500, -3.1500)",
+    "scale": "(0.1600, 1.3500, 0.1600)",
+    "rotation": "(0.00, 0.00, 0.00)",
+    "active": true,
+    "components": [
+      "Transform",
+      "MeshFilter",
+      "MeshRenderer"
+    ],
+    "bounds": "Center: (16.6500, 1.3500, 3.4500), Extents: (0.0800, 1.3500, 0.0800)"
+  },
+  {
+    "path": "Rounded corner column",
+    "local": "(-3.1500, 1.3500, 3.1500)",
+    "scale": "(0.1600, 1.3500, 0.1600)",
+    "rotation": "(0.00, 0.00, 0.00)",
+    "active": true,
+    "components": [
+      "Transform",
+      "MeshFilter",
+      "MeshRenderer"
+    ],
+    "bounds": "Center: (16.6500, 1.3500, 9.7500), Extents: (0.0800, 1.3500, 0.0800)"
+  },
+  {
+    "path": "Rounded corner column",
+    "local": "(3.1500, 1.3500, -3.1500)",
+    "scale": "(0.1600, 1.3500, 0.1600)",
+    "rotation": "(0.00, 0.00, 0.00)",
+    "active": true,
+    "components": [
+      "Transform",
+      "MeshFilter",
+      "MeshRenderer"
+    ],
+    "bounds": "Center: (22.9500, 1.3500, 3.4500), Extents: (0.0800, 1.3500, 0.0800)"
+  },
+  {
+    "path": "Rounded corner column",
+    "local": "(3.1500, 1.3500, 3.1500)",
+    "scale": "(0.1600, 1.3500, 0.1600)",
+    "rotation": "(0.00, 0.00, 0.00)",
+    "active": true,
+    "components": [
+      "Transform",
+      "MeshFilter",
+      "MeshRenderer"
+    ],
+    "bounds": "Center: (22.9500, 1.3500, 9.7500), Extents: (0.0800, 1.3500, 0.0800)"
+  },
+  {
+    "path": "Room title",
+    "local": "(0.0000, 2.4000, 3.1600)",
+    "scale": "(1.0000, 1.0000, 1.0000)",
+    "rotation": "(0.00, 0.00, 0.00)",
+    "active": false,
+    "components": [
+      "RectTransform",
+      "MeshRenderer",
+      "TextMeshPro"
+    ],
+    "bounds": "Center: (19.8000, 2.4000, 9.7600), Extents: (0.0000, 0.0000, 0.0000)"
+  },
+  {
+    "path": "Color identity rail",
+    "local": "(0.0000, 2.6800, 3.1300)",
+    "scale": "(5.7000, 0.0900, 0.0600)",
+    "rotation": "(0.00, 0.00, 0.00)",
+    "active": true,
+    "components": [
+      "Transform",
+      "MeshFilter",
+      "MeshRenderer"
+    ],
+    "bounds": "Center: (19.8000, 2.6800, 9.7300), Extents: (2.8500, 0.0450, 0.0300)"
+  },
+  {
+    "path": "Floor room number",
+    "local": "(-2.1000, 0.0150, -1.5000)",
+    "scale": "(1.0000, 1.0000, 1.0000)",
+    "rotation": "(90.00, 0.00, 0.00)",
+    "active": true,
+    "components": [
+      "RectTransform",
+      "MeshRenderer",
+      "TextMeshPro",
+      "MeshFilter"
+    ],
+    "bounds": "Center: (17.7001, 0.0150, 5.0985), Extents: (0.2370, 0.0000, 0.1477)"
+  },
+  {
+    "path": "Future Mission Location",
+    "local": "(0.0000, 1.0500, 1.2500)",
+    "scale": "(1.0000, 1.0000, 1.0000)",
+    "rotation": "(0.00, 0.00, 0.00)",
+    "active": true,
+    "components": [
+      "Transform"
+    ],
+    "bounds": ""
+  },
+  {
+    "path": "Follow this route",
+    "local": "(0.0000, 0.0000, 0.0000)",
+    "scale": "(1.0000, 1.0000, 1.0000)",
+    "rotation": "(0.00, 270.00, 0.00)",
+    "active": true,
+    "components": [
+      "Transform"
+    ],
+    "bounds": ""
+  },
+  {
+    "path": "Follow this route/Arrow stem",
+    "local": "(0.0000, 0.0120, 1.2500)",
+    "scale": "(0.0800, 0.0120, 0.3000)",
+    "rotation": "(0.00, 0.00, 0.00)",
+    "active": true,
+    "components": [
+      "Transform",
+      "MeshFilter",
+      "MeshRenderer"
+    ],
+    "bounds": "Center: (18.5500, 0.0120, 6.6000), Extents: (0.1500, 0.0060, 0.0400)"
+  },
+  {
+    "path": "Follow this route/Arrow head",
+    "local": "(0.0000, 0.0200, 1.4000)",
+    "scale": "(1.0000, 1.0000, 1.0000)",
+    "rotation": "(0.00, 0.00, 0.00)",
+    "active": true,
+    "components": [
+      "Transform",
+      "MeshFilter",
+      "MeshRenderer"
+    ],
+    "bounds": "Center: (18.2700, 0.0200, 6.6000), Extents: (0.1300, 0.0000, 0.2000)"
+  },
+  {
+    "path": "Follow this route/Arrow stem",
+    "local": "(0.0000, 0.0120, 1.8000)",
+    "scale": "(0.0800, 0.0120, 0.3000)",
+    "rotation": "(0.00, 0.00, 0.00)",
+    "active": true,
+    "components": [
+      "Transform",
+      "MeshFilter",
+      "MeshRenderer"
+    ],
+    "bounds": "Center: (18.0000, 0.0120, 6.6000), Extents: (0.1500, 0.0060, 0.0400)"
+  },
+  {
+    "path": "Follow this route/Arrow head",
+    "local": "(0.0000, 0.0200, 1.9500)",
+    "scale": "(1.0000, 1.0000, 1.0000)",
+    "rotation": "(0.00, 0.00, 0.00)",
+    "active": true,
+    "components": [
+      "Transform",
+      "MeshFilter",
+      "MeshRenderer"
+    ],
+    "bounds": "Center: (17.7200, 0.0200, 6.6000), Extents: (0.1300, 0.0000, 0.2000)"
+  },
+  {
+    "path": "Follow this route/Arrow stem",
+    "local": "(0.0000, 0.0120, 2.3500)",
+    "scale": "(0.0800, 0.0120, 0.3000)",
+    "rotation": "(0.00, 0.00, 0.00)",
+    "active": true,
+    "components": [
+      "Transform",
+      "MeshFilter",
+      "MeshRenderer"
+    ],
+    "bounds": "Center: (17.4500, 0.0120, 6.6000), Extents: (0.1500, 0.0060, 0.0400)"
+  },
+  {
+    "path": "Follow this route/Arrow head",
+    "local": "(0.0000, 0.0200, 2.5000)",
+    "scale": "(1.0000, 1.0000, 1.0000)",
+    "rotation": "(0.00, 0.00, 0.00)",
+    "active": true,
+    "components": [
+      "Transform",
+      "MeshFilter",
+      "MeshRenderer"
+    ],
+    "bounds": "Center: (17.1700, 0.0200, 6.6000), Extents: (0.1300, 0.0000, 0.2000)"
+  },
+  {
+    "path": "Station",
+    "local": "(0.0000, 0.0000, 0.0000)",
+    "scale": "(1.0000, 1.0000, 1.0000)",
+    "rotation": "(0.00, 0.00, 0.00)",
+    "active": true,
+    "components": [
+      "Transform"
+    ],
+    "bounds": ""
+  },
+  {
+    "path": "Station/Future audio and guidance anchor",
+    "local": "(0.0000, 1.5000, 1.3000)",
+    "scale": "(1.0000, 1.0000, 1.0000)",
+    "rotation": "(0.00, 0.00, 0.00)",
+    "active": true,
+    "components": [
+      "Transform"
+    ],
+    "bounds": ""
+  },
+  {
+    "path": "Station/SortingMachine",
+    "local": "(0.0000, 0.2000, 1.9000)",
+    "scale": "(0.9478, 0.9478, 0.9478)",
+    "rotation": "(0.00, 0.00, 0.00)",
+    "active": true,
+    "components": [
+      "Transform",
+      "LODGroup",
+      "BoxCollider"
+    ],
+    "bounds": ""
+  },
+  {
+    "path": "Station/SortingMachine/Visual",
+    "local": "(-0.0019, 0.5963, 0.0030)",
+    "scale": "(100.0000, 100.0000, 100.0000)",
+    "rotation": "(270.00, 0.00, 0.00)",
+    "active": true,
+    "components": [
+      "Transform",
+      "MeshFilter",
+      "MeshRenderer"
+    ],
+    "bounds": "Center: (19.8000, 0.7630, 8.5000), Extents: (0.8994, 0.5630, 0.4744)"
+  },
+  {
+    "path": "Station/SortingMachine/Distant LOD",
+    "local": "(-0.0019, 0.5963, 0.0030)",
+    "scale": "(100.0000, 100.0000, 100.0000)",
+    "rotation": "(270.00, 0.00, 0.00)",
+    "active": true,
+    "components": [
+      "Transform",
+      "MeshFilter",
+      "MeshRenderer"
+    ],
+    "bounds": "Center: (19.8003, 0.7629, 8.5002), Extents: (0.8985, 0.5629, 0.4729)"
+  },
+  {
+    "path": "Station/Sorter plinth",
+    "local": "(0.0000, 0.1000, 1.9000)",
+    "scale": "(1.9500, 0.2000, 1.1800)",
+    "rotation": "(0.00, 0.00, 0.00)",
+    "active": true,
+    "components": [
+      "Transform",
+      "MeshFilter",
+      "MeshRenderer",
+      "BoxCollider"
+    ],
+    "bounds": "Center: (19.8000, 0.1000, 8.5000), Extents: (0.9750, 0.1000, 0.5900)"
+  },
+  {
+    "path": "Station/Future button - START SPLIT",
+    "local": "(0.0000, 1.4500, 1.2100)",
+    "scale": "(1.0000, 1.0000, 1.0000)",
+    "rotation": "(0.00, 0.00, 0.00)",
+    "active": true,
+    "components": [
+      "Transform"
+    ],
+    "bounds": ""
+  },
+  {
+    "path": "Station/Independent sorting ramp",
+    "local": "(1.2000, 0.8400, 1.6500)",
+    "scale": "(0.3600, 0.0600, 0.9000)",
+    "rotation": "(342.00, 0.00, 0.00)",
+    "active": true,
+    "components": [
+      "Transform",
+      "MeshFilter",
+      "MeshRenderer",
+      "BoxCollider"
+    ],
+    "bounds": "Center: (21.0000, 0.8400, 8.2500), Extents: (0.1800, 0.1676, 0.4372)"
+  },
+  {
+    "path": "Station/TRAIN 70%",
+    "local": "(-1.3500, 0.0000, 1.0500)",
+    "scale": "(1.0000, 1.0000, 1.0000)",
+    "rotation": "(0.00, 0.00, 0.00)",
+    "active": true,
+    "components": [
+      "Transform"
+    ],
+    "bounds": ""
+  },
+  {
+    "path": "Station/TRAIN 70%/Bin bottom",
+    "local": "(0.0000, 0.0400, 0.0000)",
+    "scale": "(0.8500, 0.0800, 0.8500)",
+    "rotation": "(0.00, 0.00, 0.00)",
+    "active": true,
+    "components": [
+      "Transform",
+      "MeshFilter",
+      "MeshRenderer",
+      "BoxCollider"
+    ],
+    "bounds": "Center: (18.4500, 0.0400, 7.6500), Extents: (0.4250, 0.0400, 0.4250)"
+  },
+  {
+    "path": "Station/TRAIN 70%/Bin side",
+    "local": "(-0.3850, 0.2900, 0.0000)",
+    "scale": "(0.0800, 0.5800, 0.8500)",
+    "rotation": "(0.00, 0.00, 0.00)",
+    "active": true,
+    "components": [
+      "Transform",
+      "MeshFilter",
+      "MeshRenderer",
+      "BoxCollider"
+    ],
+    "bounds": "Center: (18.0650, 0.2900, 7.6500), Extents: (0.0400, 0.2900, 0.4250)"
+  },
+  {
+    "path": "Station/TRAIN 70%/Bin side",
+    "local": "(0.3850, 0.2900, 0.0000)",
+    "scale": "(0.0800, 0.5800, 0.8500)",
+    "rotation": "(0.00, 0.00, 0.00)",
+    "active": true,
+    "components": [
+      "Transform",
+      "MeshFilter",
+      "MeshRenderer",
+      "BoxCollider"
+    ],
+    "bounds": "Center: (18.8350, 0.2900, 7.6500), Extents: (0.0400, 0.2900, 0.4250)"
+  },
+  {
+    "path": "Station/TRAIN 70%/Bin side",
+    "local": "(0.0000, 0.2900, -0.3850)",
+    "scale": "(0.6900, 0.5800, 0.0800)",
+    "rotation": "(0.00, 0.00, 0.00)",
+    "active": true,
+    "components": [
+      "Transform",
+      "MeshFilter",
+      "MeshRenderer",
+      "BoxCollider"
+    ],
+    "bounds": "Center: (18.4500, 0.2900, 7.2650), Extents: (0.3450, 0.2900, 0.0400)"
+  },
+  {
+    "path": "Station/TRAIN 70%/Bin side",
+    "local": "(0.0000, 0.2900, 0.3850)",
+    "scale": "(0.6900, 0.5800, 0.0800)",
+    "rotation": "(0.00, 0.00, 0.00)",
+    "active": true,
+    "components": [
+      "Transform",
+      "MeshFilter",
+      "MeshRenderer",
+      "BoxCollider"
+    ],
+    "bounds": "Center: (18.4500, 0.2900, 8.0350), Extents: (0.3450, 0.2900, 0.0400)"
+  },
+  {
+    "path": "Station/TRAIN 70%/Future collection trigger",
+    "local": "(0.0000, 0.3000, 0.0000)",
+    "scale": "(1.0000, 1.0000, 1.0000)",
+    "rotation": "(0.00, 0.00, 0.00)",
+    "active": true,
+    "components": [
+      "Transform",
+      "BoxCollider"
+    ],
+    "bounds": ""
+  },
+  {
+    "path": "Station/TRAIN 70%/Bin name",
+    "local": "(0.0000, 0.3400, -0.4500)",
+    "scale": "(1.0000, 1.0000, 1.0000)",
+    "rotation": "(0.00, 0.00, 0.00)",
+    "active": true,
+    "components": [
+      "RectTransform",
+      "MeshRenderer",
+      "TextMeshPro",
+      "MeshFilter"
+    ],
+    "bounds": "Center: (18.4486, 0.3395, 7.2000), Extents: (0.3656, 0.0461, 0.0000)"
+  },
+  {
+    "path": "Station/TEST 30%",
+    "local": "(1.3500, 0.0000, 1.0500)",
+    "scale": "(1.0000, 1.0000, 1.0000)",
+    "rotation": "(0.00, 0.00, 0.00)",
+    "active": true,
+    "components": [
+      "Transform"
+    ],
+    "bounds": ""
+  },
+  {
+    "path": "Station/TEST 30%/Bin bottom",
+    "local": "(0.0000, 0.0400, 0.0000)",
+    "scale": "(0.8500, 0.0800, 0.8500)",
+    "rotation": "(0.00, 0.00, 0.00)",
+    "active": true,
+    "components": [
+      "Transform",
+      "MeshFilter",
+      "MeshRenderer",
+      "BoxCollider"
+    ],
+    "bounds": "Center: (21.1500, 0.0400, 7.6500), Extents: (0.4250, 0.0400, 0.4250)"
+  },
+  {
+    "path": "Station/TEST 30%/Bin side",
+    "local": "(-0.3850, 0.2900, 0.0000)",
+    "scale": "(0.0800, 0.5800, 0.8500)",
+    "rotation": "(0.00, 0.00, 0.00)",
+    "active": true,
+    "components": [
+      "Transform",
+      "MeshFilter",
+      "MeshRenderer",
+      "BoxCollider"
+    ],
+    "bounds": "Center: (20.7650, 0.2900, 7.6500), Extents: (0.0400, 0.2900, 0.4250)"
+  },
+  {
+    "path": "Station/TEST 30%/Bin side",
+    "local": "(0.3850, 0.2900, 0.0000)",
+    "scale": "(0.0800, 0.5800, 0.8500)",
+    "rotation": "(0.00, 0.00, 0.00)",
+    "active": true,
+    "components": [
+      "Transform",
+      "MeshFilter",
+      "MeshRenderer",
+      "BoxCollider"
+    ],
+    "bounds": "Center: (21.5350, 0.2900, 7.6500), Extents: (0.0400, 0.2900, 0.4250)"
+  },
+  {
+    "path": "Station/TEST 30%/Bin side",
+    "local": "(0.0000, 0.2900, -0.3850)",
+    "scale": "(0.6900, 0.5800, 0.0800)",
+    "rotation": "(0.00, 0.00, 0.00)",
+    "active": true,
+    "components": [
+      "Transform",
+      "MeshFilter",
+      "MeshRenderer",
+      "BoxCollider"
+    ],
+    "bounds": "Center: (21.1500, 0.2900, 7.2650), Extents: (0.3450, 0.2900, 0.0400)"
+  },
+  {
+    "path": "Station/TEST 30%/Bin side",
+    "local": "(0.0000, 0.2900, 0.3850)",
+    "scale": "(0.6900, 0.5800, 0.0800)",
+    "rotation": "(0.00, 0.00, 0.00)",
+    "active": true,
+    "components": [
+      "Transform",
+      "MeshFilter",
+      "MeshRenderer",
+      "BoxCollider"
+    ],
+    "bounds": "Center: (21.1500, 0.2900, 8.0350), Extents: (0.3450, 0.2900, 0.0400)"
+  },
+  {
+    "path": "Station/TEST 30%/Future collection trigger",
+    "local": "(0.0000, 0.3000, 0.0000)",
+    "scale": "(1.0000, 1.0000, 1.0000)",
+    "rotation": "(0.00, 0.00, 0.00)",
+    "active": true,
+    "components": [
+      "Transform",
+      "BoxCollider"
+    ],
+    "bounds": ""
+  },
+  {
+    "path": "Station/TEST 30%/Bin name",
+    "local": "(0.0000, 0.3400, -0.4500)",
+    "scale": "(1.0000, 1.0000, 1.0000)",
+    "rotation": "(0.00, 0.00, 0.00)",
+    "active": true,
+    "components": [
+      "RectTransform",
+      "MeshRenderer",
+      "TextMeshPro",
+      "MeshFilter"
+    ],
+    "bounds": "Center: (21.1486, 0.3395, 7.2000), Extents: (0.3317, 0.0461, 0.0000)"
+  },
+  {
+    "path": "Station/Testing count location",
+    "local": "(1.3500, 0.7800, 0.6200)",
+    "scale": "(1.0000, 1.0000, 1.0000)",
+    "rotation": "(0.00, 0.00, 0.00)",
+    "active": true,
+    "components": [
+      "RectTransform",
+      "MeshRenderer",
+      "TextMeshPro",
+      "MeshFilter"
+    ],
+    "bounds": "Center: (21.1508, 0.7795, 7.2200), Extents: (0.3099, 0.0461, 0.0000)"
+  },
+  {
+    "path": "Ceiling",
+    "local": "(0.0000, 3.0200, 0.0000)",
+    "scale": "(6.6000, 0.1400, 6.6000)",
+    "rotation": "(0.00, 0.00, 0.00)",
+    "active": true,
+    "components": [
+      "Transform",
+      "MeshFilter",
+      "MeshRenderer",
+      "BoxCollider"
+    ],
+    "bounds": "Center: (19.8000, 3.0200, 6.6000), Extents: (3.3000, 0.0700, 3.3000)"
+  },
+  {
+    "path": "Ceiling light strip",
+    "local": "(-1.5000, 2.9300, 0.6000)",
+    "scale": "(0.8000, 0.0350, 0.2500)",
+    "rotation": "(0.00, 0.00, 0.00)",
+    "active": true,
+    "components": [
+      "Transform",
+      "MeshFilter",
+      "MeshRenderer"
+    ],
+    "bounds": "Center: (18.3000, 2.9300, 7.2000), Extents: (0.4000, 0.0175, 0.1250)"
+  },
+  {
+    "path": "Ceiling light strip",
+    "local": "(1.5000, 2.9300, 0.6000)",
+    "scale": "(0.8000, 0.0350, 0.2500)",
+    "rotation": "(0.00, 0.00, 0.00)",
+    "active": true,
+    "components": [
+      "Transform",
+      "MeshFilter",
+      "MeshRenderer"
+    ],
+    "bounds": "Center: (21.3000, 2.9300, 7.2000), Extents: (0.4000, 0.0175, 0.1250)"
+  },
+  {
+    "path": "PlantTall",
+    "local": "(-2.7000, 0.0000, -2.6500)",
+    "scale": "(0.9624, 0.9624, 0.9624)",
+    "rotation": "(0.00, 0.00, 0.00)",
+    "active": true,
+    "components": [
+      "Transform",
+      "BoxCollider"
+    ],
+    "bounds": ""
+  },
+  {
+    "path": "PlantTall/Visual",
+    "local": "(0.0042, 0.1001, 0.0012)",
+    "scale": "(100.0000, 100.0000, 100.0000)",
+    "rotation": "(270.02, 0.00, 0.00)",
+    "active": true,
+    "components": [
+      "Transform",
+      "MeshFilter",
+      "MeshRenderer"
+    ],
+    "bounds": "Center: (17.1000, 0.5250, 3.9500), Extents: (0.2472, 0.5250, 0.2199)"
+  },
+  {
+    "path": "Optional teleport pad",
+    "local": "(1.9000, 0.0150, -1.7000)",
+    "scale": "(0.6500, 0.0150, 0.6500)",
+    "rotation": "(0.00, 0.00, 0.00)",
+    "active": true,
+    "components": [
+      "Transform",
+      "MeshFilter",
+      "MeshRenderer",
+      "BoxCollider",
+      "SafeTeleportAnchor",
+      "ObstructionFilter"
+    ],
+    "bounds": "Center: (21.7000, 0.0150, 4.9000), Extents: (0.3250, 0.0150, 0.3250)"
+  },
+  {
+    "path": "Teleport landing",
+    "local": "(1.9000, 0.0350, -1.7000)",
+    "scale": "(1.0000, 1.0000, 1.0000)",
+    "rotation": "(0.00, 0.00, 0.00)",
+    "active": true,
+    "components": [
+      "Transform"
+    ],
+    "bounds": ""
+  },
+  {
+    "path": "Teleport pad marking",
+    "local": "(1.9000, 0.0500, -1.7000)",
+    "scale": "(1.0000, 1.0000, 1.0000)",
+    "rotation": "(90.00, 0.00, 0.00)",
+    "active": true,
+    "components": [
+      "RectTransform",
+      "MeshRenderer",
+      "TextMeshPro",
+      "MeshFilter"
+    ],
+    "bounds": "Center: (21.7001, 0.0500, 4.8991), Extents: (0.0812, 0.0000, 0.0894)"
+  },
+  {
+    "path": "Room badge sign",
+    "local": "(-2.3078, 2.4017, 2.8400)",
+    "scale": "(0.0006, 0.0006, 0.0006)",
+    "rotation": "(0.00, 5.78, 0.00)",
+    "active": true,
+    "components": [
+      "RectTransform",
+      "Canvas",
+      "CanvasRenderer",
+      "RawImage"
+    ],
+    "bounds": ""
+  }
+]

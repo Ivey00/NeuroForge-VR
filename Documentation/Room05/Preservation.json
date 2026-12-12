@@ -1,0 +1,23 @@
+{
+    "baselineCommit":  "7e258c8",
+    "outsideRoom05Blocks":  3007,
+    "outsideRoom05Changed":  [
+
+                             ],
+    "globalSettingsCompared":  4,
+    "globalSettingsChanged":  [
+
+                              ],
+    "originalPhysicsComponentsCompared":  196,
+    "originalPhysicsComponentsChanged":  [
+
+                                         ],
+    "originalMeshRendererComponentsCompared":  796,
+    "originalMeshRendererComponentsChanged":  [
+
+                                              ],
+    "passed":  true,
+    "protectedAssetAndSettingsPathsChanged":  [
+
+                                              ]
+}

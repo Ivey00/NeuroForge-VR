@@ -1,0 +1,33 @@
+{
+  "scene": "Assets/_NeuroForge/Scenes/NeuroForge_Main.unity",
+  "savedOutsidePlay": true,
+  "referencesAssigned": true,
+  "originalTray": "Assets/_NeuroForge/Prefabs/Laboratory/Room03TrayVisual.prefab",
+  "font": "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset",
+  "fontPreset": "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Drop Shadow.mat",
+  "trainingDoorStartsLocked": true,
+  "controlPosition": "(-0.05006, 0.21095, -0.54057)",
+  "controlSize": "(200.00, 110.00)",
+  "invisibleControl": true,
+  "artwork": [
+    {
+      "name": "Badge-Data-Splitter-of-machine.png",
+      "source": "Assets/_NeuroForge/UI/Badge-Data-Splitter-of-machine.png",
+      "aspectPreserved": true,
+      "whiteTint": true,
+      "shader": "UI/Default"
+    },
+    {
+      "name": "Data-Split.png",
+      "source": "Assets/_NeuroForge/UI/Data-Split.png",
+      "aspectPreserved": true,
+      "whiteTint": true,
+      "shader": "UI/Default"
+    }
+  ],
+  "missingScripts": 0,
+  "nativeKeyboardEnabled": true,
+  "nativeMouseEnabled": true,
+  "validationDevices": 0,
+  "finalInteractionTests": "Not run, as requested. User will test both 9-row and 10-row cases."
+}

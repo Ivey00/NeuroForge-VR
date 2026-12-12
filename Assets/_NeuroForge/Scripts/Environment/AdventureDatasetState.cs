@@ -12,6 +12,16 @@ namespace NeuroForge.Laboratory
         public IReadOnlyList<CleanedStudentRow> CleanedRows {get;private set;}
         public bool CleaningComplete=>CleanedRows!=null;
         public bool EDAComplete {get;private set;}
+        public IReadOnlyList<CleanedStudentRow> TrainRows {get;private set;}
+        public IReadOnlyList<CleanedStudentRow> TestRows {get;private set;}
+        public bool SplitComplete=>TrainRows!=null && TestRows!=null;
+        public bool PublishSplit(DataSplitAssignment split)
+        {
+            if(!EDAComplete || SplitComplete || split==null || !ReferenceEquals(split.Source,CleanedRows) || !split.Valid || split.Finalized)return false;
+            var train=split.Rows(SplitDestination.Train);var test=split.Rows(SplitDestination.Test);
+            if(!split.FinalizeAssignment())return false;
+            TrainRows=train;TestRows=test;return true;
+        }
         public bool CompleteEDA()
         {
             if(!CleaningComplete || EDAComplete)return false;

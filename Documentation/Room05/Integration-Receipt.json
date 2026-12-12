@@ -1,0 +1,11 @@
+{
+  "scene": "Assets/_NeuroForge/Scenes/NeuroForge_Main.unity",
+  "savedAndReopened": true,
+  "playMode": false,
+  "dirty": false,
+  "sourceTray": "Assets/_NeuroForge/Prefabs/Laboratory/Room03TrayVisual.prefab",
+  "machine": "Station/SortingMachine",
+  "trainCapacity": "N - ceil(0.30*N)",
+  "testCapacity": "ceil(0.30*N)",
+  "manualFinalTests": "Reserved for user; no Play Mode tests run"
+}
