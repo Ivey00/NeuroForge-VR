@@ -1,0 +1,9 @@
+{
+  "source": "Assets/_NeuroForge/UI/Split-Data-Button.png",
+  "visible": true,
+  "aspectPreserved": true,
+  "clickAreaIsTheVisibleImage": true,
+  "sameSplitExperience": true,
+  "savedOutsidePlay": true,
+  "finalInteractionTests": "Left to user as requested"
+}

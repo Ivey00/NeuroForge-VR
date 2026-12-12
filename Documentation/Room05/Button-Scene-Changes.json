@@ -1,0 +1,5 @@
+{
+    "buttonSerializedBlocksChanged":  3,
+    "otherEditorBlocksRetainedSeparately":  21,
+    "scope":  "Only existing button-owned records will be staged for the scene; other editor changes remain in working copy"
+}

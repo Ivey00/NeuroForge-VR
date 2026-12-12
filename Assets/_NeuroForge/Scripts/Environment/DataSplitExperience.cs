@@ -98,7 +98,7 @@ namespace NeuroForge.Laboratory
             }
             if(trainCounter)trainCounter.text="TRAIN SET - 70% target\n"+assignment.Count(SplitDestination.Train)+"/"+assignment.TrainCapacity+" rows";
             if(testCounter)testCounter.text="TEST SET - 30% target\n"+assignment.Count(SplitDestination.Test)+"/"+assignment.TestCapacity+" rows";
-            if(status)status.text=assignment.Valid?"All rows placed! Press the orange machine button.":"Pick a row. Choose Train or Test.";
+            if(status)status.text=assignment.Valid?"All rows placed! Press Split Data.":"Pick a row. Choose Train or Test.";
         }
         public bool CompleteSplit()
         {

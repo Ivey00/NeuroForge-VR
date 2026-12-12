@@ -131,11 +131,32 @@ public static class Room05Authoring
         File.WriteAllText(path,Newtonsoft.Json.JsonConvert.SerializeObject(new {cleaned=e.state.CleanedRows,train=e.assignment.Rows(SplitDestination.Train),test=e.assignment.Rows(SplitDestination.Test),tray=e.assignment.Rows(SplitDestination.Tray),trainCapacity=e.assignment.TrainCapacity,testCapacity=e.assignment.TestCapacity,valid=e.assignment.Valid,published=e.state.SplitComplete,trainingDoorLocked=e.trainingDoor.IsLocked},Newtonsoft.Json.Formatting.Indented));
         Debug.Log("Manual split result exported: "+path);
     }
+    [MenuItem("NeuroForge/Room 05/Use supplied Split Data button")]
+    public static void UseSplitButton()
+    {
+        if(EditorApplication.isPlayingOrWillChangePlaymode)throw new InvalidOperationException("Stop Play before editing the button.");
+        var e=UnityEngine.Object.FindObjectOfType<DataSplitExperience>();
+        if(!e || e.gameObject.scene.path!="Assets/_NeuroForge/Scenes/NeuroForge_Main.unity")throw new InvalidOperationException("Open the integrated Main scene.");
+        const string path="Assets/_NeuroForge/UI/Split-Data-Button.png";
+        var importer=(TextureImporter)AssetImporter.GetAtPath(path);if(!importer)throw new InvalidOperationException("Missing supplied Split Data button.");
+        importer.textureType=TextureImporterType.Sprite;importer.spriteImportMode=SpriteImportMode.Single;importer.npotScale=TextureImporterNPOTScale.None;importer.sRGBTexture=true;importer.alphaIsTransparency=true;importer.mipmapEnabled=true;importer.SaveAndReimport();
+        var sprite=AssetDatabase.LoadAssetAtPath<Sprite>(path);if(!sprite)throw new InvalidOperationException("The supplied button sprite did not import.");
+        var control=e.transform.parent.GetComponentsInChildren<DataSplitControl>(true).Single();var root=control.transform;
+        Undo.RegisterFullObjectHierarchyUndo(root.gameObject,"Use supplied Split Data button");root.name="Split Data button";
+        var image=root.GetComponent<Image>();image.sprite=sprite;image.type=Image.Type.Simple;image.preserveAspect=true;image.material=null;image.color=Color.white;image.raycastTarget=true;
+        var rect=root.GetComponent<RectTransform>();rect.sizeDelta=new Vector2(720,720*sprite.rect.height/sprite.rect.width);rect.localScale=Vector3.one*.001f;
+        var envelope=root.parent.GetComponent<BoxCollider>();root.localPosition=new Vector3(0,.24f,envelope.center.z-envelope.size.z*.5f-.025f);root.localRotation=Quaternion.identity;
+        var button=root.GetComponent<Button>();button.targetGraphic=image;button.transition=Selectable.Transition.None;
+        EditorUtility.SetDirty(control);EditorUtility.SetDirty(image);EditorUtility.SetDirty(rect);EditorUtility.SetDirty(button);
+        AssetDatabase.SaveAssets();EditorSceneManager.MarkSceneDirty(e.gameObject.scene);EditorSceneManager.SaveScene(e.gameObject.scene);EditorSceneManager.OpenScene(e.gameObject.scene.path);
+        var saved=UnityEngine.Object.FindObjectOfType<DataSplitExperience>();var savedControl=saved.transform.parent.GetComponentsInChildren<DataSplitControl>(true).Single();var savedImage=savedControl.GetComponent<Image>();
+        File.WriteAllText("Documentation/Room05/Button-Update.json",Newtonsoft.Json.JsonConvert.SerializeObject(new {source=AssetDatabase.GetAssetPath(savedImage.sprite),visible=savedImage.color==Color.white,aspectPreserved=savedImage.preserveAspect && Mathf.Abs(savedImage.rectTransform.rect.width/savedImage.rectTransform.rect.height-savedImage.sprite.rect.width/savedImage.sprite.rect.height)<.001f,clickAreaIsTheVisibleImage=savedControl.GetComponent<Button>().targetGraphic==savedImage && savedImage.raycastTarget,sameSplitExperience=savedControl.experience==saved,savedOutsidePlay=!EditorApplication.isPlaying && !saved.gameObject.scene.isDirty,finalInteractionTests="Left to user as requested"},Newtonsoft.Json.Formatting.Indented));
+    }
     public static void InspectSaved()
     {
         if(EditorApplication.isPlaying)throw new InvalidOperationException("Editor inspection only; final Play tests belong to the user.");
         var e=UnityEngine.Object.FindObjectOfType<DataSplitExperience>();
-        var room=e.transform.parent;var machine=room.Find("Station/SortingMachine");var zone=machine.Find("Invisible original orange control zone");
+        var room=e.transform.parent;var machine=room.Find("Station/SortingMachine");var zone=room.GetComponentsInChildren<DataSplitControl>(true).Single().transform;
         var devices=UnityEngine.InputSystem.InputSystem.devices;
         var receipt=new {
             scene=e.gameObject.scene.path,savedOutsidePlay=!e.gameObject.scene.isDirty && !EditorApplication.isPlaying,

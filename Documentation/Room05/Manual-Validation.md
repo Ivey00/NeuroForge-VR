@@ -8,8 +8,8 @@
 4. Drop rows above the turquoise Train Box and purple Test Box. Counters should change independently; rows should snap and settle without jitter. View/retrieve stacked rows from above the open box. Try grabbing with either hand and with direct/ray selection as available in your simulator setup.
 5. Before finishing, move a row from one box to the other while space is available, then return one to the source tray. Both counters must update. Returning a row to its own full box is allowed. Trying to add a different row to a full box must fail safely and return it to its last valid location.
 6. Drop a row away from every valid zone. It should return safely instead of being lost. An unrelated object must not increment either counter. No record may appear in both sets.
-7. Press the sorter's **small original orange control on its lower front** before all rows are placed: the Training door must remain locked. Also try finishing while still holding a row.
-8. Assign every row and release it. Press that same orange control. The Training door should now open, the success status should update, and finalized rows should no longer be editable.
+7. Press the visible **Split Data** button on the sorter's lower front before all rows are placed: the Training door must remain locked. Also try finishing while still holding a row. Aim at the supplied button artwork and press the trigger (simulator: hold Space for the right hand, then left-click/release).
+8. Assign every row and release it. Press **Split Data**. The Training door should now open, the success status should update, and finalized rows should no longer be editable.
 
 | Fresh Cleaning path | Expected actual source size | Train / Test |
 |---|---:|---:|

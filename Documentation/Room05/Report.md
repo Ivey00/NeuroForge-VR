@@ -1,5 +1,7 @@
 # Room 05 — manual Data Split
 
+**Latest button update:** the old invisible orange-tab target is replaced by the supplied **Split-Data-Button.png** graphic on the machine's lower front. Its visible image is now the click target, and the prompt says **Press Split Data**. See [Button-Update.md](Button-Update.md); the original control description below is historical.
+
 **Implemented in the actual Main scene. Final interaction tests are reserved for you, as requested.** Compilation, saved references and scene preservation were checked without entering Play Mode. No functional PASS for the 9-row or 10-row sessions is claimed.
 
 ## What changed
