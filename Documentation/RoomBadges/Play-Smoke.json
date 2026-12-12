@@ -1,0 +1,40 @@
+{
+  "playing": true,
+  "visibleBadgeSigns": 19,
+  "allDecorative": true,
+  "plainRoomNamesVisible": 0,
+  "doors": [
+    {
+      "name": "Door 04 - 04 to 05",
+      "locked": true,
+      "indicatorsAssigned": true
+    },
+    {
+      "name": "Door 05 - 05 to 06",
+      "locked": true,
+      "indicatorsAssigned": true
+    },
+    {
+      "name": "Door 03 - 03 to 04",
+      "locked": true,
+      "indicatorsAssigned": true
+    },
+    {
+      "name": "Door 02 - 02 to 03",
+      "locked": true,
+      "indicatorsAssigned": true
+    },
+    {
+      "name": "Door 01 - 01 to 02",
+      "locked": true,
+      "indicatorsAssigned": true
+    },
+    {
+      "name": "Door 06 - 06 to 07",
+      "locked": true,
+      "indicatorsAssigned": true
+    }
+  ],
+  "nativeKeyboard": true,
+  "nativeMouse": true
+}

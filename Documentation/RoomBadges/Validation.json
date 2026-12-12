@@ -1,0 +1,179 @@
+{
+  "protectedComponents": 349,
+  "changedComponents": [],
+  "signs": [
+    {
+      "name": "Destination badge 07",
+      "texture": "Badge 07 model evaluation",
+      "aspectPreserved": true,
+      "whiteTint": true,
+      "noRayInterception": true,
+      "noCollider": true,
+      "unlit": true
+    },
+    {
+      "name": "Room badge sign",
+      "texture": "Badge 07 model evaluation",
+      "aspectPreserved": true,
+      "whiteTint": true,
+      "noRayInterception": true,
+      "noCollider": true,
+      "unlit": true
+    },
+    {
+      "name": "Destination badge 06",
+      "texture": "Badge 06 model training",
+      "aspectPreserved": true,
+      "whiteTint": true,
+      "noRayInterception": true,
+      "noCollider": true,
+      "unlit": true
+    },
+    {
+      "name": "Destination badge 05",
+      "texture": "Badge 05 _ Entraînement du modèle",
+      "aspectPreserved": true,
+      "whiteTint": true,
+      "noRayInterception": true,
+      "noCollider": true,
+      "unlit": true
+    },
+    {
+      "name": "Destination badge 06",
+      "texture": "Badge 06 model training",
+      "aspectPreserved": true,
+      "whiteTint": true,
+      "noRayInterception": true,
+      "noCollider": true,
+      "unlit": true
+    },
+    {
+      "name": "Destination badge 05",
+      "texture": "Badge 05 _ Entraînement du modèle",
+      "aspectPreserved": true,
+      "whiteTint": true,
+      "noRayInterception": true,
+      "noCollider": true,
+      "unlit": true
+    },
+    {
+      "name": "Room badge sign",
+      "texture": "Badge 05 _ Entraînement du modèle",
+      "aspectPreserved": true,
+      "whiteTint": true,
+      "noRayInterception": true,
+      "noCollider": true,
+      "unlit": true
+    },
+    {
+      "name": "Room badge sign",
+      "texture": "Badge 06 model training",
+      "aspectPreserved": true,
+      "whiteTint": true,
+      "noRayInterception": true,
+      "noCollider": true,
+      "unlit": true
+    },
+    {
+      "name": "Destination badge 01",
+      "texture": "Badge 01 de bienvenue",
+      "aspectPreserved": true,
+      "whiteTint": true,
+      "noRayInterception": true,
+      "noCollider": true,
+      "unlit": true
+    },
+    {
+      "name": "Destination badge 02",
+      "texture": "Badge 02 _ Importation des données",
+      "aspectPreserved": true,
+      "whiteTint": true,
+      "noRayInterception": true,
+      "noCollider": true,
+      "unlit": true
+    },
+    {
+      "name": "Destination badge 03",
+      "texture": "Badge 03 Nettoyage des données",
+      "aspectPreserved": true,
+      "whiteTint": true,
+      "noRayInterception": true,
+      "noCollider": true,
+      "unlit": true
+    },
+    {
+      "name": "Destination badge 03",
+      "texture": "Badge 03 Nettoyage des données",
+      "aspectPreserved": true,
+      "whiteTint": true,
+      "noRayInterception": true,
+      "noCollider": true,
+      "unlit": true
+    },
+    {
+      "name": "Destination badge 04",
+      "texture": "Badge 04 EDA",
+      "aspectPreserved": true,
+      "whiteTint": true,
+      "noRayInterception": true,
+      "noCollider": true,
+      "unlit": true
+    },
+    {
+      "name": "Destination badge 04",
+      "texture": "Badge 04 EDA",
+      "aspectPreserved": true,
+      "whiteTint": true,
+      "noRayInterception": true,
+      "noCollider": true,
+      "unlit": true
+    },
+    {
+      "name": "Room badge sign",
+      "texture": "Badge 01 de bienvenue",
+      "aspectPreserved": true,
+      "whiteTint": true,
+      "noRayInterception": true,
+      "noCollider": true,
+      "unlit": true
+    },
+    {
+      "name": "Room badge sign",
+      "texture": "Badge 04 EDA",
+      "aspectPreserved": true,
+      "whiteTint": true,
+      "noRayInterception": true,
+      "noCollider": true,
+      "unlit": true
+    },
+    {
+      "name": "Room 02 supplied sign",
+      "texture": "Badge 02 _ Importation des données",
+      "aspectPreserved": true,
+      "whiteTint": true,
+      "noRayInterception": true,
+      "noCollider": true,
+      "unlit": true
+    },
+    {
+      "name": "Badge 03 Nettoyage des données.png",
+      "texture": "Badge 03 Nettoyage des données",
+      "aspectPreserved": true,
+      "whiteTint": true,
+      "noRayInterception": true,
+      "noCollider": true,
+      "unlit": true
+    },
+    {
+      "name": "Data Import supplied badge",
+      "texture": "Badge 02 _ Importation des données",
+      "aspectPreserved": true,
+      "whiteTint": true,
+      "noRayInterception": true,
+      "noCollider": true,
+      "unlit": true
+    }
+  ],
+  "remainingVisiblePlainTitles": [],
+  "playMode": false
+}
