@@ -2643,8 +2643,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4279044867
-  m_fontColor: {r: 0.012, g: 0.045, b: 0.05, a: 1}
+    rgba: 4294967295
+  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -46705,7 +46705,7 @@ PrefabInstance:
     - target: {fileID: 740743767489504101, guid: cedaf0fdb0dee8947b0b1456da12c628,
         type: 3}
       propertyPath: m_LocalPosition.x
-      value: 1.9
+      value: 1.8999996
       objectReference: {fileID: 0}
     - target: {fileID: 740743767489504101, guid: cedaf0fdb0dee8947b0b1456da12c628,
         type: 3}
@@ -46715,27 +46715,27 @@ PrefabInstance:
     - target: {fileID: 740743767489504101, guid: cedaf0fdb0dee8947b0b1456da12c628,
         type: 3}
       propertyPath: m_LocalPosition.z
-      value: 1.2
+      value: 1.2000003
       objectReference: {fileID: 0}
     - target: {fileID: 740743767489504101, guid: cedaf0fdb0dee8947b0b1456da12c628,
         type: 3}
       propertyPath: m_LocalRotation.w
-      value: 1
+      value: 0.0051178806
       objectReference: {fileID: 0}
     - target: {fileID: 740743767489504101, guid: cedaf0fdb0dee8947b0b1456da12c628,
         type: 3}
       propertyPath: m_LocalRotation.x
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: 740743767489504101, guid: cedaf0fdb0dee8947b0b1456da12c628,
         type: 3}
       propertyPath: m_LocalRotation.y
-      value: 0
+      value: 0.99998695
       objectReference: {fileID: 0}
     - target: {fileID: 740743767489504101, guid: cedaf0fdb0dee8947b0b1456da12c628,
         type: 3}
       propertyPath: m_LocalRotation.z
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: 740743767489504101, guid: cedaf0fdb0dee8947b0b1456da12c628,
         type: 3}
@@ -46745,7 +46745,7 @@ PrefabInstance:
     - target: {fileID: 740743767489504101, guid: cedaf0fdb0dee8947b0b1456da12c628,
         type: 3}
       propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
+      value: 179.414
       objectReference: {fileID: 0}
     - target: {fileID: 740743767489504101, guid: cedaf0fdb0dee8947b0b1456da12c628,
         type: 3}
@@ -68799,17 +68799,17 @@ RectTransform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1759042480}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 3.11}
-  m_LocalScale: {x: 0.001, y: 0.001, z: 0.001}
+  m_LocalRotation: {x: -0, y: 0.050451983, z: -0, w: 0.9987265}
+  m_LocalPosition: {x: 0, y: 0, z: 2.84}
+  m_LocalScale: {x: 0.00063938, y: 0.00063938, z: 0.00063938}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1620997251}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 5.784, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 2.44}
-  m_SizeDelta: {x: 2500, y: 625}
+  m_AnchoredPosition: {x: -2.3078, y: 2.4017}
+  m_SizeDelta: {x: 1849.71, y: 494.4764}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1759042482
 MonoBehaviour:
