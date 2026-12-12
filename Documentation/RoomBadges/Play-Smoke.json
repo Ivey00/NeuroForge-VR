@@ -3,6 +3,7 @@
   "visibleBadgeSigns": 19,
   "allDecorative": true,
   "plainRoomNamesVisible": 0,
+  "correctedEvaluationBadge": true,
   "doors": [
     {
       "name": "Door 04 - 04 to 05",
