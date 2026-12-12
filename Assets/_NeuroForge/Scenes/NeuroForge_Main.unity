@@ -30648,7 +30648,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Texture: {fileID: 2800000, guid: cdeb23ba53725f44492bfda1b45227a7, type: 3}
+  m_Texture: {fileID: 2800000, guid: a7f5f4343504e4945bc7c030934034d5, type: 3}
   m_UVRect:
     serializedVersion: 2
     x: 0
@@ -31880,12 +31880,12 @@ PrefabInstance:
     - target: {fileID: 4192240419301162074, guid: 4238f02a7a8b863429e250eed0964362,
         type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0
+      value: 1.495
       objectReference: {fileID: 0}
     - target: {fileID: 4192240419301162074, guid: 4238f02a7a8b863429e250eed0964362,
         type: 3}
       propertyPath: m_LocalPosition.z
-      value: -1.55
+      value: -1.671
       objectReference: {fileID: 0}
     - target: {fileID: 4192240419301162074, guid: 4238f02a7a8b863429e250eed0964362,
         type: 3}
@@ -37354,7 +37354,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 0.961, b: 0.894, a: 1}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -41275,7 +41275,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Texture: {fileID: 2800000, guid: e542e5170e296a645af3b9fa5c9cd0ff, type: 3}
+  m_Texture: {fileID: 2800000, guid: 70ae7cd05df2d4d46bdeb23de1b4907a, type: 3}
   m_UVRect:
     serializedVersion: 2
     x: 0
@@ -43892,7 +43892,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 0.961, b: 0.894, a: 1}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -60834,7 +60834,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Texture: {fileID: 2800000, guid: cdc44e6438766ee479999e60bd91799c, type: 3}
+  m_Texture: {fileID: 2800000, guid: dd840ad75ce2a654b8634b29084cd983, type: 3}
   m_UVRect:
     serializedVersion: 2
     x: 0
@@ -75914,7 +75914,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Texture: {fileID: 2800000, guid: 997d43505ce2ebb4a93cf3a39c97aa8b, type: 3}
+  m_Texture: {fileID: 2800000, guid: f64a45bec7651974aaed4e8b2fb509e2, type: 3}
   m_UVRect:
     serializedVersion: 2
     x: 0
