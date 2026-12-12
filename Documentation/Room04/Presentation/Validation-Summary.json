@@ -1,0 +1,42 @@
+[
+    {
+        "suite":  "Play-Mean",
+        "passed":  70,
+        "total":  70,
+        "failed":  [
+
+                   ]
+    },
+    {
+        "suite":  "Play-Median",
+        "passed":  70,
+        "total":  70,
+        "failed":  [
+
+                   ]
+    },
+    {
+        "suite":  "Play-Drop",
+        "passed":  70,
+        "total":  70,
+        "failed":  [
+
+                   ]
+    },
+    {
+        "suite":  "Static",
+        "passed":  7,
+        "total":  7,
+        "failed":  [
+
+                   ]
+    },
+    {
+        "suite":  "Input-Recovery",
+        "passed":  3,
+        "total":  3,
+        "failed":  [
+
+                   ]
+    }
+]

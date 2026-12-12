@@ -53,7 +53,7 @@ namespace NeuroForge.Laboratory.EDA
             {
                 bool active=i<Frequencies.Length;Bars[i].gameObject.SetActive(active);FrequencyLabels[i].transform.parent.gameObject.SetActive(active);IntervalLabels[i].transform.parent.gameObject.SetActive(active);if(!active)continue;
                 float span=chartSize.x/Frequencies.Length;float x=-chartSize.x/2+span*(i+.5f);float width=view==EDAView.Results?span*.58f:span;
-                Bars[i].GetComponent<Renderer>().sharedMaterial=view==EDAView.Results?(i==0?experience.passMaterial:experience.failMaterial):experience.histogramMaterial;
+                Bars[i].GetComponent<Renderer>().sharedMaterial=view==EDAView.Results?(i==0?experience.passMaterial:experience.failMaterial):(view==EDAView.Absences && experience.absencesHistogramMaterial?experience.absencesHistogramMaterial:experience.histogramMaterial);
                 Bars[i].GetComponent<Renderer>().enabled=Frequencies[i]>0;
                 Bars[i].localPosition=new Vector3(x,0,0);Bars[i].localScale=new Vector3(width,0,.09f);
                 FrequencyLabels[i].text=Frequencies[i].ToString();FrequencyLabels[i].alpha=0;

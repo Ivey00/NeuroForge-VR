@@ -1,0 +1,40 @@
+{
+    "mode": "Saved EDA presentation, Editor inspection",
+    "results": [
+        {
+            "check": "Seven rounded beige labels",
+            "evidence": "4px horizontal padding, bold existing Drop Shadow font, decorative images do not intercept input",
+            "passed": true
+        },
+        {
+            "check": "Three descriptive icon captions",
+            "evidence": "White captions on rounded #1B424B plaques above the symbols; number readouts unchanged",
+            "passed": true
+        },
+        {
+            "check": "Contrasting feedback plaques",
+            "evidence": "Dark teal #156D72 with white text",
+            "passed": true
+        },
+        {
+            "check": "Two white rounded graph backgrounds",
+            "evidence": "White unlit UI, behind axes and data, no collider or ray interception",
+            "passed": true
+        },
+        {
+            "check": "Distinct histogram materials",
+            "evidence": "Study Hours cyan; Absences purple; Results retains green/red",
+            "passed": true
+        },
+        {
+            "check": "Lowered scatter plot",
+            "evidence": "Chart base lowered 0.45m, in front of opaque projection surface",
+            "passed": true
+        },
+        {
+            "check": "No missing scripts",
+            "evidence": "All active-scene objects",
+            "passed": true
+        }
+    ]
+}

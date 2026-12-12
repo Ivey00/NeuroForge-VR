@@ -1,0 +1,20 @@
+{
+    "mode": "Editor teardown: actual native device state",
+    "results": [
+        {
+            "check": "Native keyboard enabled",
+            "evidence": "Read native Input System devices after test teardown",
+            "passed": true
+        },
+        {
+            "check": "Native mouse enabled",
+            "evidence": "Read native Input System devices after test teardown",
+            "passed": true
+        },
+        {
+            "check": "No validation devices remain",
+            "evidence": "All registered validation prefixes checked",
+            "passed": true
+        }
+    ]
+}

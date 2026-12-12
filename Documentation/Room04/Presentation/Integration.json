@@ -1,0 +1,60 @@
+{
+    "mode": "Saved Room 04 integration",
+    "results": [
+        {
+            "check": "Assigned integration references",
+            "evidence": "No required Inspector setup left",
+            "passed": true
+        },
+        {
+            "check": "Seven exact physical mappings",
+            "evidence": "Clock/people/play; cyan/orange/green; orange Start",
+            "passed": true
+        },
+        {
+            "check": "Every interaction state invisible",
+            "evidence": "Only the original physical caps are visible",
+            "passed": true
+        },
+        {
+            "check": "Button zones follow machine roots",
+            "evidence": "Local positions/rotations remain editable",
+            "passed": true
+        },
+        {
+            "check": "Exact existing Drop Shadow preset",
+            "evidence": "No duplicated font/preset",
+            "passed": true
+        },
+        {
+            "check": "Three correct unlit full-aspect illustrations",
+            "evidence": "Source art unchanged; no colored frames or substitutes",
+            "passed": false
+        },
+        {
+            "check": "All walls stay white",
+            "evidence": "Verified shared wall material retained",
+            "passed": true
+        },
+        {
+            "check": "Uniform original machine scales",
+            "evidence": "No source mesh simplification or nonuniform machine scaling",
+            "passed": true
+        },
+        {
+            "check": "No NOVA or audio added",
+            "evidence": "Progression is independent of dialogue",
+            "passed": true
+        },
+        {
+            "check": "No missing scripts",
+            "evidence": "All scenes' current objects",
+            "passed": true
+        },
+        {
+            "check": "Original colors linked directly",
+            "evidence": "Original PNG albedo references; no repainting/resampling",
+            "passed": true
+        }
+    ]
+}

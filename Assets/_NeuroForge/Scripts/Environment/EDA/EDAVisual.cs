@@ -11,6 +11,10 @@ namespace NeuroForge.Laboratory.EDA
         {
             var go=new GameObject(name,typeof(RectTransform),typeof(Canvas));go.transform.SetParent(parent,false);go.transform.localPosition=position;
             go.GetComponent<Canvas>().renderMode=RenderMode.WorldSpace;
+            // Separate world canvases sort by their centres, which can hide a rotated
+            // axis title behind its backing. Keep graph lettering above its own panel.
+            if((e.distribution && parent==e.distribution.chartOrigin) || (e.relationships && parent==e.relationships.plotOrigin))
+            {var canvas=go.GetComponent<Canvas>();canvas.overrideSorting=true;canvas.sortingOrder=1;}
             var rect=go.GetComponent<RectTransform>();rect.sizeDelta=size*1000;rect.localScale=Vector3.one*.001f;
             var label=new GameObject("Drop Shadow text",typeof(RectTransform),typeof(TextMeshProUGUI));label.transform.SetParent(go.transform,false);
             var text=label.GetComponent<TextMeshProUGUI>();text.rectTransform.anchorMin=Vector2.zero;text.rectTransform.anchorMax=Vector2.one;text.rectTransform.offsetMin=text.rectTransform.offsetMax=Vector2.zero;

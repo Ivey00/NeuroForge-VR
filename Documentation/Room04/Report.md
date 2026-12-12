@@ -1,5 +1,7 @@
 # Room 04 — EDA implementation
 
+**Presentation refinement:** rounded beige controls, descriptive statistic captions, distinct histogram colors and the lowered white-backed scatter plot are documented separately in [Presentation/Report.md](Presentation/Report.md). That report also records preservation of the user's later poster edits and current validation results.
+
 **Room 04 is integrated into Main.** Current numerical and interaction evidence is in **Validation-Summary.json** and the adjacent JSON reports. Physical Quest validation remains deferred; no new Android build is included.
 
 ## Implemented features

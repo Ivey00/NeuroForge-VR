@@ -14,7 +14,7 @@ namespace NeuroForge.Laboratory.EDA
         public EDADistributionStation distribution;
         public EDARelationshipStation relationships;
         public TMP_FontAsset font;
-        public Material fontPreset,axisMaterial,histogramMaterial,passMaterial,failMaterial,selectionMaterial;
+        public Material fontPreset,axisMaterial,histogramMaterial,absencesHistogramMaterial,passMaterial,failMaterial,selectionMaterial;
         public IReadOnlyList<CleanedStudentRow> Rows {get;private set;}
         public int Stage {get;private set;}
         public bool Ready=>Rows!=null;
