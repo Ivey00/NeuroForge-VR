@@ -5,6 +5,12 @@ namespace NeuroForge.Laboratory.EDA
 {
     public static class EDAVisual
     {
+        public static void GraphBackground(Transform origin,bool visible)
+        {
+            if(!origin)return;
+            var background=origin.Find("White graph background");
+            if(background)background.gameObject.SetActive(visible);
+        }
         public static Transform Empty(Transform parent,string name,Vector3 local)
         {var g=new GameObject(name);g.transform.SetParent(parent,false);g.transform.localPosition=local;return g.transform;}
         public static TMP_Text Text(EDAExperience e,Transform parent,string name,string value,Vector3 position,Vector2 size,float height=.028f,bool light=false)

@@ -1,5 +1,7 @@
 # Room 04 machine presentation
 
+**Latest adjustment:** white graph panels now appear only after the corresponding graph button is used. See [Background-Visibility.md](Background-Visibility.md) for behavior and verification limits; the test counts below predate this small adjustment.
+
 The existing machines and educational logic are preserved. This update changes Room 04 presentation only, following the requested colors and compact rounded labels.
 
 ## Appearance

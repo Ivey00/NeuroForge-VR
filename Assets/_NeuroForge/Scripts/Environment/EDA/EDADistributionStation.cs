@@ -26,6 +26,7 @@ namespace NeuroForge.Laboratory.EDA
         int seen;
         Coroutine animation;
         TMP_Text xLabel;
+        void Awake(){EDAVisual.GraphBackground(chartOrigin,false);}
         void BuildOnce()
         {
             if(Bars!=null)return;
@@ -46,6 +47,7 @@ namespace NeuroForge.Laboratory.EDA
         public bool Show(EDAView view)
         {
             if(!experience.CanUse(1))return false;
+            EDAVisual.GraphBackground(chartOrigin,true);
             BuildOnce();if(animation!=null){StopCoroutine(animation);animation=null;}
             CurrentView=view;Frequencies=EDAAnalysis.Counts(experience.Rows,view);var labels=EDAAnalysis.Labels(view);
             xLabel.text=view==EDAView.Results?"Result categories":EDAAnalysis.FeatureName((EDAFeature)view);

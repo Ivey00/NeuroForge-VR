@@ -29,11 +29,13 @@ namespace NeuroForge.Laboratory.EDA
         readonly HashSet<int> inspected=new HashSet<int>();
         LineRenderer highlight;
         Image pointer;
+        void Awake(){EDAVisual.GraphBackground(plotOrigin,false);}
         public void ResetDisplay(){information.text="Student: --\nStudy Hours: --\nAbsences: --\nResult: --";progress.text="Press Start, then select three students";}
         public Vector3 Project(CleanedStudentRow row)=>new Vector3(-plotSize.x/2+(float)(row.StudyHours/HoursMaximum)*plotSize.x,(float)(row.Absences/AbsencesMaximum)*plotSize.y,0);
         public bool Show()
         {
             if(!experience.CanUse(2))return false;if(Started)return true;
+            EDAVisual.GraphBackground(plotOrigin,true);
             Started=true;HoursMaximum=EDAAnalysis.UpperBound(experience.Rows.Max(r=>r.StudyHours));AbsencesMaximum=EDAAnalysis.UpperBound(experience.Rows.Max(r=>r.Absences));
             EDAVisual.Axes(experience,plotOrigin,plotSize.x,plotSize.y,(int)AbsencesMaximum,"Study Hours","Absences");
             plotOrigin.Find("X axis label").localPosition=xAxisLabelPosition;plotOrigin.Find("Y axis label").localPosition=yAxisLabelPosition;

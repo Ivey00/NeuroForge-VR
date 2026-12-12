@@ -33,6 +33,7 @@ public static class Room04Presentation
         t.localPosition=center;t.localRotation=Quaternion.identity;t.localScale=Vector3.one*.001f;
         var canvas=t.GetComponent<Canvas>();canvas.overrideSorting=false;canvas.sortingOrder=0;
         t.GetComponent<RectTransform>().sizeDelta=size*1000;Backing(t,rounded,Color.white);
+        t.gameObject.SetActive(false);
     }
     public static void Apply()
     {
