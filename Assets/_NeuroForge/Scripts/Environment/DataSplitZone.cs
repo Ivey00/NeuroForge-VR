@@ -8,10 +8,12 @@ namespace NeuroForge.Laboratory
         public SplitDestination destination;
         public Transform entrance;
         public Renderer compatibleGlow;
+        [Tooltip("Extra world metres left/right, above, and front/back. Does not enlarge solid colliders.")]
+        public Vector3 dropPadding=new Vector3(.25f,.40f,.25f);
         public bool Contains(Vector3 point)
         {
-            var box=GetComponent<BoxCollider>();var local=transform.InverseTransformPoint(point)-box.center;var half=box.size*.5f;
-            return Mathf.Abs(local.x)<=half.x && Mathf.Abs(local.y)<=half.y && Mathf.Abs(local.z)<=half.z;
+            var box=GetComponent<BoxCollider>();
+            return RowDropVolume.Contains(transform,transform.TransformPoint(box.center),RowDropVolume.WorldHalfExtents(box),dropPadding,point);
         }
         void Update()
         {

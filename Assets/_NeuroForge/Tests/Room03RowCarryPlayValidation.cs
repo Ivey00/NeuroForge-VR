@@ -64,7 +64,7 @@ public class Room03RowCarryPlayValidation : MonoBehaviour
         }
         for(int i=0;i<3;i++)
         {
-            var row=Row(10);yield return Grab(row,"Repeated outside drop "+i);yield return MoveTo(row,missing,missing.transform.right*(missing.rowDropHalfExtents.x+.18f));
+            var row=Row(10);yield return Grab(row,"Repeated outside drop "+i);yield return MoveTo(row,missing,missing.transform.right*(missing.rowDropHalfExtents.x+missing.rowDropPadding.x+.18f));
             Check("Outside drop zone rejected "+i,!missing.Accept(row,true),"Release outside boundary must not be recycled while returning");yield return Release();
             Check("Outside release restores family state "+i,row.AtHome && !row.GetComponent<Collider>().isTrigger && e.Pieces.Where(p=>p.recordId==10 && p.column>=0).All(p=>p.AtHome && p.transform.parent==e.frame && !p.GetComponent<Collider>().isTrigger) && e.Practice.Stage==0,"Exact home scale, collider flags and independent cell ownership restored");
         }

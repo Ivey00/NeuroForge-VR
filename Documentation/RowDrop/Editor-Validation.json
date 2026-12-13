@@ -1,0 +1,107 @@
+{
+    "mode": "Editor geometry and data-rule fixtures only. No simulated grab/release or physical headset test.",
+    "results": [
+        {
+            "check": "Smaller carry settings in both rooms",
+            "passed": true,
+            "evidence": "40% of full-size Cleaning/tray rows; Split boxed rows use dockScale times 40%."
+        },
+        {
+            "check": "Cleaning expanded edges: Optional incomplete row recycler",
+            "passed": true,
+            "evidence": "Both sides/front/back, top and offset corner accepted; same function as CleaningSocket.Accept."
+        },
+        {
+            "check": "Cleaning outside/below rejected: Optional incomplete row recycler",
+            "passed": true,
+            "evidence": "Finite padded area, no downward expansion."
+        },
+        {
+            "check": "Cleaning expanded edges: Row recycler",
+            "passed": true,
+            "evidence": "Both sides/front/back, top and offset corner accepted; same function as CleaningSocket.Accept."
+        },
+        {
+            "check": "Cleaning outside/below rejected: Row recycler",
+            "passed": true,
+            "evidence": "Finite padded area, no downward expansion."
+        },
+        {
+            "check": "Cleaning expanded edges: Row recycler",
+            "passed": true,
+            "evidence": "Both sides/front/back, top and offset corner accepted; same function as CleaningSocket.Accept."
+        },
+        {
+            "check": "Cleaning outside/below rejected: Row recycler",
+            "passed": true,
+            "evidence": "Finite padded area, no downward expansion."
+        },
+        {
+            "check": "Split expanded edges: Train",
+            "passed": true,
+            "evidence": "Actual zone.Contains accepts sides/top/corner, including the return tray."
+        },
+        {
+            "check": "Split outside/below rejected: Train",
+            "passed": true,
+            "evidence": "Finite area and original lower bound retained."
+        },
+        {
+            "check": "Split expanded edges: Test",
+            "passed": true,
+            "evidence": "Actual zone.Contains accepts sides/top/corner, including the return tray."
+        },
+        {
+            "check": "Split outside/below rejected: Test",
+            "passed": true,
+            "evidence": "Finite area and original lower bound retained."
+        },
+        {
+            "check": "Split expanded edges: Tray",
+            "passed": true,
+            "evidence": "Actual zone.Contains accepts sides/top/corner, including the return tray."
+        },
+        {
+            "check": "Split outside/below rejected: Tray",
+            "passed": true,
+            "evidence": "Finite area and original lower bound retained."
+        },
+        {
+            "check": "Moved, rotated and scaled drop fixture",
+            "passed": true,
+            "evidence": "World-metre padding follows the opening, not the global axes or unscaled local dimensions."
+        },
+        {
+            "check": "Wrong cleaning row and premature missions rejected",
+            "passed": true,
+            "evidence": "Drop geometry does not bypass the operation/record guard."
+        },
+        {
+            "check": "Valid cleaning progression and one-time removal",
+            "passed": true,
+            "evidence": "Actual Drop path, conversion and publication-ready snapshot remain valid."
+        },
+        {
+            "check": "Full box still rejects overflow",
+            "passed": true,
+            "evidence": "Forgiving spatial acceptance does not change capacity."
+        },
+        {
+            "check": "Split memberships remain reversible",
+            "passed": true,
+            "evidence": "No automatic transfers or duplicate records."
+        },
+        {
+            "check": "Training remains unchanged",
+            "passed": true,
+            "evidence": "Read-only training representation and model pipeline were not changed."
+        },
+        {
+            "check": "Editor input remains usable",
+            "passed": true,
+            "evidence": "Native keyboard and mouse enabled; this suite creates no input devices."
+        }
+    ],
+    "passed": 20,
+    "total": 20
+}

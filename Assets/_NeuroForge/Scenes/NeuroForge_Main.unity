@@ -28493,6 +28493,7 @@ MonoBehaviour:
   destination: 1
   entrance: {fileID: 502680263}
   compatibleGlow: {fileID: 937533367}
+  dropPadding: {x: 0.25, y: 0.4, z: 0.25}
 --- !u!4 &642874083
 Transform:
   m_ObjectHideFlags: 0
@@ -37273,7 +37274,7 @@ MonoBehaviour:
   purple: {r: 0.654902, g: 0.54509807, b: 0.98039216, a: 1}
   rowInteraction:
     controllerDistance: 0.45
-    heldScale: 0.6
+    heldScale: 0.4
     approachDuration: 0.22
     returnDuration: 0.25
     releaseGrace: 0.1
@@ -40049,6 +40050,7 @@ MonoBehaviour:
   destination: 2
   entrance: {fileID: 1834180657}
   compatibleGlow: {fileID: 1655099075}
+  dropPadding: {x: 0.25, y: 0.4, z: 0.25}
 --- !u!4 &962028424
 Transform:
   m_ObjectHideFlags: 0
@@ -57421,7 +57423,7 @@ MonoBehaviour:
   fontPreset: {fileID: 2100000, guid: e73a58f6e2794ae7b1b7e50b7fb811b0, type: 2}
   rowInteraction:
     controllerDistance: 0.45
-    heldScale: 0.6
+    heldScale: 0.4
     approachDuration: 0.22
     returnDuration: 0.25
     releaseGrace: 0.1
@@ -62400,6 +62402,7 @@ MonoBehaviour:
   destination: 0
   entrance: {fileID: 1102617840}
   compatibleGlow: {fileID: 0}
+  dropPadding: {x: 0.25, y: 0.4, z: 0.25}
 --- !u!65 &1500900615
 BoxCollider:
   m_ObjectHideFlags: 0

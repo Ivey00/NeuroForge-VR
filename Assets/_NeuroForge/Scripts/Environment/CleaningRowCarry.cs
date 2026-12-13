@@ -11,7 +11,7 @@ namespace NeuroForge.Laboratory
     [Serializable] public class CleaningRowSettings
     {
         [Range(.20f,.85f)] public float controllerDistance=.45f;
-        [Range(.35f,.85f)] public float heldScale=.60f;
+        [Range(.20f,.85f)] public float heldScale=.40f;
         [Range(.08f,.60f)] public float approachDuration=.22f;
         [Range(.08f,.60f)] public float returnDuration=.25f;
         [Range(.03f,.25f)] public float releaseGrace=.10f;
@@ -70,7 +70,10 @@ namespace NeuroForge.Laboratory
             var target=controller.position+(ray?controller.forward*Settings.controllerDistance:Vector3.zero);
             pose.position=Vector3.Lerp(startPosition,target,t);pose.rotation=Quaternion.Slerp(startRotation,controller.rotation*handRotation,t);
             var fullScale=transform.parent==originalParent?originalScale:originalWorldScale;
-            scale=Vector3.Lerp(startScale,fullScale*Settings.heldScale,t);body.isKinematic=true;body.useGravity=false;
+            // Rows retrieved from a small Train/Test stack must shrink as well,
+            // rather than growing back toward the original full-size tray.
+            float dock=splitRow?Mathf.Min(1,splitRow.dockScale):1;
+            scale=Vector3.Lerp(startScale,fullScale*(Settings.heldScale*dock),t);body.isKinematic=true;body.useGravity=false;
         }
         void Released(SelectExitEventArgs args)
         {

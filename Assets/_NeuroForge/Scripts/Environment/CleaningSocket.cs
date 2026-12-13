@@ -13,6 +13,8 @@ namespace NeuroForge.Laboratory
         public Renderer compatibleGlow;
         [Tooltip("Forgiving drop half-extents in world metres, aligned with this bin.")]
         public Vector3 rowDropHalfExtents=new Vector3(.45f,.35f,.40f);
+        [Tooltip("Extra world metres left/right, above, and front/back. Does not enlarge solid colliders.")]
+        public Vector3 rowDropPadding=new Vector3(.25f,.40f,.25f);
         public bool Accept(CleaningPiece piece,bool hovering=false)
         {
             if(!piece || !experience.Ready || piece.Consumed || (piece.rowCarry && piece.rowCarry.IsReturning) || (!hovering && piece.Held) || piece.AtHome || piece.Docked || !experience.Visible(this))return false;
@@ -23,8 +25,7 @@ namespace NeuroForge.Laboratory
             // must still be released near the visible opening.
             if(piece.column<0)
             {
-                var delta=piece.transform.position-snapPoint.position;
-                if(Mathf.Abs(Vector3.Dot(delta,transform.right))>rowDropHalfExtents.x || Mathf.Abs(Vector3.Dot(delta,transform.up))>rowDropHalfExtents.y || Mathf.Abs(Vector3.Dot(delta,transform.forward))>rowDropHalfExtents.z)return false;
+                if(!RowDropVolume.Contains(transform,snapPoint.position,rowDropHalfExtents,rowDropPadding,piece.transform.position))return false;
             }
             return !experience.Busy && experience.Practice.Accepts(operation,piece.recordId,piece.column) && experience.Visible(this);
         }
