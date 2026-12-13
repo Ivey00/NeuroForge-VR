@@ -1,0 +1,72 @@
+{
+    "mode": "Saved Editor integration and isolated real-loss/brain-render fixtures. No final interactive Play or physical headset test.",
+    "passed": 13,
+    "total": 13,
+    "checks": [
+        {
+            "name": "Screen-sized curve graphic",
+            "passed": true,
+            "evidence": "Curve uses 2.5-pixel Canvas geometry; the old world-space ribbon renderer is disabled."
+        },
+        {
+            "name": "Preparation tray on facing wall",
+            "passed": true,
+            "evidence": "Same tray, headers, backing and safety support move together; front faces the room."
+        },
+        {
+            "name": "Tray beside authored poster",
+            "passed": true,
+            "evidence": "Tray is left of the preparation illustration with a clear gap; illustration is not moved or resized."
+        },
+        {
+            "name": "Actual loss points confined to screen chart",
+            "passed": true,
+            "evidence": "Real optimizer samples and decimation are passed to the Canvas curve, within screen-chart bounds; no synthetic training progress."
+        },
+        {
+            "name": "Reset removes loss geometry",
+            "passed": true,
+            "evidence": "No lingering streaks after RESET."
+        },
+        {
+            "name": "Visible gentle brain movement",
+            "passed": true,
+            "evidence": "48 phases: up to 6-degree sway, 4.5% breathing and 1.2cm bob, only on the brain mesh."
+        },
+        {
+            "name": "Brain remains inside glass",
+            "passed": true,
+            "evidence": "World bounds of animated cerveau remain inside the existing glass renderer through all 48 phases, including the off-centre imported pivot."
+        },
+        {
+            "name": "Jar and supports stay stationary",
+            "passed": true,
+            "evidence": "No jar/table rotation or extra yellow lines/particles."
+        },
+        {
+            "name": "Smooth bounded lighting",
+            "passed": true,
+            "evidence": "Purple emission and soft local illumination remain finite and within the intended range."
+        },
+        {
+            "name": "Learned state is steady",
+            "passed": true,
+            "evidence": "Motion returns to the original pose after training, leaving a steady low glow."
+        },
+        {
+            "name": "Disable restores original appearance",
+            "passed": true,
+            "evidence": "Original transform and property block restored; shared source materials are not edited."
+        },
+        {
+            "name": "Adventure state untouched",
+            "passed": true,
+            "evidence": "Fixture does not train, reset or publish to the live adventure."
+        },
+        {
+            "name": "Native input and Play state",
+            "passed": true,
+            "evidence": "Outside Play, native keyboard/mouse enabled, no validation devices. Save/reopen is verified separately after fixture cleanup."
+        }
+    ]
+}

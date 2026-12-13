@@ -1,0 +1,25 @@
+{
+    "baseline":  "4e44757",
+    "totalSceneBlocks":  3552,
+    "unchangedSceneBlocks":  3547,
+    "changedBlocks":  [
+                          "1435405391",
+                          "178425298",
+                          "178425294",
+                          "1315646292",
+                          "2109039230"
+                      ],
+    "addedBlocks":  [
+                        "505562141",
+                        "505562139",
+                        "505562140",
+                        "505562142"
+                    ],
+    "unexpectedChanges":  [
+
+                          ],
+    "protectedAssetChanges":  [
+
+                              ],
+    "passed":  true
+}
