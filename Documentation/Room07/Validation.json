@@ -1,0 +1,152 @@
+{
+    "mode": "Pure metrics, isolated Editor session/UI-event fixtures and saved-scene static checks. Not physical ray/controller validation.",
+    "passed": 29,
+    "total": 29,
+    "results": [
+        {
+            "check": "Perfect predictions",
+            "evidence": "All four metrics equal 1 from actual counts.",
+            "passed": true
+        },
+        {
+            "check": "Completely wrong predictions",
+            "evidence": "No minimum score required for completion.",
+            "passed": true
+        },
+        {
+            "check": "Mixed confusion orientation",
+            "evidence": "Rows actual Fail/Pass; columns predicted Fail/Pass.",
+            "passed": true
+        },
+        {
+            "check": "Mixed metric ratios",
+            "evidence": "Independent expected fractions, no rounded inputs.",
+            "passed": true
+        },
+        {
+            "check": "Both one-versus-rest report rows",
+            "evidence": "Fail is independently treated as the positive class in its report row.",
+            "passed": true
+        },
+        {
+            "check": "Undefined metric N/A and report zeros",
+            "evidence": "Cards use N/A, classification report uses documented zero_division=0.",
+            "passed": true
+        },
+        {
+            "check": "No predicted positives",
+            "evidence": "Count-based F1 is zero when positives were missed, not NaN.",
+            "passed": true
+        },
+        {
+            "check": "Single-class Pass Test Set",
+            "evidence": "Both report rows are still available.",
+            "passed": true
+        },
+        {
+            "check": "Empty and invalid labels handled",
+            "evidence": "No divide-by-zero, invalid labels or mismatched vectors accepted.",
+            "passed": true
+        },
+        {
+            "check": "All three actual cleaning paths",
+            "evidence": "Mean 10 rows, median/drop 9 rows: actual Train-only fit and held-out inference; cohort IDs and support totals preserved.",
+            "passed": true
+        },
+        {
+            "check": "Scene references",
+            "evidence": "No mandatory Inspector references missing. Prediction door is intentionally optional: no Room 08 exists.",
+            "passed": true
+        },
+        {
+            "check": "Four distinct physical mappings",
+            "evidence": "Left to right Blue Accuracy, Purple Precision, Green Recall, Orange F1.",
+            "passed": true
+        },
+        {
+            "check": "All button states invisible",
+            "evidence": "Native decorative caps are the visible controls; operational labels are separate text.",
+            "passed": true
+        },
+        {
+            "check": "Physical controls unobstructed",
+            "evidence": "Actual Environment-layer rays from a standing interaction position.",
+            "passed": true
+        },
+        {
+            "check": "Supplied illustration and three original templates",
+            "evidence": "No image stretching/cropping; original transparent card edges, pure-white poster and UI/Default rendering.",
+            "passed": true
+        },
+        {
+            "check": "Exact Drop Shadow typography",
+            "evidence": "Original font/preset reused unchanged.",
+            "passed": true
+        },
+        {
+            "check": "No missing scripts",
+            "evidence": "All Room 07 components resolve.",
+            "passed": true
+        },
+        {
+            "check": "Actual Test-only inference",
+            "evidence": "Original-unit independent score agrees with stored preprocessing/inference and threshold.",
+            "passed": true
+        },
+        {
+            "check": "Unavailable, empty, leakage and invalid records rejected",
+            "evidence": "No fake results, Train substitution or invalid probabilities.",
+            "passed": true
+        },
+        {
+            "check": "Single-class real inference",
+            "evidence": "Model inference accepts a valid single-class held-out set.",
+            "passed": true
+        },
+        {
+            "check": "Default Accuracy without false exploration",
+            "evidence": "Accuracy is displayed by default, but the blue control must also be explored.",
+            "passed": true
+        },
+        {
+            "check": "Four UI event mappings and cache",
+            "evidence": "Actual Button.onClick to control handler to experience/card, no retraining or recomputation when metrics change. Not a physical ray test.",
+            "passed": true
+        },
+        {
+            "check": "Completion and trophy once",
+            "evidence": "All four metrics unlock the existing trophy and future Prediction session hook.",
+            "passed": true
+        },
+        {
+            "check": "Repeated presses do not inflate progression",
+            "evidence": "Same model/results and one completion event.",
+            "passed": true
+        },
+        {
+            "check": "Model, assignments and precision unchanged",
+            "evidence": "No updates to weights, means/scales, Train/Test rows or record ordering.",
+            "passed": true
+        },
+        {
+            "check": "New saved model replaces cache",
+            "evidence": "A changed model invalidates exploration/completion; metric switches alone do not.",
+            "passed": true
+        },
+        {
+            "check": "Undefined metric rendered safely",
+            "evidence": "Selected-card N/A explanation and the classification report zero convention are both visible in the actual TMP fields.",
+            "passed": true
+        },
+        {
+            "check": "Reset invalidates stale evaluation",
+            "evidence": "Missing model yields a clear waiting state, not old metrics.",
+            "passed": true
+        },
+        {
+            "check": "Native input and no physical claims",
+            "evidence": "No synthetic devices created, no headset needed or claimed.",
+            "passed": true
+        }
+    ]
+}

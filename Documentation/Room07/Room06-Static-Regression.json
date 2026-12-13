@@ -1,0 +1,70 @@
+{
+    "mode": "Saved Editor integration only; no interactive Play Mode or physical headset claim",
+    "results": [
+        {
+            "check": "Required references assigned",
+            "evidence": "No required Inspector setup remaining",
+            "passed": true
+        },
+        {
+            "check": "Three native physical mappings",
+            "evidence": "TRAIN / RESET / SAVE MODEL plus three selectable dataset headers",
+            "passed": true
+        },
+        {
+            "check": "All physical button states invisible",
+            "evidence": "Only imported physical controls are visible",
+            "passed": true
+        },
+        {
+            "check": "Control centres clear solid geometry",
+            "evidence": "Actual Environment-layer ray checks from normal standing view",
+            "passed": true
+        },
+        {
+            "check": "Exact Drop Shadow typography",
+            "evidence": "Original shared asset, no preset replacement",
+            "passed": true
+        },
+        {
+            "check": "Three supplied unlit full-aspect images",
+            "evidence": "No decorative frames, stretching or recreated artwork",
+            "passed": true
+        },
+        {
+            "check": "North illustrations clear the decorative rail",
+            "evidence": "Images sit just in front of the existing trim; architecture is not changed",
+            "passed": true
+        },
+        {
+            "check": "Room badge remains wall-mounted",
+            "evidence": "Explicit RectTransform anchors, no floating overhead sign",
+            "passed": false
+        },
+        {
+            "check": "Only one active complete brain chamber",
+            "evidence": "Complete source asset contains its own brain; standalone alternatives not added",
+            "passed": true
+        },
+        {
+            "check": "Original source color texture linked",
+            "evidence": "Console texture bytes untouched; local display overlay hides fake printed values/NN",
+            "passed": true
+        },
+        {
+            "check": "White walls preserved",
+            "evidence": "Shared architectural material remains pure white",
+            "passed": true
+        },
+        {
+            "check": "No missing scripts or NOVA/audio additions",
+            "evidence": "Current scene integration",
+            "passed": true
+        },
+        {
+            "check": "Saved outside Play with native input enabled",
+            "evidence": "No synthetic input devices were created by this task",
+            "passed": true
+        }
+    ]
+}

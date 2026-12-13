@@ -17,11 +17,26 @@ namespace NeuroForge.Laboratory
         public bool SplitComplete=>TrainRows!=null && TestRows!=null;
         public TrainedLogisticModel TrainedModel {get;private set;}
         public bool TrainingComplete {get;private set;}
-        public void InvalidateTraining(){TrainedModel=null;TrainingComplete=false;}
+        public ModelEvaluationResult Evaluation {get;private set;}
+        public bool EvaluationComplete {get;private set;}
+        public bool PredictionUnlocked=>EvaluationComplete;
+        public UnityEvent onEvaluationCompleted=new UnityEvent();
+        void InvalidateEvaluation(){Evaluation=null;EvaluationComplete=false;}
+        public bool PublishEvaluation(ModelEvaluationResult result)
+        {
+            if(!TrainingComplete || result==null || !ReferenceEquals(result.Model,TrainedModel) || result.TestSignature!=LogisticTraining.Signature(TestRows))return false;
+            Evaluation=result;EvaluationComplete=false;return true;
+        }
+        public bool CompleteEvaluation(ModelEvaluationResult result)
+        {
+            if(!TrainingComplete || result==null || !ReferenceEquals(Evaluation,result) || !ReferenceEquals(result.Model,TrainedModel) || EvaluationComplete)return false;
+            EvaluationComplete=true;onEvaluationCompleted.Invoke();return true;
+        }
+        public void InvalidateTraining(){TrainedModel=null;TrainingComplete=false;InvalidateEvaluation();}
         public bool PublishTrainedModel(TrainedLogisticModel model)
         {
             if(!SplitComplete || model==null || model.TrainingSignature!=LogisticTraining.Signature(TrainRows))return false;
-            TrainedModel=model;TrainingComplete=false;return true;
+            InvalidateEvaluation();TrainedModel=model;TrainingComplete=false;return true;
         }
         public bool CompleteTraining(){if(TrainedModel==null || TrainingComplete)return false;TrainingComplete=true;return true;}
         public void ReopenSplitForCorrection(){InvalidateTraining();TrainRows=null;TestRows=null;}

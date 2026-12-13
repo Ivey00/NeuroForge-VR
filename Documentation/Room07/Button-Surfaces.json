@@ -1,0 +1,30 @@
+[
+  {
+    "metric": "Accuracy",
+    "color": "Blue",
+    "position": "(-0.291822, 0.308755, -0.252154)",
+    "normal": "(0.000579, 0.678222, -0.734857)",
+    "coloredSamples": 479
+  },
+  {
+    "metric": "Precision",
+    "color": "Purple",
+    "position": "(-0.099550, 0.288749, -0.270822)",
+    "normal": "(0.000804, 0.688784, -0.724966)",
+    "coloredSamples": 293
+  },
+  {
+    "metric": "Recall",
+    "color": "Green",
+    "position": "(0.099821, 0.284530, -0.274790)",
+    "normal": "(0.001592, 0.686987, -0.726668)",
+    "coloredSamples": 308
+  },
+  {
+    "metric": "F1",
+    "color": "Orange",
+    "position": "(0.296215, 0.285339, -0.274095)",
+    "normal": "(-0.001293, 0.688653, -0.725090)",
+    "coloredSamples": 285
+  }
+]

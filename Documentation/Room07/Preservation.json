@@ -1,0 +1,14 @@
+{
+    "baseline":  "acec5b5",
+    "protectedExistingSceneBlocks":  3336,
+    "unexpectedSceneChanges":  [
+
+                               ],
+    "globalSettingsUnchanged":  true,
+    "allowedSharedStateBlock":  "134122997 adds empty onEvaluationCompleted event",
+    "trainingBadgeBlockUnchanged":  true,
+    "originalModelDataSettingsChanges":  [
+
+                                         ],
+    "passed":  true
+}
