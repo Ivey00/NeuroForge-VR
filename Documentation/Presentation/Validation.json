@@ -1,0 +1,172 @@
+{
+    "mode": "Saved Editor integration and isolated feedback/hand-display/door fixtures; no real grip, controller or headset claim.",
+    "results": [
+        {
+            "check": "Styled feedback references",
+            "evidence": "Runtime owners still write original TMP fields; separate styled renderers mirror them.",
+            "passed": true
+        },
+        {
+            "check": "Bold, size 40 minimum, exact Drop Shadow",
+            "evidence": "World-TMP units are converted to Canvas pixels; existing larger lettering is retained.",
+            "passed": true
+        },
+        {
+            "check": "Noninteractive feedback",
+            "evidence": "No feedback surface captures mission clicks.",
+            "passed": true
+        },
+        {
+            "check": "Five supplied instruction placements",
+            "evidence": "Welcome, import, optional incomplete row, and two recycler signs; original PNG aspect and alpha preserved.",
+            "passed": true
+        },
+        {
+            "check": "All twelve door sides use artwork",
+            "evidence": "Existing door state strings retained for compatibility, original labels visually replaced.",
+            "passed": true
+        },
+        {
+            "check": "Cartoon unlit doors",
+            "evidence": "Six light colors, alternate frame accents and white seams; no lighting tint or intensity changes.",
+            "passed": true
+        },
+        {
+            "check": "Hand anchor and compact dimensions",
+            "evidence": "30cm DataFrame and 28cm completion card, with independent editable hand offset.",
+            "passed": true
+        },
+        {
+            "check": "No wall duplicates",
+            "evidence": "Original authored objects retained but wall display is suppressed.",
+            "passed": true
+        },
+        {
+            "check": "Instruction sky blue and black",
+            "evidence": "Actual styled renderer properties, not keywords baked into the source.",
+            "passed": true
+        },
+        {
+            "check": "Error red and white",
+            "evidence": "Explicit invalid-drop pulse is visible.",
+            "passed": true
+        },
+        {
+            "check": "Notice survives source updates",
+            "evidence": "Mission code can refresh source text without erasing the visible notice.",
+            "passed": true
+        },
+        {
+            "check": "Notice expires to latest instruction",
+            "evidence": "Transient duration does not stall mission logic.",
+            "passed": true
+        },
+        {
+            "check": "No premature imputation success",
+            "evidence": "Putting/fixing a cube is not a complete mission until it returns to its cell.",
+            "passed": true
+        },
+        {
+            "check": "Actual mission completion green and white",
+            "evidence": "Actual stage transition triggers a four-second success notice.",
+            "passed": true
+        },
+        {
+            "check": "Success stays prominent",
+            "evidence": "Next mission instruction does not instantly replace success.",
+            "passed": true
+        },
+        {
+            "check": "Next mission returns to blue",
+            "evidence": "Green notice is finite.",
+            "passed": true
+        },
+        {
+            "check": "Median duplicate mission not completed early",
+            "evidence": "First of the two duplicate pairs does not advance the mission.",
+            "passed": true
+        },
+        {
+            "check": "Final duplicate removal announces success",
+            "evidence": "Notice follows actual completion of all duplicate pairs.",
+            "passed": true
+        },
+        {
+            "check": "Success cannot keep old purple rich-text color",
+            "evidence": "Only obsolete inline color tags are stripped from the rendered copy.",
+            "passed": true
+        },
+        {
+            "check": "Import PNG replaces initial text",
+            "evidence": "No duplicate sky-blue rectangle/text behind the supplied initial instruction badge.",
+            "passed": true
+        },
+        {
+            "check": "Import PNG switches to success feedback",
+            "evidence": "The supplied pickup instruction disappears after actual import; success remains dynamic.",
+            "passed": true
+        },
+        {
+            "check": "Opened badges track actual state",
+            "evidence": "Both sides update from the same guarded LabDoor state.",
+            "passed": true
+        },
+        {
+            "check": "Locked badges and collider state retained",
+            "evidence": "Presentation never disables door collision as a workaround.",
+            "passed": true
+        },
+        {
+            "check": "Actual imported rows on left hand",
+            "evidence": "Actual immutable import reference, four headers and 40 data/index cells.",
+            "passed": true
+        },
+        {
+            "check": "Hand display cannot grab or obstruct input",
+            "evidence": "No colliders or interactive graphics on either card.",
+            "passed": true
+        },
+        {
+            "check": "Physical tracking untouched",
+            "evidence": "Only the UI transform follows/faces the user.",
+            "passed": true
+        },
+        {
+            "check": "DataFrame available on Cleaning entry",
+            "evidence": "Context uses the actual head location.",
+            "passed": true
+        },
+        {
+            "check": "Hand display hides behind solid geometry",
+            "evidence": "Uses the existing safety linecast; cannot draw the hand table through a wall.",
+            "passed": true
+        },
+        {
+            "check": "First Cleaning interaction dismisses table",
+            "evidence": "Same notification used by cube/row pickup and cleaning buttons.",
+            "passed": true
+        },
+        {
+            "check": "Actual completion count on EDA entry",
+            "evidence": "Median path output is used, not the original dataset size.",
+            "passed": true
+        },
+        {
+            "check": "First EDA interaction dismisses handoff",
+            "evidence": "Same notification used by accepted EDA button actions.",
+            "passed": true
+        },
+        {
+            "check": "Import source and cleaned copy remain separate",
+            "evidence": "Hand display never mutates data or replaces cleaned output with the reference table.",
+            "passed": true
+        },
+        {
+            "check": "Native input and no synthetic devices",
+            "evidence": "Editor fixtures create no virtual keyboard/mouse/controller.",
+            "passed": true
+        }
+    ],
+    "passed": 33,
+    "total": 33
+}

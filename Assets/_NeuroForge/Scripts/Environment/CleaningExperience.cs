@@ -25,6 +25,7 @@ namespace NeuroForge.Laboratory
         public TMP_Text[] instructions,codes,checks;
         public Renderer[] stationLights;
         public TMP_Text progress,summary;
+        public bool showWallSummary=true;
         public bool illustratedInstructions;
         public RawImage[] explanationImages;
         public Image[] completedIcons;
@@ -166,7 +167,7 @@ namespace NeuroForge.Laboratory
             {
                 if(!state.CleaningComplete)state.PublishCleaned(Practice);
                 if(state.CleaningComplete)edaDoor.SetLocked(false);
-                if(summary)
+                if(summary && showWallSummary)
                 {
                     if(summary.transform.parent)summary.transform.parent.gameObject.SetActive(true);
                     summary.text="DATA RESCUE COMPLETE!\n"+Practice.Records.Count+" rows ready to explore\nYour gap fix: "+Practice.MissingStrategy+(Practice.Replacement.HasValue?" ("+Practice.Replacement.Value.ToString("0.##",System.Globalization.CultureInfo.InvariantCulture)+")":"")+"\nNumbers fixed. Extra copies gone. Impossible hours gone.\nNext stop: discover your data's secrets!";

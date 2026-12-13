@@ -79,6 +79,7 @@ public static class Room07Validation
             foreach(var control in fixture.controls){onEnable.Invoke(control,null);control.GetComponent<Button>().onClick.Invoke();stable&=ReferenceEquals(cached,fixture.Result) && matrix.SequenceEqual(fixture.cards.matrixCounts.Select(t=>t.text)) && reportText.SequenceEqual(fixture.cards.reportCells.Select(t=>t.text)) && fixture.Selected==control.metric;}
             check("Four UI event mappings and cache",stable && fixture.EvaluationRuns==1 && fixture.ExploredCount==4,"Actual Button.onClick to control handler to experience/card, no retraining or recomputation when metrics change. Not a physical ray test.");
             check("Completion and trophy once",state.EvaluationComplete && state.PredictionUnlocked && fixture.trophy.activeSelf && completions==1,"All four metrics unlock the existing trophy and future Prediction session hook.");
+            foreach(var feedback in fixture.GetComponentsInChildren<FeedbackPanel>(true))feedback.RenderAt(Time.unscaledTime);
             Phase02Builder.Capture("Room07-Cards-Fixture",new Vector3(1000,1.8f,-1.1f),new Vector3(1000,2.1f,2.9f),1600,1000);
             File.Copy("Documentation/Phase02/Screenshots/Room07-Cards-Fixture.png","Documentation/Room07/Cards-Fixture.png",true);File.Delete("Documentation/Phase02/Screenshots/Room07-Cards-Fixture.png");
             fixture.controls[0].GetComponent<Button>().onClick.Invoke();fixture.controls[0].GetComponent<Button>().onClick.Invoke();

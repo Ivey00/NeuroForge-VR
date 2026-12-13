@@ -88,7 +88,11 @@ namespace NeuroForge.Laboratory
                 body.isKinematic=true;body.useGravity=false;
                 if(Held){waiting=false;return;}
                 if(Time.unscaledTime-releasedAt<Settings.releaseGrace)return;
-                waiting=false;if(!(piece?piece.experience.TryRecycleReleasedRow(piece):splitRow.TryAssignOnRelease()))StartCoroutine(ReturnHome());
+                waiting=false;if(!(piece?piece.experience.TryRecycleReleasedRow(piece):splitRow.TryAssignOnRelease()))
+                {
+                    if(piece)FeedbackPanel.Notify(piece.experience.progress,"Try again! Release the correct row over the glowing recycler.",FeedbackTone.Error);
+                    StartCoroutine(ReturnHome());
+                }
             }
         }
         IEnumerator ReturnHome()

@@ -39,6 +39,7 @@ namespace NeuroForge.Laboratory
         void Picked(SelectEnterEventArgs args)
         {
             if(args.interactorObject is XRSocketInteractor)return;
+            HandLearningDisplay.Interaction(3);
             AtHome=false;Docked=false;dock=null;transform.localScale=authoredScale;body.constraints=RigidbodyConstraints.None;lost=0;experience.Refresh();
         }
         void LateUpdate()

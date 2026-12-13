@@ -18,6 +18,7 @@ namespace NeuroForge.Laboratory.EDA
         {
             if(!experience || !experience.CanUse(Station) || lastFrame==Time.frameCount)return;
             lastFrame=Time.frameCount;
+            HandLearningDisplay.Interaction(4);
             if(action<2)experience.statistics.SelectFeature((EDAFeature)action);
             else if(action==2)experience.statistics.Analyze();
             else if(action<6)experience.distribution.Show((EDAView)(action-3));

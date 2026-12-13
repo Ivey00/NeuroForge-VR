@@ -13,6 +13,6 @@ namespace NeuroForge.Laboratory
         void OnEnable(){var button=GetComponent<Button>();if(button)button.onClick.AddListener(Press);var touch=GetComponent<XRSimpleInteractable>();if(touch){touch.selectEntered.AddListener(Selected);touch.selectFilters.Add(this);}}
         void OnDisable(){var button=GetComponent<Button>();if(button)button.onClick.RemoveListener(Press);var touch=GetComponent<XRSimpleInteractable>();if(touch){touch.selectEntered.RemoveListener(Selected);touch.selectFilters.Remove(this);}}
         void Selected(SelectEnterEventArgs args){Press();}
-        public void Press(){experience.Apply(action);}
+        public void Press(){if(experience && experience.CanOperate(action))HandLearningDisplay.Interaction(3);experience.Apply(action);}
     }
 }

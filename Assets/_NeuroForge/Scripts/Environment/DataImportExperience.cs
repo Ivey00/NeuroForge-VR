@@ -17,6 +17,7 @@ namespace NeuroForge.Laboratory
         public LabDoor cleaningDoor;
         public TMP_Text instruction;
         public GameObject dataframe,guide,successIndicator,nextGuide;
+        public bool showWallDataframe=true;
         public AudioSource effects;
         public AudioClip insertionSound,successSound;
         public bool Processing {get;private set;}
@@ -70,7 +71,7 @@ namespace NeuroForge.Laboratory
             }
             sheet.SetWorldScale(finalScale);sheet.transform.SetPositionAndRotation(inside-socket.transform.rotation*Vector3.Scale(sheet.PaperCollider.center,finalScale),socket.transform.rotation);
             sheet.gameObject.SetActive(false);yield return new WaitForSeconds(.45f);
-            if(state.Import(dataset)){successIndicator.SetActive(true);dataframe.SetActive(true);nextGuide.SetActive(true);instruction.text="IMPORT SUCCESSFUL!\nYour data is now a DataFrame.";cleaningDoor.SetLocked(false);if(successSound && effects)effects.PlayOneShot(successSound);}
+            if(state.Import(dataset)){successIndicator.SetActive(true);dataframe.SetActive(showWallDataframe);nextGuide.SetActive(true);instruction.text="IMPORT SUCCESSFUL!\nYour data is now a DataFrame.";cleaningDoor.SetLocked(false);if(successSound && effects)effects.PlayOneShot(successSound);}
             Processing=false;
         }
     }
